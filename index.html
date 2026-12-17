@@ -2,7 +2,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Карина — Маркетолог и бренд-стратег</title>
-  <style data-stitch-css-vh="2e465b18f19f14b0===
+  <style data-stitch-css-vh="0a36d85227dd5550===
     :root {
       --color-bordeaux: #720E26;
       --color-bordeaux-deep: #4E0015;
@@ -115,6 +115,14 @@
       color: var(--color-ink);
     }
 
+    .brand-logo-img {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+      display: block;
+    }
+
     .brand-dot {
       width: 8px;
       height: 8px;
@@ -206,27 +214,29 @@
       width: 100%;
     }
 
-    /* Frosted Glass Slide-Down Curtain Drawer */
+    /* Frosted Glass Right-Side Slide-In Drawer */
     .glass-drawer {
       position: fixed;
       top: 0;
-      left: 0;
       right: 0;
+      bottom: 0;
+      width: min(440px, 100vw);
       z-index: 120;
-      background: rgba(16, 16, 18, 0.82);
+      background: rgba(16, 16, 18, 0.86);
       backdrop-filter: saturate(180%) blur(32px);
       -webkit-backdrop-filter: saturate(180%) blur(32px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.38), inset 0 -1px 0 rgba(255, 255, 255, 0.08);
+      border-left: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: -24px 0 64px rgba(0, 0, 0, 0.42), inset 1px 0 0 rgba(255, 255, 255, 0.08);
       color: var(--color-dark-ink);
-      transform: translateY(-104%);
+      overflow-y: auto;
+      transform: translateX(104%);
       opacity: 0;
       pointer-events: none;
       transition: transform 0.56s var(--ease-apple), opacity 0.38s var(--ease-smooth);
     }
 
     .glass-drawer.is-open {
-      transform: translateY(0);
+      transform: translateX(0);
       opacity: 1;
       pointer-events: auto;
     }
@@ -249,22 +259,23 @@
     }
 
     .drawer-inner {
-      max-width: 1240px;
-      margin: 0 auto;
-      padding: 18px 40px 44px;
+      min-height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding: 22px 32px 32px;
     }
 
     .drawer-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding-bottom: 24px;
+      padding-bottom: 22px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
 
     .drawer-brand {
       font-family: var(--font-display);
-      font-size: 19px;
+      font-size: 18px;
       font-weight: 600;
       letter-spacing: -0.02em;
       color: #FFFFFF;
@@ -293,28 +304,37 @@
     }
 
     .drawer-nav {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 16px;
-      padding: 32px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 28px 0;
+      flex: 1;
     }
 
     .drawer-link {
       display: flex;
-      flex-direction: column;
+      flex-direction: row;
+      align-items: center;
       justify-content: space-between;
-      gap: 20px;
-      padding: 20px;
+      gap: 16px;
+      padding: 16px 20px;
       border-radius: 16px;
       background: rgba(255, 255, 255, 0.05);
       border: 1px solid rgba(255, 255, 255, 0.08);
-      transition: background-color 0.3s var(--ease-smooth), border-color 0.3s var(--ease-smooth), transform 0.35s var(--ease-apple);
+      transition: background-color 0.3s var(--ease-smooth), border-color 0.3s var(--ease-smooth), transform 0.35s var(--ease-apple), opacity 0.35s var(--ease-apple);
     }
 
     .drawer-link:hover {
       background: rgba(114, 14, 38, 0.36);
       border-color: rgba(255, 178, 185, 0.35);
-      transform: translateY(-3px);
+      transform: translateX(-4px);
+    }
+
+    .drawer-link-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      order: 2;
     }
 
     .drawer-num {
@@ -326,16 +346,18 @@
 
     .drawer-label {
       font-family: var(--font-display);
-      font-size: 22px;
+      font-size: 20px;
       font-weight: 600;
       letter-spacing: -0.02em;
       color: #FFFFFF;
+      order: 1;
     }
 
     .drawer-footer {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 14px;
       padding-top: 20px;
       border-top: 1px solid rgba(255, 255, 255, 0.1);
       font-size: 13px;
@@ -344,7 +366,8 @@
 
     .drawer-footer-links {
       display: flex;
-      gap: 24px;
+      flex-direction: column;
+      gap: 10px;
     }
 
     .drawer-footer-links a:hover {
@@ -1309,12 +1332,12 @@
     /* Staggered drawer links on open */
     .glass-drawer .drawer-link {
       opacity: 0;
-      transform: translateY(-12px);
+      transform: translateX(24px);
     }
 
     .glass-drawer.is-open .drawer-link {
       opacity: 1;
-      transform: translateY(0);
+      transform: translateX(0);
     }
 
     .glass-drawer.is-open .drawer-link:nth-child(1) { transition-delay: 0.06s; }
@@ -1357,18 +1380,17 @@
       .offer-grid {
         grid-template-columns: 1fr;
       }
-
-      .drawer-nav {
-        grid-template-columns: repeat(2, 1fr);
-      }
     }
 
     @media (max-width: 768px) {
       .container,
-      .header-inner,
-      .drawer-inner {
+      .header-inner {
         padding-left: 20px;
         padding-right: 20px;
+      }
+
+      .drawer-inner {
+        padding: 20px 24px 28px;
       }
 
       .header-status {
@@ -1552,6 +1574,14 @@
       color: var(--color-ink);
     }
 
+    .brand-logo-img {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+      display: block;
+    }
+
     .brand-dot {
       width: 8px;
       height: 8px;
@@ -1643,27 +1673,29 @@
       width: 100%;
     }
 
-    /* Frosted Glass Slide-Down Curtain Drawer */
+    /* Frosted Glass Right-Side Slide-In Drawer */
     .glass-drawer {
       position: fixed;
       top: 0;
-      left: 0;
       right: 0;
+      bottom: 0;
+      width: min(440px, 100vw);
       z-index: 120;
-      background: rgba(16, 16, 18, 0.82);
+      background: rgba(16, 16, 18, 0.86);
       backdrop-filter: saturate(180%) blur(32px);
       -webkit-backdrop-filter: saturate(180%) blur(32px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.38), inset 0 -1px 0 rgba(255, 255, 255, 0.08);
+      border-left: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: -24px 0 64px rgba(0, 0, 0, 0.42), inset 1px 0 0 rgba(255, 255, 255, 0.08);
       color: var(--color-dark-ink);
-      transform: translateY(-104%);
+      overflow-y: auto;
+      transform: translateX(104%);
       opacity: 0;
       pointer-events: none;
       transition: transform 0.56s var(--ease-apple), opacity 0.38s var(--ease-smooth);
     }
 
     .glass-drawer.is-open {
-      transform: translateY(0);
+      transform: translateX(0);
       opacity: 1;
       pointer-events: auto;
     }
@@ -1686,22 +1718,23 @@
     }
 
     .drawer-inner {
-      max-width: 1240px;
-      margin: 0 auto;
-      padding: 18px 40px 44px;
+      min-height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding: 22px 32px 32px;
     }
 
     .drawer-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding-bottom: 24px;
+      padding-bottom: 22px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
 
     .drawer-brand {
       font-family: var(--font-display);
-      font-size: 19px;
+      font-size: 18px;
       font-weight: 600;
       letter-spacing: -0.02em;
       color: #FFFFFF;
@@ -1730,28 +1763,37 @@
     }
 
     .drawer-nav {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 16px;
-      padding: 32px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 28px 0;
+      flex: 1;
     }
 
     .drawer-link {
       display: flex;
-      flex-direction: column;
+      flex-direction: row;
+      align-items: center;
       justify-content: space-between;
-      gap: 20px;
-      padding: 20px;
+      gap: 16px;
+      padding: 16px 20px;
       border-radius: 16px;
       background: rgba(255, 255, 255, 0.05);
       border: 1px solid rgba(255, 255, 255, 0.08);
-      transition: background-color 0.3s var(--ease-smooth), border-color 0.3s var(--ease-smooth), transform 0.35s var(--ease-apple);
+      transition: background-color 0.3s var(--ease-smooth), border-color 0.3s var(--ease-smooth), transform 0.35s var(--ease-apple), opacity 0.35s var(--ease-apple);
     }
 
     .drawer-link:hover {
       background: rgba(114, 14, 38, 0.36);
       border-color: rgba(255, 178, 185, 0.35);
-      transform: translateY(-3px);
+      transform: translateX(-4px);
+    }
+
+    .drawer-link-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      order: 2;
     }
 
     .drawer-num {
@@ -1763,16 +1805,18 @@
 
     .drawer-label {
       font-family: var(--font-display);
-      font-size: 22px;
+      font-size: 20px;
       font-weight: 600;
       letter-spacing: -0.02em;
       color: #FFFFFF;
+      order: 1;
     }
 
     .drawer-footer {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 14px;
       padding-top: 20px;
       border-top: 1px solid rgba(255, 255, 255, 0.1);
       font-size: 13px;
@@ -1781,7 +1825,8 @@
 
     .drawer-footer-links {
       display: flex;
-      gap: 24px;
+      flex-direction: column;
+      gap: 10px;
     }
 
     .drawer-footer-links a:hover {
@@ -2746,12 +2791,12 @@
     /* Staggered drawer links on open */
     .glass-drawer .drawer-link {
       opacity: 0;
-      transform: translateY(-12px);
+      transform: translateX(24px);
     }
 
     .glass-drawer.is-open .drawer-link {
       opacity: 1;
-      transform: translateY(0);
+      transform: translateX(0);
     }
 
     .glass-drawer.is-open .drawer-link:nth-child(1) { transition-delay: 0.06s; }
@@ -2794,18 +2839,17 @@
       .offer-grid {
         grid-template-columns: 1fr;
       }
-
-      .drawer-nav {
-        grid-template-columns: repeat(2, 1fr);
-      }
     }
 
     @media (max-width: 768px) {
       .container,
-      .header-inner,
-      .drawer-inner {
+      .header-inner {
         padding-left: 20px;
         padding-right: 20px;
+      }
+
+      .drawer-inner {
+        padding: 20px 24px 28px;
       }
 
       .header-status {
@@ -2883,14 +2927,10 @@
   <!-- Top Minimal Frosted Header -->
   <header class="site-header">
     <div class="header-inner">
-      <a href="#about" class="brand-mark">
-        <span>KARINA</span>
-        <span class="brand-dot" aria-hidden="true"></span>
+      <a href="#about" class="brand-mark" aria-label="Карина Гришай — на главную">
+        <img src="images/image_1.png" alt="Логотип Карины Гришай" class="brand-logo-img">
+        <span>KARINA GRISHAY</span>
       </a>
-      <div class="header-status">
-        <span class="status-pulse" aria-hidden="true"></span>
-        <span>Открыта к новым проектам</span>
-      </div>
       <button type="button" class="menu-trigger" id="menuOpenBtn" aria-expanded="false" aria-controls="glassDrawer">
         <span>Меню</span>
         <span class="menu-lines" aria-hidden="true">
@@ -2907,7 +2947,7 @@
     <div class="drawer-inner">
       <div class="drawer-top">
         <a href="#about" class="drawer-brand" data-drawer-link>
-          <span>KARINA</span>
+          <span>KARINA GRISHAY</span>
           <span class="brand-dot" aria-hidden="true"></span>
         </a>
         <button type="button" class="drawer-close" id="menuCloseBtn" aria-label="Закрыть меню" style="width: 38px; height: 38px; padding: 0; justify-content: center;">
@@ -2970,12 +3010,12 @@
       <div class="drawer-footer">
         <span>Персональный маркетинг для премиальных брендов</span>
         <div class="drawer-footer-links">
-          <a href="mailto:karina@grishai-brand.ru" class="inline-icon">
+          <a href="mailto:karina@grishay-brand.ru" class="inline-icon">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"></rect>
               <path d="M3 7L12 13L21 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
             </svg>
-            <span>karina@grishai-brand.ru</span>
+            <span>karina@grishay-brand.ru</span>
           </a>
           <a href="https://t.me/itskarinashay" target="_blank" rel="noopener noreferrer" class="inline-icon" data-drawer-link>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -3055,7 +3095,7 @@
           </div>
 
           <div class="portrait-card anim-reveal anim-delay-2">
-            <img src="images/image_1.png" alt="Карина Гришай — маркетолог и бренд-стратег">
+            <img src="images/image_2.png" alt="Карина Гришай — маркетолог и бренд-стратег">
             <div class="portrait-top-glass">
               <span class="status-pulse" aria-hidden="true"></span>
               <span>×3.4 средний ROMI</span>
@@ -3452,12 +3492,12 @@
           <h2 class="footer-cta-title">Обсудим <span>ваш</span> бренд?</h2>
         </div>
         <div class="footer-contacts">
-          <a href="mailto:karina@grishai-brand.ru" class="footer-pill">
+          <a href="mailto:karina@grishay-brand.ru" class="footer-pill">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.7"></rect>
               <path d="M3 7L12 13L21 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
             </svg>
-            <span>karina@grishai-brand.ru</span>
+            <span>karina@grishay-brand.ru</span>
           </a>
           <a href="tel:+79959487960" class="footer-pill">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
