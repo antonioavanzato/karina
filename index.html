@@ -81,20 +81,14 @@
       padding: 0 40px;
     }
 
-    /* Top Minimal Frosted Header */
-    .site-header {
+    /* Floating Fixed Logo & Menu Controls (No Top Header Bar) */
+    .floating-nav-layer {
       position: fixed;
-      top: 0;
+      top: 16px;
       left: 0;
       right: 0;
       z-index: 90;
-      height: 68px;
-      display: flex;
-      align-items: center;
-      background: rgba(255, 255, 255, 0.76);
-      backdrop-filter: saturate(180%) blur(20px);
-      -webkit-backdrop-filter: saturate(180%) blur(20px);
-      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+      pointer-events: none;
     }
 
     .header-inner {
@@ -109,19 +103,37 @@
     }
 
     .brand-mark {
+      pointer-events: auto;
+      isolation: isolate;
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
+      height: 40px;
+      padding: 0 15px 0 10px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.76);
+      backdrop-filter: saturate(180%) blur(18px);
+      -webkit-backdrop-filter: saturate(180%) blur(18px);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.95);
       font-family: var(--font-display);
-      font-size: 19px;
+      font-size: 14px;
       font-weight: 600;
       letter-spacing: -0.02em;
       color: var(--color-ink);
       white-space: nowrap;
+      transition: transform 0.3s var(--ease-apple), border-color 0.25s var(--ease-smooth), box-shadow 0.3s var(--ease-apple), background-color 0.25s var(--ease-smooth);
+    }
+
+    .brand-mark:hover {
+      transform: translateY(-1px);
+      background: rgba(255, 255, 255, 0.92);
+      border-color: rgba(114, 14, 38, 0.28);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08), inset 0 1px 0 rgba(255, 255, 255, 1);
     }
 
     .brand-logo-img {
-      height: 36px;
+      height: 26px;
       width: auto;
       object-fit: contain;
       mix-blend-mode: multiply;
@@ -147,12 +159,14 @@
     }
 
     .menu-trigger {
+      pointer-events: auto;
       display: inline-flex;
       align-items: center;
       gap: 10px;
+      height: 40px;
       padding: 5px 5px 5px 16px;
       border-radius: 9999px;
-      background: rgba(255, 255, 255, 0.72);
+      background: rgba(255, 255, 255, 0.76);
       backdrop-filter: saturate(180%) blur(18px);
       -webkit-backdrop-filter: saturate(180%) blur(18px);
       border: 1px solid rgba(0, 0, 0, 0.09);
@@ -380,7 +394,7 @@
 
     /* Hero / About Section */
     .hero-section {
-      padding: 120px 0 96px;
+      padding: 96px 0 96px;
       background:
         radial-gradient(circle at 76% 24%, rgba(114, 14, 38, 0.08), transparent 42%),
         radial-gradient(circle at 18% 78%, rgba(29, 29, 31, 0.05), transparent 46%),
@@ -1287,7 +1301,7 @@
       }
     }
 
-    .site-header {
+    .floating-nav-layer {
       animation: headerDrop 0.75s var(--ease-apple) both;
     }
 
@@ -1353,7 +1367,7 @@
     @media (max-width: 1024px) {
       .hero-grid {
         grid-template-columns: 1fr;
-        gap: 24px;
+        gap: 20px;
       }
 
       /* Разбиваем текстовую колонку, чтобы фото Карины встало сразу под заголовком */
@@ -1388,8 +1402,8 @@
     }
 
     @media (max-width: 768px) {
-      .site-header {
-        height: 60px;
+      .floating-nav-layer {
+        top: 12px;
       }
 
       .container,
@@ -1399,15 +1413,18 @@
       }
 
       .brand-mark {
-        font-size: 16px;
-        gap: 8px;
+        height: 36px;
+        padding: 0 12px 0 8px;
+        font-size: 13px;
+        gap: 7px;
       }
 
       .brand-logo-img {
-        height: 30px;
+        height: 22px;
       }
 
       .menu-trigger {
+        height: 36px;
         padding: 4px 4px 4px 13px;
         font-size: 12.5px;
         gap: 8px;
@@ -1435,26 +1452,24 @@
         font-size: 18px;
       }
 
-      /* Mobile Hero with strong focus on Karina's Portrait */
+      /* Mobile Hero: убираем "Маркетолог · Бренд-стратег", подтягиваем вверх и делаем главный акцент на фото */
+      .hero-head .eyebrow-pill {
+        display: none;
+      }
+
       .hero-section {
-        padding: 82px 0 64px;
+        padding: 66px 0 60px;
         background:
-          radial-gradient(circle at 50% 34%, rgba(114, 14, 38, 0.1), transparent 54%),
+          radial-gradient(circle at 50% 32%, rgba(114, 14, 38, 0.1), transparent 54%),
           var(--color-bg);
       }
 
       .hero-grid {
-        gap: 18px;
-      }
-
-      .eyebrow-pill {
-        margin-bottom: 12px;
-        padding: 5px 12px;
-        font-size: 11.5px;
+        gap: 14px;
       }
 
       .hero-title {
-        font-size: clamp(30px, 8.2vw, 38px);
+        font-size: clamp(29px, 8vw, 37px);
         line-height: 1.07;
         margin-bottom: 0;
       }
@@ -1462,7 +1477,7 @@
       .portrait-card {
         max-width: 100%;
         aspect-ratio: 4 / 5;
-        max-height: 58svh;
+        max-height: 60svh;
         border-radius: 22px;
       }
 
@@ -1499,14 +1514,14 @@
         font-size: 15.5px;
         line-height: 1.54;
         margin-top: 2px;
-        margin-bottom: 22px;
+        margin-bottom: 20px;
       }
 
       .hero-actions {
         flex-direction: column;
         align-items: stretch;
         gap: 10px;
-        margin-bottom: 26px;
+        margin-bottom: 24px;
       }
 
       .btn-primary,
@@ -1570,6 +1585,12 @@
         align-items: flex-start;
         gap: 12px;
         margin-bottom: 28px;
+      }
+
+      .eyebrow-pill {
+        margin-bottom: 12px;
+        padding: 5px 12px;
+        font-size: 11.5px;
       }
 
       .section-title {
@@ -1670,7 +1691,7 @@
 
     @media (max-width: 374px) {
       .brand-mark span {
-        font-size: 14.5px;
+        font-size: 11.5px;
       }
 
       .metric-tile:last-child {
@@ -1695,8 +1716,8 @@
 </head>
 <body>
 
-  <!-- Top Minimal Frosted Header -->
-  <header class="site-header">
+  <!-- Floating Fixed Logo & Menu Button (No Top Header Bar) -->
+  <div class="floating-nav-layer">
     <div class="header-inner">
       <a href="#about" class="brand-mark" aria-label="Карина Гришай — на главную">
         <img src="images/image_1.png" alt="Логотип Карины Гришай" class="brand-logo-img">
@@ -1710,7 +1731,7 @@
         </span>
       </button>
     </div>
-  </header>
+  </div>
 
   <!-- Frosted Glass Backdrop & Slide-In Drawer -->
   <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
