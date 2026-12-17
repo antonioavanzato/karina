@@ -127,6 +127,7 @@
       height: 8px;
       border-radius: 9999px;
       background-color: var(--color-bordeaux);
+      box-shadow: 0 0 12px rgba(255, 135, 149, 0.7);
       display: inline-block;
     }
 
@@ -207,43 +208,17 @@
       width: 100%;
     }
 
-    /* Frosted Glass Right-Side Slide-In Drawer */
-    .glass-drawer {
-      position: fixed;
-      top: 0;
-      right: 0;
-      bottom: 0;
-      width: min(440px, 100vw);
-      z-index: 120;
-      background: rgba(16, 16, 18, 0.88);
-      backdrop-filter: saturate(180%) blur(32px);
-      -webkit-backdrop-filter: saturate(180%) blur(32px);
-      border-left: 1px solid rgba(255, 255, 255, 0.14);
-      box-shadow: -24px 0 64px rgba(0, 0, 0, 0.42), inset 1px 0 0 rgba(255, 255, 255, 0.08);
-      color: var(--color-dark-ink);
-      overflow-y: auto;
-      transform: translateX(104%);
-      opacity: 0;
-      pointer-events: none;
-      transition: transform 0.56s var(--ease-apple), opacity 0.38s var(--ease-smooth);
-    }
-
-    .glass-drawer.is-open {
-      transform: translateX(0);
-      opacity: 1;
-      pointer-events: auto;
-    }
-
+    /* Floating Rounded Frosted Glass Right-Side Slide-In Drawer */
     .drawer-backdrop {
       position: fixed;
       inset: 0;
       z-index: 110;
-      background: rgba(0, 0, 0, 0.36);
-      backdrop-filter: blur(4px);
-      -webkit-backdrop-filter: blur(4px);
+      background: rgba(10, 10, 14, 0.42);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
       opacity: 0;
       pointer-events: none;
-      transition: opacity 0.4s var(--ease-smooth);
+      transition: opacity 0.42s var(--ease-smooth);
     }
 
     .drawer-backdrop.is-open {
@@ -251,24 +226,61 @@
       pointer-events: auto;
     }
 
+    .glass-drawer {
+      position: fixed;
+      top: 14px;
+      right: 14px;
+      bottom: 14px;
+      width: min(420px, calc(100vw - 28px));
+      z-index: 120;
+      border-radius: 28px;
+      background:
+        radial-gradient(circle at 88% 10%, rgba(158, 36, 63, 0.28), transparent 46%),
+        radial-gradient(circle at 12% 92%, rgba(114, 14, 38, 0.22), transparent 50%),
+        rgba(18, 18, 22, 0.84);
+      backdrop-filter: saturate(180%) blur(34px);
+      -webkit-backdrop-filter: saturate(180%) blur(34px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow:
+        -24px 16px 64px rgba(0, 0, 0, 0.48),
+        inset 0 1px 0 rgba(255, 255, 255, 0.18),
+        inset 1px 0 0 rgba(255, 255, 255, 0.08);
+      color: var(--color-dark-ink);
+      overflow: hidden;
+      transform: translateX(calc(100% + 28px)) scale(0.97);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.56s var(--ease-apple), opacity 0.38s var(--ease-smooth);
+    }
+
+    .glass-drawer.is-open {
+      transform: translateX(0) scale(1);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
     .drawer-inner {
-      min-height: 100%;
+      height: 100%;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
       display: flex;
       flex-direction: column;
-      padding: 22px 32px 32px;
+      padding: 22px 26px 26px;
     }
 
     .drawer-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding-bottom: 22px;
+      padding-bottom: 18px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
 
     .drawer-brand {
       font-family: var(--font-display);
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 600;
       letter-spacing: -0.02em;
       color: #FFFFFF;
@@ -286,49 +298,83 @@
       border-radius: 9999px;
       background: rgba(255, 255, 255, 0.1);
       border: 1px solid rgba(255, 255, 255, 0.16);
-      font-size: 13px;
-      font-weight: 500;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
       color: #FFFFFF;
-      transition: background 0.25s var(--ease-smooth), border-color 0.25s var(--ease-smooth);
+      transition: background 0.25s var(--ease-smooth), border-color 0.25s var(--ease-smooth), transform 0.35s var(--ease-apple);
     }
 
     .drawer-close:hover {
       background: var(--color-bordeaux);
-      border-color: var(--color-bordeaux);
+      border-color: rgba(255, 178, 185, 0.4);
+      transform: rotate(90deg);
     }
 
     .drawer-nav {
       display: flex;
       flex-direction: column;
       gap: 10px;
-      padding: 28px 0;
+      padding: 22px 0;
       flex: 1;
     }
 
     .drawer-link {
       display: flex;
-      flex-direction: row;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      padding: 16px 20px;
-      border-radius: 16px;
-      background: rgba(255, 255, 255, 0.05);
+      gap: 14px;
+      padding: 13px 16px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.055);
       border: 1px solid rgba(255, 255, 255, 0.08);
-      transition: background-color 0.3s var(--ease-smooth), border-color 0.3s var(--ease-smooth), transform 0.35s var(--ease-apple), opacity 0.35s var(--ease-apple);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      transition: background-color 0.3s var(--ease-smooth), border-color 0.3s var(--ease-smooth), transform 0.4s var(--ease-apple), opacity 0.35s var(--ease-apple), box-shadow 0.3s var(--ease-smooth);
     }
 
     .drawer-link:hover {
-      background: rgba(114, 14, 38, 0.36);
-      border-color: rgba(255, 178, 185, 0.35);
+      background: rgba(114, 14, 38, 0.42);
+      border-color: rgba(255, 178, 185, 0.38);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.14);
       transform: translateX(-4px);
     }
 
-    .drawer-link-top {
+    .drawer-link-main {
       display: inline-flex;
       align-items: center;
-      gap: 12px;
-      order: 2;
+      gap: 14px;
+    }
+
+    .drawer-icon-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255, 255, 255, 0.78);
+      flex-shrink: 0;
+      transition: background-color 0.25s var(--ease-smooth), border-color 0.25s var(--ease-smooth), color 0.25s var(--ease-smooth);
+    }
+
+    .drawer-link:hover .drawer-icon-badge {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 178, 185, 0.35);
+      color: #FFFFFF;
+    }
+
+    .drawer-label {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+    }
+
+    .drawer-link-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
     }
 
     .drawer-num {
@@ -338,42 +384,53 @@
       color: #FF8795;
     }
 
-    .drawer-link-icon {
-      color: rgba(255, 255, 255, 0.55);
-      transition: color 0.25s var(--ease-smooth);
+    .drawer-arrow {
+      color: rgba(255, 255, 255, 0.42);
+      transition: transform 0.3s var(--ease-apple), color 0.25s var(--ease-smooth);
     }
 
-    .drawer-link:hover .drawer-link-icon {
+    .drawer-link:hover .drawer-arrow {
       color: #FFFFFF;
-    }
-
-    .drawer-label {
-      font-family: var(--font-display);
-      font-size: 20px;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      color: #FFFFFF;
-      order: 1;
+      transform: translate(2px, -2px);
     }
 
     .drawer-footer {
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: 14px;
-      padding-top: 20px;
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
-      font-size: 13px;
+      gap: 12px;
+      padding: 16px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 12.5px;
       color: var(--color-dark-muted);
     }
 
     .drawer-footer-links {
       display: flex;
-      flex-direction: column;
-      gap: 10px;
+      flex-wrap: wrap;
+      gap: 8px;
+      width: 100%;
     }
 
-    .drawer-footer-links a:hover {
+    .drawer-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      font-size: 12.5px;
+      font-weight: 500;
+      color: #F5F5F7;
+      transition: background-color 0.25s var(--ease-smooth), border-color 0.25s var(--ease-smooth), color 0.25s var(--ease-smooth);
+    }
+
+    .drawer-chip:hover {
+      background: var(--color-bordeaux);
+      border-color: rgba(255, 178, 185, 0.35);
       color: #FFFFFF;
     }
 
@@ -1327,7 +1384,7 @@
     /* Staggered drawer links on open */
     .glass-drawer .drawer-link {
       opacity: 0;
-      transform: translateX(24px);
+      transform: translateX(22px);
     }
 
     .glass-drawer.is-open .drawer-link {
@@ -1335,11 +1392,11 @@
       transform: translateX(0);
     }
 
-    .glass-drawer.is-open .drawer-link:nth-child(1) { transition-delay: 0.06s; }
-    .glass-drawer.is-open .drawer-link:nth-child(2) { transition-delay: 0.1s; }
-    .glass-drawer.is-open .drawer-link:nth-child(3) { transition-delay: 0.14s; }
-    .glass-drawer.is-open .drawer-link:nth-child(4) { transition-delay: 0.18s; }
-    .glass-drawer.is-open .drawer-link:nth-child(5) { transition-delay: 0.22s; }
+    .glass-drawer.is-open .drawer-link:nth-child(1) { transition-delay: 0.07s; }
+    .glass-drawer.is-open .drawer-link:nth-child(2) { transition-delay: 0.11s; }
+    .glass-drawer.is-open .drawer-link:nth-child(3) { transition-delay: 0.15s; }
+    .glass-drawer.is-open .drawer-link:nth-child(4) { transition-delay: 0.19s; }
+    .glass-drawer.is-open .drawer-link:nth-child(5) { transition-delay: 0.23s; }
 
     /* Tablet & Mobile Author-First Layout */
     @media (max-width: 1024px) {
@@ -1408,21 +1465,41 @@
         height: 26px;
       }
 
+      .glass-drawer {
+        top: 10px;
+        right: 10px;
+        bottom: 10px;
+        width: min(390px, calc(100vw - 20px));
+        border-radius: 26px;
+      }
+
       .drawer-inner {
-        padding: 18px 20px 28px;
+        padding: 18px 18px 20px;
       }
 
       .drawer-nav {
-        padding: 20px 0;
+        padding: 16px 0;
         gap: 8px;
       }
 
       .drawer-link {
-        padding: 14px 16px;
+        padding: 11px 14px;
+        border-radius: 16px;
+      }
+
+      .drawer-icon-badge {
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
       }
 
       .drawer-label {
-        font-size: 18px;
+        font-size: 17px;
+      }
+
+      .drawer-footer {
+        padding: 14px;
+        border-radius: 18px;
       }
 
       /* Mobile Hero: убираем "Маркетолог · Бренд-стратег", подтягиваем вверх и делаем главный акцент на фото */
@@ -1702,7 +1779,7 @@
     </span>
   </button>
 
-  <!-- Frosted Glass Backdrop & Slide-In Drawer -->
+  <!-- Frosted Glass Backdrop & Floating Rounded Slide-In Drawer -->
   <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
   <aside class="glass-drawer" id="glassDrawer" aria-label="Навигация сайта" aria-hidden="true">
     <div class="drawer-inner">
@@ -1712,7 +1789,7 @@
           <span class="brand-dot" aria-hidden="true"></span>
         </a>
         <button type="button" class="drawer-close" id="menuCloseBtn" aria-label="Закрыть меню">
-          <svg width="15" height="15" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
             <path d="M1 1L13 13M13 1L1 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
           </svg>
         </button>
@@ -1720,72 +1797,111 @@
 
       <nav class="drawer-nav" aria-label="Основные разделы">
         <a href="#about" class="drawer-link" data-drawer-link>
-          <div class="drawer-link-top">
+          <span class="drawer-link-main">
+            <span class="drawer-icon-badge" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <path d="M3 10.5L12 3L21 10.5V20C21 20.5523 20.5523 21 20 21H15V14H9V21H4C3.44772 21 3 20.5523 3 20V10.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+            <span class="drawer-label">Главная</span>
+          </span>
+          <span class="drawer-link-meta">
             <span class="drawer-num">01</span>
-            <svg class="drawer-link-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M3 10.5L12 3L21 10.5V20C21 20.5523 20.5523 21 20 21H15V14H9V21H4C3.44772 21 3 20.5523 3 20V10.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+            <svg class="drawer-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
-          </div>
-          <span class="drawer-label">Главная</span>
+          </span>
         </a>
+
         <a href="#cases" class="drawer-link" data-drawer-link>
-          <div class="drawer-link-top">
+          <span class="drawer-link-main">
+            <span class="drawer-icon-badge" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <path d="M3 7C3 5.89543 3.89543 5 5 5H9.5L11.5 7.5H19C20.1046 7.5 21 8.39543 21 9.5V18C21 19.1046 20.1046 20 19 20H5C3.89543 20 3 19.1046 3 18V7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+            <span class="drawer-label">Кейсы</span>
+          </span>
+          <span class="drawer-link-meta">
             <span class="drawer-num">02</span>
-            <svg class="drawer-link-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M3 7C3 5.89543 3.89543 5 5 5H9.5L11.5 7.5H19C20.1046 7.5 21 8.39543 21 9.5V18C21 19.1046 20.1046 20 19 20H5C3.89543 20 3 19.1046 3 18V7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+            <svg class="drawer-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
-          </div>
-          <span class="drawer-label">Кейсы</span>
+          </span>
         </a>
+
         <a href="#offer" class="drawer-link" data-drawer-link>
-          <div class="drawer-link-top">
+          <span class="drawer-link-main">
+            <span class="drawer-icon-badge" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+            <span class="drawer-label">Прайс</span>
+          </span>
+          <span class="drawer-link-meta">
             <span class="drawer-num">03</span>
-            <svg class="drawer-link-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
-              <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-              <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <svg class="drawer-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
-          </div>
-          <span class="drawer-label">Прайс</span>
+          </span>
         </a>
+
         <a href="#faq" class="drawer-link" data-drawer-link>
-          <div class="drawer-link-top">
+          <span class="drawer-link-main">
+            <span class="drawer-icon-badge" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <path d="M21 15C21 16.1046 20.1046 17 19 17H8L3 21V5C3 3.89543 3.89543 3 5 3H19C20.1046 3 21 3.89543 21 5V15Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+            <span class="drawer-label">FAQ</span>
+          </span>
+          <span class="drawer-link-meta">
             <span class="drawer-num">04</span>
-            <svg class="drawer-link-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M21 15C21 16.1046 20.1046 17 19 17H8L3 21V5C3 3.89543 3.89543 3 5 3H19C20.1046 3 21 3.89543 21 5V15Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+            <svg class="drawer-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
-          </div>
-          <span class="drawer-label">FAQ</span>
+          </span>
         </a>
+
         <a href="#contacts" class="drawer-link" data-drawer-link>
-          <div class="drawer-link-top">
+          <span class="drawer-link-main">
+            <span class="drawer-icon-badge" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+            <span class="drawer-label">Контакты</span>
+          </span>
+          <span class="drawer-link-meta">
             <span class="drawer-num">05</span>
-            <svg class="drawer-link-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <svg class="drawer-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
-          </div>
-          <span class="drawer-label">Контакты</span>
+          </span>
         </a>
       </nav>
 
       <div class="drawer-footer">
         <span>Персональный маркетинг для премиальных брендов</span>
         <div class="drawer-footer-links">
-          <a href="mailto:karina@grishay-brand.ru" class="inline-icon">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <a href="mailto:karina@grishay-brand.ru" class="drawer-chip">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"></rect>
               <path d="M3 7L12 13L21 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
             </svg>
             <span>karina@grishay-brand.ru</span>
           </a>
-          <a href="https://t.me/itskarinashay" target="_blank" rel="noopener noreferrer" class="inline-icon" data-drawer-link>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <a href="https://t.me/itskarinashay" target="_blank" rel="noopener noreferrer" class="drawer-chip" data-drawer-link>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
             <span>@itskarinashay</span>
           </a>
-          <a href="https://www.instagram.com/karissshay?fqnt=MWEwbmgyeDF6OXk5dA==" target="_blank" rel="noopener noreferrer" class="inline-icon" data-drawer-link>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <a href="https://www.instagram.com/karissshay?fqnt=MWEwbmgyeDF6OXk5dA==" target="_blank" rel="noopener noreferrer" class="drawer-chip" data-drawer-link>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"></rect>
               <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"></circle>
               <circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle>
