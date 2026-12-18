@@ -3,7 +3,7 @@
 
 Запуск из корня репо:
     python3 wfolio/build.py                       # превью: пути относительные, работает в репо
-    python3 wfolio/build.py --assets https://.../ --main / --contacts /contacts
+    python3 wfolio/build.py --assets https://.../ --main / --cases /cases --contacts /contacts
 
 Что делает:
   * у всех классов, id, CSS-переменных и анимаций появляется приставка kg-,
@@ -26,6 +26,7 @@ USED = set()
 ap = argparse.ArgumentParser()
 ap.add_argument("--assets", default="../", help="адрес, где лежат папки images/ и fonts/")
 ap.add_argument("--main", default="preview-main.html", help="адрес главной страницы на wfolio")
+ap.add_argument("--cases", default="preview-cases.html", help="адрес страницы кейсов на wfolio")
 ap.add_argument("--contacts", default="preview-contacts.html", help="адрес страницы контактов на wfolio")
 args = ap.parse_args()
 
@@ -95,7 +96,7 @@ def process_css(css):
     for name in keyframes:  # ссылки на анимации в animation: ...
         css = re.sub(r"(?<![\w-])" + name + r"(?![\w-])", P + name, css)
     css = css.replace("@keyframes " + P + P, "@keyframes " + P)
-    css = re.sub(r"--(?!kg-)([a-z][\w-]*)", r"--kg-\1", css)  # CSS-переменные
+    css = re.sub(r"(?<=[\s{;(,])--(?!kg-)([a-z][\w-]*)", r"--kg-\1", css)  # CSS-переменные
     css = css.replace('url("fonts/', 'url("' + args.assets + "fonts/")
     # компактнее: убираем лишние пробелы
     css = re.sub(r"\n\s*\n+", "\n", css)
@@ -112,6 +113,7 @@ def t_html(html):
     html = re.sub(r'href="index\.html#([^"]+)"', lambda m: f'href="{args.main}#{P}{m.group(1)}"', html)
     html = html.replace('href="index.html"', f'href="{args.main}"')
     html = html.replace('href="contacts.html"', f'href="{args.contacts}"')
+    html = html.replace('href="cases.html"', f'href="{args.cases}"')
     html = re.sub(r'(src|srcset)="images/', lambda m: f'{m.group(1)}="{args.assets}images/', html)
     return html
 
@@ -194,4 +196,5 @@ def build(page, src):
 
 
 build("main", "index.html")
+build("cases", "cases.html")
 build("contacts", "contacts.html")

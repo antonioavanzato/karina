@@ -17,6 +17,7 @@ wfolio/
     05-faq.html          FAQ (работает без скриптов)
     06-footer.html       подвал с контактами
     99-script.html       скрипт меню (вставить ПОСЛЕДНИМ блоком)
+  cases/                 ← страница кейсов (стили, меню, кейсы с фильтром, подвал, скрипт)
   contacts/              ← страница контактов
     00-styles.html, 01-header-menu.html, 02-hero.html, 03-footer.html,
     99-script.html       (скрипт меню и кнопок «скопировать»)
@@ -50,9 +51,9 @@ wfolio/
    поправлю сборщик под отдельные адреса.
 2. Пересобрать блоки с настоящими адресами:
    ```bash
-   python3 wfolio/build.py --assets https://АДРЕС-ФАЙЛОВ/ --main / --contacts /contacts
+   python3 wfolio/build.py --assets https://АДРЕС-ФАЙЛОВ/ --main / --cases /cases --contacts /contacts
    ```
-   (`--main` и `--contacts` — адреса страниц на wfolio.)
+   (`--main`, `--cases` и `--contacts` — адреса страниц на wfolio.)
 3. На каждой странице wfolio создать HTML-блоки в порядке номеров и вставить
    содержимое файлов: `00-styles` первым, `99-script` последним.
 

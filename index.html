@@ -1779,6 +1779,28 @@
         scroll-behavior: auto !important;
       }
     }
+
+    /* Link to the cases page */
+    .all-cases-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 16px;
+      padding: 10px 18px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid var(--color-outline-variant);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--color-ink);
+      transition: background-color 0.25s var(--ease-smooth), color 0.25s var(--ease-smooth), border-color 0.25s var(--ease-smooth);
+    }
+
+    .all-cases-link:hover {
+      background: var(--color-bordeaux);
+      border-color: var(--color-bordeaux);
+      color: #FFFFFF;
+    }
   </style>
 </head>
 <body>
@@ -1835,7 +1857,7 @@
           </span>
         </a>
 
-        <a href="#cases" class="drawer-link" data-drawer-link>
+        <a href="cases.html" class="drawer-link" data-drawer-link>
           <span class="drawer-link-main">
             <span class="drawer-icon-badge" aria-hidden="true">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
@@ -2037,6 +2059,10 @@
           <div>
             <div class="eyebrow-pill">Избранные дела</div>
             <h2 class="section-title">Кейсы</h2>
+            <a href="cases.html" class="all-cases-link">
+              <span>Все кейсы</span>
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </a>
           </div>
           <p class="section-subtitle">
             Каждый проект — это расследование точек роста, точная архитектура воронки и измеримый финансовый результат.
