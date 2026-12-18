@@ -1780,101 +1780,492 @@
       }
     }
 
-    /* ===== Cases page ===== */
-    .cases-page {
-      padding: 128px 0 112px;
-      min-height: calc(100vh - 180px);
-    }
-
-    .cases-page-title {
-      font-family: var(--font-display);
-      font-size: clamp(48px, 7vw, 88px);
-      font-weight: 600;
-      letter-spacing: -0.045em;
-      line-height: 1;
-      color: var(--color-ink);
-      margin-top: 18px;
-    }
-
-    .case-filter {
-      display: flex;
-      flex-wrap: wrap;
+    /* Link to the cases page */
+    .all-cases-link {
+      display: inline-flex;
+      align-items: center;
       gap: 8px;
-      margin-bottom: 32px;
-    }
-
-    .filter-chip {
+      margin-top: 16px;
       padding: 10px 18px;
       border-radius: 9999px;
-      background: rgba(255, 255, 255, 0.7);
+      background: rgba(255, 255, 255, 0.8);
       border: 1px solid var(--color-outline-variant);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--color-ink);
+      transition: background-color 0.25s var(--ease-smooth), color 0.25s var(--ease-smooth), border-color 0.25s var(--ease-smooth);
+    }
+
+    .all-cases-link:hover {
+      background: var(--color-bordeaux);
+      border-color: var(--color-bordeaux);
+      color: #FFFFFF;
+    }
+
+    /* ===== Cases page — editorial ===== */
+    .cx-page {
+      background: #F5F4F2;
+      overflow-x: clip;
+    }
+
+    /* Cover */
+    .cx-cover-wrap {
+      padding: 92px 0 0;
+    }
+
+    .cx-cover {
+      position: relative;
+      overflow: hidden;
+      border-radius: 36px;
+      padding: 40px 48px 48px;
+      min-height: 560px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: #FFFFFF;
+      background:
+        radial-gradient(ellipse at 85% 15%, rgba(158, 36, 63, 0.55), transparent 55%),
+        radial-gradient(ellipse at 10% 110%, rgba(114, 14, 38, 0.45), transparent 50%),
+        #0C0C0E;
+      box-shadow: 0 40px 80px rgba(20, 0, 8, 0.18);
+      animation: heroReveal 0.95s var(--ease-apple) both;
+    }
+
+    .cx-cover::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: linear-gradient(180deg, transparent, #000 40%, transparent);
+      -webkit-mask-image: linear-gradient(180deg, transparent, #000 40%, transparent);
+      pointer-events: none;
+    }
+
+    .cx-cover > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .cx-cover-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .cx-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .cx-kicker .status-pulse {
+      background-color: #FF8795;
+    }
+
+    .cx-kicker--muted {
+      color: rgba(255, 255, 255, 0.45);
+    }
+
+    .cx-title {
+      font-family: var(--font-display);
+      font-size: clamp(88px, 17vw, 248px);
+      font-weight: 600;
+      letter-spacing: -0.06em;
+      line-height: 0.86;
+      margin: 48px 0 40px -0.04em;
+      background: linear-gradient(180deg, #FFFFFF 30%, rgba(255, 255, 255, 0.55));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .cx-title sup {
+      font-family: var(--font-mono);
+      font-size: 0.11em;
+      font-weight: 400;
+      letter-spacing: 0;
+      vertical-align: top;
+      margin-left: 0.25em;
+      position: relative;
+      top: 0.9em;
+      color: #FF8795;
+      -webkit-text-fill-color: #FF8795;
+    }
+
+    .cx-cover-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 40px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .cx-lead {
+      max-width: 460px;
+      font-size: 17px;
+      line-height: 1.55;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .cx-stats {
+      display: flex;
+      gap: 40px;
+    }
+
+    .cx-stats div {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .cx-stats strong {
+      font-family: var(--font-display);
+      font-size: 40px;
+      font-weight: 600;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+
+    .cx-stats span {
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    /* Marquee */
+    .cx-marquee {
+      margin-top: 56px;
+      overflow: hidden;
+      background: var(--color-bordeaux);
+      transform: rotate(-1.2deg);
+      box-shadow: 0 18px 40px rgba(114, 14, 38, 0.25);
+    }
+
+    .cx-marquee-track {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      width: max-content;
+      padding: 18px 0;
+      animation: cxMarquee 38s linear infinite;
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: #FFFFFF;
+      white-space: nowrap;
+    }
+
+    .cx-star {
+      color: #FF8795;
+      font-size: 16px;
+    }
+
+    @keyframes cxMarquee {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    /* List */
+    .cx-list-section {
+      padding: 104px 0 40px;
+    }
+
+    .cx-list-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .cx-list-title {
+      font-family: var(--font-display);
+      font-size: clamp(32px, 4vw, 48px);
+      font-weight: 600;
+      letter-spacing: -0.04em;
+      color: var(--color-ink);
+    }
+
+    .cx-filter {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 5px;
+      border-radius: 9999px;
+      background: #FFFFFF;
+      border: 1px solid var(--color-outline-variant);
+    }
+
+    .cx-chip {
+      padding: 9px 18px;
+      border-radius: 9999px;
+      background: transparent;
+      border: 0;
       font-size: 14px;
       font-weight: 500;
       color: var(--color-ink-muted);
       cursor: pointer;
-      transition: background-color 0.25s var(--ease-smooth), color 0.25s var(--ease-smooth), border-color 0.25s var(--ease-smooth);
+      transition: background-color 0.3s var(--ease-smooth), color 0.3s var(--ease-smooth);
     }
 
-    .filter-chip:hover {
+    .cx-chip:hover {
       color: var(--color-ink);
-      border-color: var(--color-outline);
     }
 
-    .filter-chip.is-active {
+    .cx-chip.is-active {
       background: var(--color-ink);
-      border-color: var(--color-ink);
       color: #FFFFFF;
     }
 
-    .cases-page-grid {
-      grid-template-columns: repeat(2, 1fr);
+    .cx-list {
+      border-top: 1px solid var(--color-ink);
     }
 
-    .dossier-card.is-hidden {
+    .cx-row {
+      position: relative;
+      display: grid;
+      grid-template-columns: 120px 1fr 320px;
+      gap: 40px;
+      padding: 48px 0;
+      border-bottom: 1px solid rgba(29, 29, 31, 0.14);
+    }
+
+    .cx-row::before {
+      content: "";
+      position: absolute;
+      inset: 0 -24px;
+      border-radius: 28px;
+      background: #FFFFFF;
+      opacity: 0;
+      transform: scale(0.98);
+      transition: opacity 0.4s var(--ease-smooth), transform 0.5s var(--ease-apple);
+      z-index: 0;
+    }
+
+    .cx-row:hover::before {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .cx-row > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .cx-row.is-hidden {
       display: none;
     }
 
-    .dossier-card--next {
+    .cx-index {
+      font-family: var(--font-display);
+      font-size: 88px;
+      font-weight: 600;
+      line-height: 0.8;
+      letter-spacing: -0.06em;
+      color: transparent;
+      -webkit-text-stroke: 1.4px rgba(29, 29, 31, 0.35);
+      transition: -webkit-text-stroke-color 0.35s var(--ease-smooth), color 0.35s var(--ease-smooth);
+    }
+
+    .cx-row:hover .cx-index {
+      color: var(--color-bordeaux);
+      -webkit-text-stroke-color: var(--color-bordeaux);
+    }
+
+    .cx-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-ink-muted);
+    }
+
+    .cx-dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--color-bordeaux);
+    }
+
+    .cx-name {
+      margin: 14px 0 16px;
+      font-family: var(--font-display);
+      font-size: clamp(36px, 4.6vw, 64px);
+      font-weight: 600;
+      letter-spacing: -0.045em;
+      line-height: 1;
+      color: var(--color-ink);
+    }
+
+    .cx-desc {
+      max-width: 560px;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--color-ink-muted);
+    }
+
+    .cx-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 22px;
+    }
+
+    .cx-tag {
+      padding: 6px 12px;
+      border-radius: 9999px;
+      border: 1px solid rgba(29, 29, 31, 0.16);
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--color-ink);
+    }
+
+    .cx-result {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      text-align: right;
+    }
+
+    .cx-num {
+      font-family: var(--font-display);
+      font-size: clamp(56px, 7vw, 104px);
+      font-weight: 600;
+      letter-spacing: -0.06em;
+      line-height: 0.9;
+      color: var(--color-bordeaux);
+    }
+
+    .cx-lab {
+      margin-top: 10px;
+      font-size: 13.5px;
+      color: var(--color-ink-muted);
+    }
+
+    .cx-link {
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding-top: 28px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--color-ink);
+    }
+
+    .cx-link svg {
+      width: 44px;
+      height: 44px;
+      padding: 11px;
+      border-radius: 50%;
+      border: 1px solid rgba(29, 29, 31, 0.18);
+      transition: background-color 0.3s var(--ease-smooth), color 0.3s var(--ease-smooth), transform 0.4s var(--ease-apple), border-color 0.3s var(--ease-smooth);
+    }
+
+    .cx-row:hover .cx-link svg {
+      background: var(--color-bordeaux);
+      border-color: var(--color-bordeaux);
+      color: #FFFFFF;
+      transform: rotate(45deg);
+    }
+
+    /* CTA */
+    .cx-cta-wrap {
+      padding: 64px 0 112px;
+    }
+
+    .cx-cta {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      padding: 56px 48px;
+      border-radius: 36px;
+      color: #FFFFFF;
       background:
-        radial-gradient(circle at 86% 12%, rgba(158, 36, 63, 0.4), transparent 50%),
-        #121215;
-      border-color: rgba(255, 255, 255, 0.12);
-      color: #FFFFFF;
+        radial-gradient(ellipse at 100% 0%, rgba(255, 135, 149, 0.35), transparent 45%),
+        linear-gradient(135deg, #9E243F, #4E0015);
+      box-shadow: 0 40px 80px rgba(78, 0, 21, 0.25);
     }
 
-    .dossier-card--next .dossier-name,
-    .dossier-card--next .dossier-desc {
-      color: #FFFFFF;
+    .cx-cta-kicker {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.7);
     }
 
-    .dossier-card--next .dossier-industry,
-    .dossier-card--next .dossier-year {
-      color: rgba(255, 255, 255, 0.6);
+    .cx-cta-title {
+      font-family: var(--font-display);
+      font-size: clamp(44px, 7vw, 104px);
+      font-weight: 600;
+      letter-spacing: -0.055em;
+      line-height: 0.95;
     }
 
-    .dossier-card--next .dossier-pill {
-      background: rgba(255, 255, 255, 0.1);
+    .cx-cta-title em {
+      font-style: italic;
+      font-weight: 300;
       color: #FFDADB;
     }
 
-    .dossier-card--next .dossier-cta {
-      background: var(--color-bordeaux);
-      color: #FFFFFF;
+    .cx-cta-btn {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      padding: 10px 10px 10px 26px;
+      border-radius: 9999px;
+      background: #FFFFFF;
+      color: var(--color-ink);
+      font-size: 15px;
+      font-weight: 600;
     }
 
+    .cx-cta-btn svg {
+      width: 44px;
+      height: 44px;
+      padding: 11px;
+      border-radius: 50%;
+      background: var(--color-ink);
+      color: #FFFFFF;
+      transition: transform 0.4s var(--ease-apple);
+    }
+
+    .cx-cta:hover .cx-cta-btn svg {
+      transform: rotate(45deg);
+    }
+
+    /* Reveal */
+    .cx-reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.9s var(--ease-smooth), transform 0.9s var(--ease-apple);
+    }
+
+    .cx-reveal.is-in {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* Compact footer */
     .site-footer {
       padding: 32px 0;
       border-top: 1px solid rgba(255, 255, 255, 0.06);
-    }
-
-    @media (max-width: 768px) {
-      .cases-page {
-        padding: 96px 0 72px;
-      }
-
-      .cases-page-grid {
-        grid-template-columns: 1fr;
-      }
     }
 
     /* Active page in the drawer */
@@ -1892,6 +2283,100 @@
 
     .drawer-link.is-active .drawer-arrow {
       color: #FFFFFF;
+    }
+
+    @media (max-width: 1024px) {
+      .cx-row {
+        grid-template-columns: 80px 1fr;
+      }
+
+      .cx-result {
+        grid-column: 2;
+        align-items: flex-start;
+        text-align: left;
+      }
+
+      .cx-index {
+        font-size: 64px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .cx-cover-wrap {
+        padding-top: 80px;
+      }
+
+      .cx-cover {
+        min-height: 0;
+        padding: 28px 24px 28px;
+        border-radius: 28px;
+      }
+
+      .cx-kicker--muted {
+        display: none;
+      }
+
+      .cx-title {
+        margin: 40px 0 28px;
+      }
+
+      .cx-cover-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+      }
+
+      .cx-lead {
+        font-size: 15.5px;
+      }
+
+      .cx-stats strong {
+        font-size: 32px;
+      }
+
+      .cx-marquee-track {
+        font-size: 17px;
+        padding: 14px 0;
+      }
+
+      .cx-list-section {
+        padding-top: 72px;
+      }
+
+      .cx-row {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 36px 0;
+      }
+
+      .cx-row::before {
+        inset: 0 -12px;
+      }
+
+      .cx-result {
+        grid-column: auto;
+      }
+
+      .cx-index {
+        font-size: 52px;
+      }
+
+      .cx-cta {
+        padding: 36px 24px;
+        border-radius: 28px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cx-marquee-track {
+        animation: none;
+      }
+
+      .cx-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
     }
   </style>
 </head>
@@ -2049,158 +2534,111 @@
     </div>
   </aside>
 
-    <main>
-    <!-- Cases page: intro + filter + grid -->
-    <section class="cases-section cases-page">
+      <main class="cx-page">
+    <!-- Cover -->
+    <section class="cx-cover-wrap">
       <div class="container">
-        <div class="section-header cases-page-header">
-          <div>
-            <div class="eyebrow-pill anim-reveal">
-              <span class="status-pulse" aria-hidden="true"></span>
-              <span>Портфолио · Избранные дела</span>
-            </div>
-            <h1 class="cases-page-title anim-reveal anim-delay-1">Кейсы</h1>
+        <div class="cx-cover">
+          <div class="cx-cover-top">
+            <span class="cx-kicker"><span class="status-pulse" aria-hidden="true"></span>Портфолио · Избранные дела</span>
+            <span class="cx-kicker cx-kicker--muted">2024 — 2026</span>
           </div>
-          <p class="section-subtitle anim-reveal anim-delay-2">
-            Каждый проект — это расследование точек роста, точная архитектура воронки и измеримый финансовый результат. Подробные разборы скоро появятся.
-          </p>
+          <h1 class="cx-title">Кейсы<sup>(03)</sup></h1>
+          <div class="cx-cover-bottom">
+            <p class="cx-lead">Каждый проект — расследование точек роста, точная архитектура воронки и измеримый финансовый результат.</p>
+            <div class="cx-stats">
+              <div><strong>×3.4</strong><span>средний рост ROMI</span></div>
+              <div><strong>42</strong><span>бренда в работе</span></div>
+            </div>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <div class="case-filter anim-reveal anim-delay-3" role="group" aria-label="Фильтр по нишам">
-          <button type="button" class="filter-chip is-active" data-filter="all">Все</button>
-          <button type="button" class="filter-chip" data-filter="retail">Ритейл и бренды</button>
-          <button type="button" class="filter-chip" data-filter="medicine">Медицина</button>
-          <button type="button" class="filter-chip" data-filter="b2b">B2B</button>
+    <!-- Marquee -->
+    <div class="cx-marquee" aria-hidden="true">
+      <div class="cx-marquee-track"><span>Позиционирование</span><span class="cx-star" aria-hidden="true">✦</span><span>Бренд-стратегия</span><span class="cx-star" aria-hidden="true">✦</span><span>CRM-маркетинг</span><span class="cx-star" aria-hidden="true">✦</span><span>Performance</span><span class="cx-star" aria-hidden="true">✦</span><span>Ребрендинг</span><span class="cx-star" aria-hidden="true">✦</span><span>B2B PR</span><span class="cx-star" aria-hidden="true">✦</span><span>Контент-система</span><span class="cx-star" aria-hidden="true">✦</span><span>Омниканальные воронки</span><span class="cx-star" aria-hidden="true">✦</span><span>Позиционирование</span><span class="cx-star" aria-hidden="true">✦</span><span>Бренд-стратегия</span><span class="cx-star" aria-hidden="true">✦</span><span>CRM-маркетинг</span><span class="cx-star" aria-hidden="true">✦</span><span>Performance</span><span class="cx-star" aria-hidden="true">✦</span><span>Ребрендинг</span><span class="cx-star" aria-hidden="true">✦</span><span>B2B PR</span><span class="cx-star" aria-hidden="true">✦</span><span>Контент-система</span><span class="cx-star" aria-hidden="true">✦</span><span>Омниканальные воронки</span><span class="cx-star" aria-hidden="true">✦</span></div>
+    </div>
+
+    <!-- Case list -->
+    <section class="cx-list-section">
+      <div class="container">
+        <div class="cx-list-head">
+          <h2 class="cx-list-title">Избранные проекты</h2>
+          <div class="cx-filter" role="group" aria-label="Фильтр по нишам">
+            <button type="button" class="cx-chip is-active" data-filter="all">Все</button>
+            <button type="button" class="cx-chip" data-filter="retail">Бренды</button>
+            <button type="button" class="cx-chip" data-filter="medicine">Медицина</button>
+            <button type="button" class="cx-chip" data-filter="b2b">B2B</button>
+          </div>
         </div>
-
-        <div class="cases-grid cases-page-grid">
-          <!-- Case 1 -->
-          <article class="dossier-card" data-cat="retail">
-            <div>
-              <div class="dossier-top">
-                <span class="dossier-pill">ДЕЛО № 01</span>
-                <span class="dossier-year">2025</span>
-              </div>
-              <div class="dossier-industry">Нишевая парфюмерия</div>
-              <h3 class="dossier-name">Maison Noir</h3>
-              <div class="dossier-chart-box">
-                <div>
-                  <div class="dossier-result-num">+240%</div>
-                  <div class="dossier-result-label">к выручке за 6 мес.</div>
-                </div>
-                <svg width="76" height="36" viewBox="0 0 76 36" fill="none" aria-hidden="true">
-                  <path d="M2 32C14 30 22 24 34 22C46 20 56 10 74 4" stroke="#720E26" stroke-width="2.4" stroke-linecap="round"></path>
-                  <circle cx="74" cy="4" r="3" fill="#720E26"></circle>
-                </svg>
-              </div>
-              <p class="dossier-desc">
-                Вывод селективного бренда на рынок и создание закрытого клуба лояльных покупателей. Пересобрали визуальный код и запустили омниканальную воронку.
-              </p>
-              <div class="dossier-tags">
-                <span class="dossier-tag">Позиционирование</span>
-                <span class="dossier-tag">CRM-маркетинг</span>
-              </div>
+        <div class="cx-list">
+          <article class="cx-row cx-reveal" data-cat="retail">
+            <div class="cx-index">01</div>
+            <div class="cx-main">
+              <div class="cx-meta"><span>Нишевая парфюмерия</span><span class="cx-dot" aria-hidden="true"></span><span>2025</span></div>
+              <h2 class="cx-name">Maison Noir</h2>
+              <p class="cx-desc">Вывод селективного бренда на рынок и создание закрытого клуба лояльных покупателей. Пересобрали визуальный код и запустили омниканальную воронку.</p>
+              <div class="cx-tags"><span class="cx-tag">Позиционирование</span><span class="cx-tag">CRM-маркетинг</span><span class="cx-tag">Визуальный код</span></div>
             </div>
-            <a href="contacts.html" class="dossier-cta">
-              <span>Обсудить похожий проект</span>
-              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-            </a>
+            <div class="cx-result">
+              <div class="cx-num">+240%</div>
+              <div class="cx-lab">к выручке за 6 месяцев</div>
+              <a href="contacts.html" class="cx-link">
+                <span>Обсудить похожий проект</span>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              </a>
+            </div>
           </article>
-
-          <!-- Case 2 -->
-          <article class="dossier-card" data-cat="medicine">
-            <div>
-              <div class="dossier-top">
-                <span class="dossier-pill">ДЕЛО № 02</span>
-                <span class="dossier-year">2024</span>
-              </div>
-              <div class="dossier-industry">Эстетическая медицина</div>
-              <h3 class="dossier-name">Vespera Clinic</h3>
-              <div class="dossier-chart-box">
-                <div>
-                  <div class="dossier-result-num">−38%</div>
-                  <div class="dossier-result-label">стоимость привлечения</div>
-                </div>
-                <svg width="76" height="36" viewBox="0 0 76 36" fill="none" aria-hidden="true">
-                  <path d="M2 6C16 8 28 14 40 20C52 26 62 29 74 31" stroke="#720E26" stroke-width="2.4" stroke-linecap="round"></path>
-                  <circle cx="74" cy="31" r="3" fill="#720E26"></circle>
-                </svg>
-              </div>
-              <p class="dossier-desc">
-                Ребрендинг позиционирования и перестройка performance-маркетинга для клиники премиум-класса. Сместили фокус со скидок на экспертность врачей.
-              </p>
-              <div class="dossier-tags">
-                <span class="dossier-tag">Performance</span>
-                <span class="dossier-tag">Ребрендинг</span>
-              </div>
+          <article class="cx-row cx-reveal" data-cat="medicine">
+            <div class="cx-index">02</div>
+            <div class="cx-main">
+              <div class="cx-meta"><span>Эстетическая медицина</span><span class="cx-dot" aria-hidden="true"></span><span>2024</span></div>
+              <h2 class="cx-name">Vespera Clinic</h2>
+              <p class="cx-desc">Ребрендинг позиционирования и перестройка performance-маркетинга для клиники премиум-класса. Сместили фокус со скидок на экспертность врачей.</p>
+              <div class="cx-tags"><span class="cx-tag">Performance</span><span class="cx-tag">Ребрендинг</span></div>
             </div>
-            <a href="contacts.html" class="dossier-cta">
-              <span>Обсудить похожий проект</span>
-              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-            </a>
+            <div class="cx-result">
+              <div class="cx-num">−38%</div>
+              <div class="cx-lab">к стоимости привлечения</div>
+              <a href="contacts.html" class="cx-link">
+                <span>Обсудить похожий проект</span>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              </a>
+            </div>
           </article>
-
-          <!-- Case 3 -->
-          <article class="dossier-card" data-cat="b2b">
-            <div>
-              <div class="dossier-top">
-                <span class="dossier-pill">ДЕЛО № 03</span>
-                <span class="dossier-year">2024</span>
-              </div>
-              <div class="dossier-industry">Архитектурное бюро</div>
-              <h3 class="dossier-name">Aura Architecture</h3>
-              <div class="dossier-chart-box">
-                <div>
-                  <div class="dossier-result-num">14</div>
-                  <div class="dossier-result-label">контрактов за год</div>
-                </div>
-                <svg width="76" height="36" viewBox="0 0 76 36" fill="none" aria-hidden="true">
-                  <rect x="4" y="24" width="10" height="10" rx="2" fill="#D2D2D7"></rect>
-                  <rect x="20" y="18" width="10" height="16" rx="2" fill="#D2D2D7"></rect>
-                  <rect x="36" y="12" width="10" height="22" rx="2" fill="#9E243F"></rect>
-                  <rect x="52" y="4" width="10" height="30" rx="2" fill="#720E26"></rect>
-                </svg>
-              </div>
-              <p class="dossier-desc">
-                Контент-система и деловой PR для привлечения крупных коммерческих девелоперов. Выстроили воронку доверия через публикации и закрытые презентации.
-              </p>
-              <div class="dossier-tags">
-                <span class="dossier-tag">B2B PR</span>
-                <span class="dossier-tag">Контент-система</span>
-              </div>
+          <article class="cx-row cx-reveal" data-cat="b2b">
+            <div class="cx-index">03</div>
+            <div class="cx-main">
+              <div class="cx-meta"><span>Архитектурное бюро</span><span class="cx-dot" aria-hidden="true"></span><span>2024</span></div>
+              <h2 class="cx-name">Aura Architecture</h2>
+              <p class="cx-desc">Контент-система и деловой PR для привлечения крупных коммерческих девелоперов. Выстроили воронку доверия через публикации и закрытые презентации.</p>
+              <div class="cx-tags"><span class="cx-tag">B2B PR</span><span class="cx-tag">Контент-система</span></div>
             </div>
-            <a href="contacts.html" class="dossier-cta">
-              <span>Обсудить похожий проект</span>
-              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-            </a>
-          </article>
-          <!-- Next case CTA -->
-          <article class="dossier-card dossier-card--next" data-cat="all">
-            <div>
-              <div class="dossier-top">
-                <span class="dossier-pill">ДЕЛО № 04</span>
-                <span class="dossier-year">2026</span>
-              </div>
-              <div class="dossier-industry">Ваша ниша</div>
-              <h3 class="dossier-name">Ваш бренд</h3>
-              <p class="dossier-desc">
-                Следующий кейс может быть вашим. Расскажите о задаче — разберём точки роста и предложим формат работы.
-              </p>
+            <div class="cx-result">
+              <div class="cx-num">14</div>
+              <div class="cx-lab">крупных контрактов за год</div>
+              <a href="contacts.html" class="cx-link">
+                <span>Обсудить похожий проект</span>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              </a>
             </div>
-            <a href="contacts.html" class="dossier-cta">
-              <span>Обсудить проект</span>
-              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-            </a>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cx-cta-wrap">
+      <div class="container">
+        <a href="contacts.html" class="cx-cta cx-reveal">
+          <span class="cx-cta-kicker">Дело № 04</span>
+          <span class="cx-cta-title">Ваш бренд —<br>следующий <em>кейс</em></span>
+          <span class="cx-cta-btn">
+            <span>Обсудить проект</span>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </span>
+        </a>
       </div>
     </section>
   </main>
@@ -2276,20 +2714,31 @@
           setDrawer(false);
         }
       });
-
       /* 2. Case filter */
       var chips = document.querySelectorAll('[data-filter]');
-      var cases = document.querySelectorAll('[data-cat]');
+      var rows = document.querySelectorAll('[data-cat]');
       chips.forEach(function (chip) {
         chip.addEventListener('click', function () {
           var f = chip.getAttribute('data-filter');
           chips.forEach(function (c) { c.classList.toggle('is-active', c === chip); });
-          cases.forEach(function (card) {
-            var cat = card.getAttribute('data-cat');
-            card.classList.toggle('is-hidden', !(f === 'all' || cat === f || cat === 'all'));
+          rows.forEach(function (row) {
+            row.classList.toggle('is-hidden', f !== 'all' && row.getAttribute('data-cat') !== f);
           });
         });
       });
+
+      /* 3. Reveal on scroll */
+      var reveal = document.querySelectorAll('.cx-reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
+          });
+        }, { threshold: 0.15 });
+        reveal.forEach(function (el) { io.observe(el); });
+      } else {
+        reveal.forEach(function (el) { el.classList.add('is-in'); });
+      }
     })();
   </script>
 
