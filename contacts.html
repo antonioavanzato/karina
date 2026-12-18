@@ -1093,7 +1093,7 @@
 
     .brief-grid {
       display: grid;
-      grid-template-columns: 1.18fr 0.82fr;
+      grid-template-columns: 1fr;
       gap: 20px;
       align-items: stretch;
     }
@@ -2103,6 +2103,12 @@
         scroll-behavior: auto !important;
       }
     }
+
+    /* Contacts: compact footer without CTA block */
+    .site-footer {
+      padding: 32px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
   </style>
 </head>
 <body id="top">
@@ -2246,7 +2252,7 @@
             </svg>
             <span>@itskarinashay</span>
           </a>
-          <a href="https://www.instagram.com/karissshay?fqnt=MWEwbmgyeDF6OXk5dA==" target="_blank" rel="noopener noreferrer" class="drawer-chip" data-drawer-link>
+          <a href="https://www.instagram.com/karissshay/" target="_blank" rel="noopener noreferrer" class="drawer-chip" data-drawer-link>
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"></rect>
               <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"></circle>
@@ -2273,7 +2279,7 @@
               Обсудим ваш <span class="accent-word">бренд</span> и точку роста.
             </h1>
             <p class="hero-bio anim-reveal anim-delay-2">
-              Открыта к новым стратегическим проектам и CMO-сопровождению. Выберите удобный канал для быстрой связи или заполните короткий бриф — я лично отвечу в течение рабочего дня.
+              Напишите в удобный канал или заполните короткий бриф — я лично отвечу в течение рабочего дня.
             </p>
             <div class="hero-actions anim-reveal anim-delay-3">
               <a href="#brief" class="btn-primary">
@@ -2285,44 +2291,6 @@
               <a href="https://t.me/itskarinashay" target="_blank" rel="noopener noreferrer" class="btn-secondary">
                 <span>Написать в Telegram</span>
               </a>
-            </div>
-            <div class="hero-metrics anim-reveal anim-delay-4">
-              <div class="metric-tile">
-                <div class="metric-head">
-                  <div class="metric-val"><span>&lt;</span> 2 ч</div>
-                  <span class="metric-icon" aria-hidden="true">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
-                      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"></circle>
-                      <path d="M12 7V12L15 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
-                    </svg>
-                  </span>
-                </div>
-                <div class="metric-label">среднее время ответа в будни</div>
-              </div>
-              <div class="metric-tile">
-                <div class="metric-head">
-                  <div class="metric-val">40 <span>мин</span></div>
-                  <span class="metric-icon" aria-hidden="true">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
-                      <rect x="3" y="4" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.8"></rect>
-                      <path d="M3 10H21M8 2V6M16 2V6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
-                    </svg>
-                  </span>
-                </div>
-                <div class="metric-label">установочная диагностика проекта</div>
-              </div>
-              <div class="metric-tile">
-                <div class="metric-head">
-                  <div class="metric-val">МСК <span>/</span> DXB</div>
-                  <span class="metric-icon" aria-hidden="true">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
-                      <path d="M12 21C15.5 17.4 19 14.1764 19 10.2C19 6.22355 15.866 3 12 3C8.13401 3 5 6.22355 5 10.2C5 14.1764 8.5 17.4 12 21Z" stroke="currentColor" stroke-width="1.8"></path>
-                      <circle cx="12" cy="10" r="2.2" fill="currentColor"></circle>
-                    </svg>
-                  </span>
-                </div>
-                <div class="metric-label">очные встречи и работа по всему миру</div>
-              </div>
             </div>
           </div>
 
@@ -2340,7 +2308,7 @@
               </div>
               <div class="concierge-status-pill">
                 <span class="status-pulse" aria-hidden="true"></span>
-                <span>На связи сейчас</span>
+                <span>Ответ в течение дня</span>
               </div>
             </div>
 
@@ -2412,7 +2380,7 @@
               </div>
 
               <div class="concierge-row">
-                <a href="https://www.instagram.com/karissshay?fqnt=MWEwbmgyeDF6OXk5dA==" target="_blank" rel="noopener noreferrer" class="concierge-row-left">
+                <a href="https://www.instagram.com/karissshay/" target="_blank" rel="noopener noreferrer" class="concierge-row-left">
                   <span class="concierge-row-icon" aria-hidden="true">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
                       <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.7"></rect>
@@ -2426,170 +2394,14 @@
                   </div>
                 </a>
                 <div class="concierge-row-actions">
-                  <a href="https://www.instagram.com/karissshay?fqnt=MWEwbmgyeDF6OXk5dA==" target="_blank" rel="noopener noreferrer" class="mini-action-btn" aria-label="Открыть Instagram">
+                  <a href="https://www.instagram.com/karissshay/" target="_blank" rel="noopener noreferrer" class="mini-action-btn" aria-label="Открыть Instagram">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                       <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
                     </svg>
                   </a>
                 </div>
               </div>
-            </div>
-
-            <div class="concierge-note">
-              <span>Конфиденциальность по умолчанию</span>
-              <strong>NDA по запросу</strong>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Block 2: Contact Dossiers -->
-    <section class="cases-section" id="channels">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <div class="eyebrow-pill">Прямая линия</div>
-            <h2 class="section-title">Каналы связи</h2>
-          </div>
-          <p class="section-subtitle">
-            Каждый канал настроен под свой формат общения: от оперативного диалога в мессенджере до официальных брифов и личных встреч.
-          </p>
-        </div>
-
-        <div class="cases-grid">
-          <!-- Channel 1 -->
-          <article class="dossier-card">
-            <div>
-              <div class="dossier-top">
-                <span class="dossier-pill">КАНАЛ № 01</span>
-                <span class="dossier-year">24/7</span>
-              </div>
-              <div class="dossier-industry">Оперативная переписка</div>
-              <h3 class="dossier-name">Telegram</h3>
-              <div class="dossier-chart-box">
-                <div>
-                  <div class="dossier-result-num">@itskarinashay</div>
-                  <div class="dossier-result-label">самый быстрый способ начать диалог</div>
-                </div>
-                <span class="dossier-icon-badge" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                    <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
-                </span>
-              </div>
-              <p class="dossier-desc">
-                Подходит для первого знакомства, обмена голосовыми сообщениями, ссылками на ваш проект и согласования слота на установочный созвон.
-              </p>
-              <div class="dossier-tags">
-                <span class="dossier-tag">Быстрый ответ</span>
-                <span class="dossier-tag">Голосовые / файлы</span>
-              </div>
-            </div>
-            <div class="dossier-actions">
-              <a href="https://t.me/itskarinashay" target="_blank" rel="noopener noreferrer" class="dossier-cta">
-                <span>Написать в Telegram</span>
-                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                  <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
-              </a>
-              <button type="button" class="dossier-copy-btn" data-copy="@itskarinashay" aria-label="Скопировать ник Telegram">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.7"></rect>
-                  <path d="M5 15H4C2.89543 15 2 14.1046 2 13V4C2 2.89543 2.89543 2 4 2H13C14.1046 2 15 2.89543 15 4V5" stroke="currentColor" stroke-width="1.7"></path>
-                </svg>
-              </button>
-            </div>
-          </article>
-
-          <!-- Channel 2 -->
-          <article class="dossier-card">
-            <div>
-              <div class="dossier-top">
-                <span class="dossier-pill">КАНАЛ № 02</span>
-                <span class="dossier-year">ОФИЦИАЛЬНО</span>
-              </div>
-              <div class="dossier-industry">Брифы, презентации, NDA</div>
-              <h3 class="dossier-name">Электронная почта</h3>
-              <div class="dossier-chart-box">
-                <div>
-                  <div class="dossier-result-num">karina@grishay-brand.ru</div>
-                  <div class="dossier-result-label">для документов и тендеров</div>
-                </div>
-                <span class="dossier-icon-badge" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                    <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.7"></rect>
-                    <path d="M3 7L12 13L21 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
-                  </svg>
-                </span>
-              </div>
-              <p class="dossier-desc">
-                Оптимальный канал для отправки презентаций компании, технических заданий, приглашений к партнёрству и запросов на выступления.
-              </p>
-              <div class="dossier-tags">
-                <span class="dossier-tag">ТЗ и презентации</span>
-                <span class="dossier-tag">PR и медиа</span>
-              </div>
-            </div>
-            <div class="dossier-actions">
-              <a href="mailto:karina@grishay-brand.ru" class="dossier-cta">
-                <span>Отправить письмо</span>
-                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                  <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
-              </a>
-              <button type="button" class="dossier-copy-btn" data-copy="karina@grishay-brand.ru" aria-label="Скопировать e-mail">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.7"></rect>
-                  <path d="M5 15H4C2.89543 15 2 14.1046 2 13V4C2 2.89543 2.89543 2 4 2H13C14.1046 2 15 2.89543 15 4V5" stroke="currentColor" stroke-width="1.7"></path>
-                </svg>
-              </button>
-            </div>
-          </article>
-
-          <!-- Channel 3 -->
-          <article class="dossier-card">
-            <div>
-              <div class="dossier-top">
-                <span class="dossier-pill">КАНАЛ № 03</span>
-                <span class="dossier-year">10:00–19:00</span>
-              </div>
-              <div class="dossier-industry">Голос и деловые звонки</div>
-              <h3 class="dossier-name">Телефон и встреча</h3>
-              <div class="dossier-chart-box">
-                <div>
-                  <div class="dossier-result-num">+7 (995) 948-79-60</div>
-                  <div class="dossier-result-label">Пн–Пт · МСК (UTC+3)</div>
-                </div>
-                <span class="dossier-icon-badge" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                    <path d="M22 16.92V19.92C22 20.48 21.56 20.93 21 20.97C20.5 21 20.09 21 19.86 21C10.55 21 3 13.45 3 4.14C3 3.91 3 3.5 3.03 3C3.07 2.44 3.52 2 4.08 2H7.08C7.56 2 7.98 2.34 8.06 2.81C8.21 3.74 8.5 4.65 8.91 5.49C9.08 5.84 8.99 6.26 8.71 6.54L7.21 8.04C8.65 10.97 11.03 13.35 13.96 14.79L15.46 13.29C15.74 13.01 16.16 12.92 16.51 13.09C17.35 13.5 18.26 13.79 19.19 13.94C19.66 14.02 20 14.44 20 14.92Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"></path>
-                  </svg>
-                </span>
-              </div>
-              <p class="dossier-desc">
-                Если задачу проще проговорить голосом или договориться об очной встрече в Москве или Дубае. Также провожу видеозвонки в Zoom и Google Meet.
-              </p>
-              <div class="dossier-tags">
-                <span class="dossier-tag">Звонок</span>
-                <span class="dossier-tag">Zoom / Офлайн</span>
-              </div>
-            </div>
-            <div class="dossier-actions">
-              <a href="tel:+79959487960" class="dossier-cta">
-                <span>Позвонить сейчас</span>
-                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                  <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
-              </a>
-              <button type="button" class="dossier-copy-btn" data-copy="+7 (995) 948-79-60" aria-label="Скопировать номер телефона">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.7"></rect>
-                  <path d="M5 15H4C2.89543 15 2 14.1046 2 13V4C2 2.89543 2.89543 2 4 2H13C14.1046 2 15 2.89543 15 4V5" stroke="currentColor" stroke-width="1.7"></path>
-                </svg>
-              </button>
-            </div>
-          </article>
+            </div>          </div>
         </div>
       </div>
     </section>
@@ -2688,150 +2500,6 @@
               </div>
             </div>
           </div>
-
-          <!-- Right Card: What happens next -->
-          <div class="offer-card">
-            <div>
-              <div class="offer-top">
-                <div class="offer-top-lead">
-                  <span class="offer-icon-box" aria-hidden="true">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"></circle>
-                      <path d="M12 7V12L15 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
-                    </svg>
-                  </span>
-                  <span class="offer-badge">02 · ПРОЦЕСС</span>
-                </div>
-                <span class="offer-duration">Прозрачные этапы</span>
-              </div>
-              <h3 class="offer-title">Что происходит после обращения</h3>
-              <p class="offer-desc">
-                Без навязчивых продаж и шаблонных скриптов. Вы общаетесь напрямую с бренд-стратегом.
-              </p>
-
-              <div class="steps-stack">
-                <div class="step-item">
-                  <span class="step-num">01</span>
-                  <div>
-                    <div class="step-title">Анализ вводных до созвона</div>
-                    <div class="step-desc">Изучаю сайт, соцсети и текущее позиционирование бренда, чтобы на встрече сразу перейти к сути.</div>
-                  </div>
-                </div>
-                <div class="step-item">
-                  <span class="step-num">02</span>
-                  <div>
-                    <div class="step-title">Установочная сессия · 40 минут</div>
-                    <div class="step-desc">Обсуждаем цели, точки утечки бюджета и оптимальный формат работы под ваши ресурсы.</div>
-                  </div>
-                </div>
-                <div class="step-item">
-                  <span class="step-num">03</span>
-                  <div>
-                    <div class="step-title">Дорожная карта и смета</div>
-                    <div class="step-desc">В течение 24 часов вы получаете предложение с этапами, сроками и прозрачными KPI.</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="offer-bottom">
-              <div>
-                <div class="offer-price">Быстрее в Telegram?</div>
-                <div class="offer-duration">@itskarinashay · ответ до 2 часов</div>
-              </div>
-              <a href="https://t.me/itskarinashay" target="_blank" rel="noopener noreferrer" class="offer-icon-btn" aria-label="Перейти в Telegram">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Block 4: Locations & Communication FAQ -->
-    <section class="faq-section" id="locations">
-      <div class="container">
-        <div class="faq-grid">
-          <div>
-            <div class="eyebrow-pill">География и встречи</div>
-            <h2 class="section-title faq-title">Где мы можем встретиться</h2>
-            <p class="section-subtitle">
-              Веду проекты по всему миру в онлайн-формате, а также провожу личные стратегические сессии в Москве и Дубае.
-            </p>
-
-            <div class="location-tiles">
-              <div class="location-tile">
-                <div class="location-city">Москва</div>
-                <div class="location-tz">UTC+3 · Офлайн / Онлайн</div>
-                <div class="location-desc">Очные встречи с основателями, бренд-сессии и аудит команд в центре города.</div>
-              </div>
-              <div class="location-tile">
-                <div class="location-city">Дубай</div>
-                <div class="location-tz">UTC+4 · Офлайн / Онлайн</div>
-                <div class="location-desc">Запуск и масштабирование премиальных проектов на рынке ОАЭ и MENA.</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-list">
-            <details class="faq-item" open>
-              <summary>
-                <span>Как быстро вы отвечаете на сообщения?</span>
-                <span class="faq-icon" aria-hidden="true">
-                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-                    <path d="M6 1V11M1 6H11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
-                  </svg>
-                </span>
-              </summary>
-              <div class="faq-answer">
-                В будние дни с 10:00 до 19:00 по Москве я отвечаю в Telegram в течение 1–2 часов. Заявки по электронной почте обрабатываю в течение рабочего дня.
-              </div>
-            </details>
-
-            <details class="faq-item">
-              <summary>
-                <span>Платная ли первая установочная встреча?</span>
-                <span class="faq-icon" aria-hidden="true">
-                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-                    <path d="M6 1V11M1 6H11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
-                  </svg>
-                </span>
-              </summary>
-              <div class="faq-answer">
-                Первая 40-минутная установочная встреча-знакомство бесплатна: мы сверяем задачи бизнеса, обсуждаем текущую ситуацию и определяем подходящий формат сотрудничества.
-              </div>
-            </details>
-
-            <details class="faq-item">
-              <summary>
-                <span>Можно ли подписать NDA до обсуждения деталей?</span>
-                <span class="faq-icon" aria-hidden="true">
-                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-                    <path d="M6 1V11M1 6H11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
-                  </svg>
-                </span>
-              </summary>
-              <div class="faq-answer">
-                Да, конечно. Пришлите ваш шаблон соглашения на почту karina@grishay-brand.ru или в Telegram перед отправкой закрытых цифр и презентаций — я подпишу его до начала работы.
-              </div>
-            </details>
-
-            <details class="faq-item">
-              <summary>
-                <span>Вы работаете с клиентами за пределами РФ и ОАЭ?</span>
-                <span class="faq-icon" aria-hidden="true">
-                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-                    <path d="M6 1V11M1 6H11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
-                  </svg>
-                </span>
-              </summary>
-              <div class="faq-answer">
-                Да, выстроена комфортная дистанционная работа с брендами из Европы, США и СНГ. Все спринты, аналитика и презентации ведутся в онлайне с учётом вашего часового пояса.
-              </div>
-            </details>
-          </div>
         </div>
       </div>
     </section>
@@ -2840,42 +2508,6 @@
   <!-- Footer / Contacts -->
   <footer class="site-footer" id="contacts">
     <div class="container">
-      <div class="footer-top">
-        <div>
-          <div class="eyebrow-pill footer-eyebrow">Контакты</div>
-          <h2 class="footer-cta-title">Обсудим <span>ваш</span> бренд?</h2>
-        </div>
-        <div class="footer-contacts">
-          <a href="mailto:karina@grishay-brand.ru" class="footer-pill">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.7"></rect>
-              <path d="M3 7L12 13L21 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
-            </svg>
-            <span>karina@grishay-brand.ru</span>
-          </a>
-          <a href="tel:+79959487960" class="footer-pill">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M22 16.92V19.92C22 20.48 21.56 20.93 21 20.97C20.5 21 20.09 21 19.86 21C10.55 21 3 13.45 3 4.14C3 3.91 3 3.5 3.03 3C3.07 2.44 3.52 2 4.08 2H7.08C7.56 2 7.98 2.34 8.06 2.81C8.21 3.74 8.5 4.65 8.91 5.49C9.08 5.84 8.99 6.26 8.71 6.54L7.21 8.04C8.65 10.97 11.03 13.35 13.96 14.79L15.46 13.29C15.74 13.01 16.16 12.92 16.51 13.09C17.35 13.5 18.26 13.79 19.19 13.94C19.66 14.02 20 14.44 20 14.92Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"></path>
-            </svg>
-            <span>+7 (995) 948-79-60</span>
-          </a>
-          <a href="https://t.me/itskarinashay" target="_blank" rel="noopener noreferrer" class="footer-pill">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
-            </svg>
-            <span>@itskarinashay</span>
-          </a>
-          <a href="https://www.instagram.com/karissshay?fqnt=MWEwbmgyeDF6OXk5dA==" target="_blank" rel="noopener noreferrer" class="footer-pill">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.7"></rect>
-              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"></circle>
-              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle>
-            </svg>
-            <span>@karissshay</span>
-          </a>
-        </div>
-      </div>
-
       <div class="footer-bottom">
         <span>© 2026 Карина Гришай · Маркетинг и бренд-стратегия</span>
         <div class="footer-socials">
@@ -2884,7 +2516,7 @@
               <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
           </a>
-          <a href="https://www.instagram.com/karissshay?fqnt=MWEwbmgyeDF6OXk5dA==" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram @karissshay">
+          <a href="https://www.instagram.com/karissshay/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram @karissshay">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.7"></rect>
               <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"></circle>
