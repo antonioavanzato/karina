@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="394 298 233 224" width="233" height="224" fill="none" role="img" aria-label="Karina Grishay">
+  <g id="monogram" stroke-linecap="butt" stroke-linejoin="miter">
+    <line x1="402" y1="306" x2="402" y2="514" stroke="#14191E" stroke-width="9.5"/>
+    <line x1="402" y1="454" x2="541" y2="315" stroke="#14191E" stroke-width="9.5"/>
+    <line x1="459" y1="402" x2="557" y2="500" stroke="#536470" stroke-width="9.5"/>
+    <path d="M 612 346 A 102 102 0 1 0 618 474 L 618 410" stroke="#14191E" stroke-width="9.5"/>
+    <line x1="622.75" y1="410" x2="564" y2="410" stroke="#536470" stroke-width="9.5"/>
+    <circle cx="536" cy="410" r="12.5" fill="#536470"/>
+  </g>
+</svg>

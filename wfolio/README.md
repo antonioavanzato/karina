@@ -44,7 +44,7 @@ wfolio/
 ## Как перенести
 
 1. Загрузить в wfolio файлы (через медиатеку или файловое хранилище):
-   `images/image_1.png`, `images/karina.webp`, `images/karina.jpg`,
+   `images/logo-mark.svg`, `images/karina.webp`, `images/karina.jpg`,
    `fonts/inter-cyrillic-wght-normal.woff2`, `fonts/inter-latin-wght-normal.woff2`.
    Важно, чтобы у них был общий адрес-папка, например `https://.../files/`
    и внутри `images/...` и `fonts/...`. Если wfolio так не умеет, напиши мне:
