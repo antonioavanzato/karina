@@ -1,0 +1,65 @@
+<!-- Блок «Скрипт страницы (вставить последним)» для wfolio. Сгенерирован wfolio/build.py, правьте исходники index.html / contacts.html -->
+<script>
+    (function () {
+      /* 1. Glass Drawer */
+      var drawer = document.getElementById('kg-glassDrawer');
+      var backdrop = document.getElementById('kg-drawerBackdrop');
+      var openBtn = document.getElementById('kg-menuOpenBtn');
+      var closeBtn = document.getElementById('kg-menuCloseBtn');
+      var drawerLinks = document.querySelectorAll('[data-drawer-link]');
+
+      function setDrawer(open) {
+        if (!drawer || !backdrop || !openBtn) return;
+        drawer.classList.toggle('kg-is-open', open);
+        backdrop.classList.toggle('kg-is-open', open);
+        drawer.setAttribute('aria-hidden', String(!open));
+        backdrop.setAttribute('aria-hidden', String(!open));
+        openBtn.setAttribute('aria-expanded', String(open));
+        document.body.style.overflow = open ? 'hidden' : '';
+      }
+
+      if (openBtn) {
+        openBtn.addEventListener('click', function () {
+          setDrawer(!drawer.classList.contains('kg-is-open'));
+        });
+      }
+
+      if (closeBtn) {
+        closeBtn.addEventListener('click', function () {
+          setDrawer(false);
+        });
+      }
+
+      if (backdrop) {
+        backdrop.addEventListener('click', function () {
+          setDrawer(false);
+        });
+      }
+
+      drawerLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          setDrawer(false);
+        });
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && drawer && drawer.classList.contains('kg-is-open')) {
+          setDrawer(false);
+        }
+      });
+
+      /* 2. Case filter */
+      var chips = document.querySelectorAll('[data-filter]');
+      var cases = document.querySelectorAll('[data-cat]');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var f = chip.getAttribute('data-filter');
+          chips.forEach(function (c) { c.classList.toggle('kg-is-active', c === chip); });
+          cases.forEach(function (card) {
+            var cat = card.getAttribute('data-cat');
+            card.classList.toggle('kg-is-hidden', !(f === 'all' || cat === f || cat === 'all'));
+          });
+        });
+      });
+    })();
+  </script>

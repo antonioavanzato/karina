@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Превью wfolio · Кейсы — Карина Гришай · Маркетолог и бренд-стратег</title>
+<style>body{margin:0}</style>
+</head>
+<body>
+<link rel="preload" href="../fonts/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face {
+ font-family: "Inter";
+ font-style: normal;
+ font-display: swap;
+ font-weight: 100 900;
+ src: url("../fonts/inter-cyrillic-wght-normal.woff2") format("woff2");
+ unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+ }
+@font-face {
+ font-family: "Inter";
+ font-style: normal;
+ font-display: swap;
+ font-weight: 100 900;
+ src: url("../fonts/inter-latin-wght-normal.woff2") format("woff2");
+ unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD, U+20BD;
+ }
+.kg-root {
+ --kg-color-bordeaux: #720E26;
+ --kg-color-bordeaux-deep: #4E0015;
+ --kg-color-bordeaux-light: #9E243F;
+ --kg-color-bordeaux-tint: #FFDADB;
+ --kg-color-bg: #FFFFFF;
+ --kg-color-surface: #F5F5F7;
+ --kg-color-surface-low: #EFEFF2;
+ --kg-color-ink: #1D1D1F;
+ --kg-color-ink-muted: #57575C;
+ --kg-color-outline: #D2D2D7;
+ --kg-color-outline-variant: #E5E5EA;
+ --kg-color-dark-bg: #0E0E10;
+ --kg-color-dark-surface: #141416;
+ --kg-color-dark-card: #1C1C1F;
+ --kg-color-dark-ink: #F5F5F7;
+ --kg-color-dark-muted: #A1A1A6;
+ --kg-color-dark-outline: rgba(255, 255, 255, 0.1);
+ --kg-font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Helvetica Neue", Arial, sans-serif;
+ --kg-font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif;
+ --kg-font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+ --kg-ease-apple: cubic-bezier(0.16, 1, 0.3, 1);
+ --kg-ease-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+ }
+:where(.kg-root) *, :where(.kg-root) *::before, :where(.kg-root) *::after {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+ }
+.kg-root {
+ scroll-behavior: smooth;
+ font-size: 16px;
+ background-color: var(--kg-color-bg);
+ color: var(--kg-color-ink);
+ -webkit-font-smoothing: antialiased;
+ -moz-osx-font-smoothing: grayscale;
+ text-rendering: optimizeLegibility;
+ }
+.kg-root {
+ font-family: var(--kg-font-body);
+ line-height: 1.5;
+ overflow-x: hidden;
+ -webkit-tap-highlight-color: transparent;
+ }
+:where(.kg-root) img {
+ display: block;
+ max-width: 100%;
+ }
+:where(.kg-root) a {
+ color: inherit;
+ text-decoration: none;
+ }
+:where(.kg-root) button {
+ font: inherit;
+ color: inherit;
+ background: none;
+ border: none;
+ cursor: pointer;
+ }
+.kg-container {
+ width: 100%;
+ max-width: 1240px;
+ margin: 0 auto;
+ padding: 0 40px;
+ }
+.kg-top-logo-bar {
+ position: absolute;
+ top: 18px;
+ left: 0;
+ right: 0;
+ z-index: 20;
+ pointer-events: none;
+ animation: kg-headerDrop 0.75s var(--kg-ease-apple) both;
+ }
+.kg-header-inner {
+ width: 100%;
+ max-width: 1240px;
+ margin: 0 auto;
+ padding: 0 40px;
+ display: flex;
+ align-items: center;
+ }
+.kg-brand-mark {
+ pointer-events: auto;
+ display: inline-flex;
+ align-items: center;
+ transition: opacity 0.25s var(--kg-ease-smooth), transform 0.3s var(--kg-ease-apple);
+ }
+.kg-brand-mark:hover {
+ opacity: 0.82;
+ transform: translateY(-1px);
+ }
+.kg-brand-logo-img {
+ height: 36px;
+ width: auto;
+ object-fit: contain;
+ mix-blend-mode: multiply;
+ display: block;
+ flex-shrink: 0;
+ }
+.kg-brand-dot {
+ width: 8px;
+ height: 8px;
+ border-radius: 9999px;
+ background-color: var(--kg-color-bordeaux);
+ box-shadow: 0 0 12px rgba(255, 135, 149, 0.7);
+ display: inline-block;
+ }
+.kg-status-pulse {
+ width: 6px;
+ height: 6px;
+ border-radius: 9999px;
+ background-color: var(--kg-color-bordeaux);
+ animation: kg-pulseDot 2.4s ease-in-out infinite;
+ flex-shrink: 0;
+ }
+.kg-menu-trigger {
+ position: fixed;
+ top: 16px;
+ right: max(40px, calc((100vw - 1240px) / 2 + 40px));
+ z-index: 90;
+ display: inline-flex;
+ align-items: center;
+ gap: 10px;
+ height: 40px;
+ padding: 5px 5px 5px 16px;
+ border-radius: 9999px;
+ background: rgba(255, 255, 255, 0.76);
+ backdrop-filter: saturate(180%) blur(18px);
+ -webkit-backdrop-filter: saturate(180%) blur(18px);
+ border: 1px solid rgba(0, 0, 0, 0.09);
+ color: var(--kg-color-ink);
+ font-size: 13px;
+ font-weight: 600;
+ letter-spacing: -0.01em;
+ box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+ animation: kg-headerDrop 0.75s var(--kg-ease-apple) both;
+ transition: transform 0.3s var(--kg-ease-apple), border-color 0.25s var(--kg-ease-smooth), box-shadow 0.3s var(--kg-ease-apple), background-color 0.25s var(--kg-ease-smooth);
+ }
+.kg-menu-trigger:hover {
+ transform: translateY(-1px);
+ background: rgba(255, 255, 255, 0.92);
+ border-color: rgba(114, 14, 38, 0.32);
+ box-shadow: 0 8px 24px rgba(114, 14, 38, 0.14), inset 0 1px 0 rgba(255, 255, 255, 1);
+ }
+.kg-menu-lines {
+ width: 28px;
+ height: 28px;
+ border-radius: 9999px;
+ background: linear-gradient(180deg, #861530 0%, #720E26 100%);
+ box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+ display: inline-flex;
+ flex-direction: column;
+ align-items: flex-end;
+ justify-content: center;
+ gap: 3.5px;
+ padding: 0 8px;
+ transition: transform 0.3s var(--kg-ease-apple), filter 0.25s var(--kg-ease-smooth);
+ }
+.kg-menu-trigger:hover .kg-menu-lines {
+ filter: brightness(1.08);
+ }
+.kg-menu-lines span {
+ display: block;
+ height: 1.5px;
+ width: 100%;
+ border-radius: 2px;
+ background-color: #FFFFFF;
+ transition: width 0.3s var(--kg-ease-apple);
+ }
+.kg-menu-lines span:last-child {
+ width: 68%;
+ }
+.kg-menu-trigger:hover .kg-menu-lines span:last-child {
+ width: 100%;
+ }
+.kg-drawer-brand .kg-brand-dot {
+ background-color: rgba(255, 255, 255, 0.7);
+ box-shadow: none;
+ }
+.kg-drawer-backdrop {
+ position: fixed;
+ inset: 0;
+ z-index: 110;
+ background: rgba(10, 10, 14, 0.42);
+ backdrop-filter: blur(8px);
+ -webkit-backdrop-filter: blur(8px);
+ opacity: 0;
+ pointer-events: none;
+ transition: opacity 0.42s var(--kg-ease-smooth);
+ }
+.kg-drawer-backdrop.kg-is-open {
+ opacity: 1;
+ pointer-events: auto;
+ }
+.kg-glass-drawer {
+ position: fixed;
+ top: 14px;
+ right: 14px;
+ bottom: 14px;
+ width: min(420px, calc(100vw - 28px));
+ z-index: 120;
+ border-radius: 28px;
+ background:
+ linear-gradient(160deg, rgba(255, 255, 255, 0.10), rgba(255, 255, 255, 0.02) 60%),
+ rgba(58, 58, 62, 0.62);
+ backdrop-filter: saturate(0%) blur(40px);
+ -webkit-backdrop-filter: saturate(0%) blur(40px);
+ border: 1px solid rgba(255, 255, 255, 0.16);
+ box-shadow:
+ -24px 16px 64px rgba(0, 0, 0, 0.48),
+ inset 0 1px 0 rgba(255, 255, 255, 0.18),
+ inset 1px 0 0 rgba(255, 255, 255, 0.08);
+ color: var(--kg-color-dark-ink);
+ overflow: hidden;
+ transform: translateX(calc(100% + 28px)) scale(0.97);
+ opacity: 0;
+ pointer-events: none;
+ transition: transform 0.56s var(--kg-ease-apple), opacity 0.38s var(--kg-ease-smooth);
+ }
+.kg-glass-drawer.kg-is-open {
+ transform: translateX(0) scale(1);
+ opacity: 1;
+ pointer-events: auto;
+ }
+.kg-drawer-inner {
+ height: 100%;
+ overflow-y: auto;
+ overscroll-behavior: contain;
+ scrollbar-width: thin;
+ scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
+ display: flex;
+ flex-direction: column;
+ padding: 22px 26px 26px;
+ }
+.kg-drawer-top {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding-bottom: 18px;
+ border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+ }
+.kg-drawer-brand {
+ font-family: var(--kg-font-display);
+ font-size: 17px;
+ font-weight: 600;
+ letter-spacing: -0.02em;
+ color: #FFFFFF;
+ display: inline-flex;
+ align-items: center;
+ gap: 10px;
+ }
+.kg-drawer-close {
+ display: inline-flex;
+ align-items: center;
+ justify-content: center;
+ width: 38px;
+ height: 38px;
+ border-radius: 9999px;
+ background: rgba(255, 255, 255, 0.1);
+ border: 1px solid rgba(255, 255, 255, 0.16);
+ box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+ color: #FFFFFF;
+ transition: background 0.25s var(--kg-ease-smooth), border-color 0.25s var(--kg-ease-smooth), transform 0.35s var(--kg-ease-apple);
+ }
+.kg-drawer-close:hover {
+ background: rgba(255, 255, 255, 0.2);
+ border-color: rgba(255, 255, 255, 0.3);
+ transform: rotate(90deg);
+ }
+.kg-drawer-nav {
+ display: flex;
+ flex-direction: column;
+ gap: 10px;
+ padding: 22px 0;
+ flex: 1;
+ }
+.kg-drawer-link {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 14px;
+ padding: 13px 16px;
+ border-radius: 18px;
+ background: rgba(255, 255, 255, 0.055);
+ border: 1px solid rgba(255, 255, 255, 0.08);
+ box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+ transition: background-color 0.3s var(--kg-ease-smooth), border-color 0.3s var(--kg-ease-smooth), transform 0.4s var(--kg-ease-apple), opacity 0.35s var(--kg-ease-apple), box-shadow 0.3s var(--kg-ease-smooth);
+ }
+.kg-drawer-link:hover {
+ background: rgba(255, 255, 255, 0.12);
+ border-color: rgba(255, 255, 255, 0.2);
+ box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+ transform: translateX(-4px);
+ }
+.kg-drawer-link-main {
+ display: inline-flex;
+ align-items: center;
+ gap: 14px;
+ }
+.kg-drawer-icon-badge {
+ width: 38px;
+ height: 38px;
+ border-radius: 12px;
+ background: rgba(255, 255, 255, 0.08);
+ border: 1px solid rgba(255, 255, 255, 0.1);
+ display: inline-flex;
+ align-items: center;
+ justify-content: center;
+ color: rgba(255, 255, 255, 0.78);
+ flex-shrink: 0;
+ transition: background-color 0.25s var(--kg-ease-smooth), border-color 0.25s var(--kg-ease-smooth), color 0.25s var(--kg-ease-smooth);
+ }
+.kg-drawer-link:hover .kg-drawer-icon-badge {
+ background: rgba(255, 255, 255, 0.16);
+ border-color: rgba(255, 255, 255, 0.24);
+ color: #FFFFFF;
+ }
+.kg-drawer-label {
+ font-family: var(--kg-font-display);
+ font-size: 18px;
+ font-weight: 600;
+ letter-spacing: -0.02em;
+ color: #FFFFFF;
+ }
+.kg-drawer-link-meta {
+ display: inline-flex;
+ align-items: center;
+ gap: 10px;
+ }
+.kg-drawer-num {
+ font-family: var(--kg-font-mono);
+ font-size: 11px;
+ letter-spacing: 0.08em;
+ color: rgba(255, 255, 255, 0.5);
+ }
+.kg-drawer-arrow {
+ color: rgba(255, 255, 255, 0.42);
+ transition: transform 0.3s var(--kg-ease-apple), color 0.25s var(--kg-ease-smooth);
+ }
+.kg-drawer-link:hover .kg-drawer-arrow {
+ color: #FFFFFF;
+ transform: translate(2px, -2px);
+ }
+.kg-drawer-footer {
+ display: flex;
+ flex-direction: column;
+ align-items: flex-start;
+ gap: 12px;
+ padding: 16px;
+ border-radius: 20px;
+ background: rgba(255, 255, 255, 0.045);
+ border: 1px solid rgba(255, 255, 255, 0.08);
+ font-size: 12.5px;
+ color: var(--kg-color-dark-muted);
+ }
+.kg-drawer-footer-links {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 8px;
+ width: 100%;
+ }
+.kg-drawer-chip {
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+ padding: 7px 12px;
+ border-radius: 9999px;
+ background: rgba(255, 255, 255, 0.07);
+ border: 1px solid rgba(255, 255, 255, 0.11);
+ font-size: 12.5px;
+ font-weight: 500;
+ color: #F5F5F7;
+ transition: background-color 0.25s var(--kg-ease-smooth), border-color 0.25s var(--kg-ease-smooth), color 0.25s var(--kg-ease-smooth);
+ }
+.kg-drawer-chip:hover {
+ background: rgba(255, 255, 255, 0.16);
+ border-color: rgba(255, 255, 255, 0.26);
+ color: #FFFFFF;
+ }
+.kg-eyebrow-pill {
+ display: inline-flex;
+ align-items: center;
+ gap: 8px;
+ padding: 6px 14px;
+ border-radius: 9999px;
+ background: rgba(114, 14, 38, 0.08);
+ backdrop-filter: blur(12px);
+ -webkit-backdrop-filter: blur(12px);
+ border: 1px solid rgba(114, 14, 38, 0.16);
+ font-size: 12px;
+ font-weight: 600;
+ letter-spacing: -0.01em;
+ color: var(--kg-color-bordeaux);
+ margin-bottom: 24px;
+ width: fit-content;
+ }
+.kg-cases-section {
+ padding: 104px 0;
+ background:
+ radial-gradient(circle at 16% 24%, rgba(114, 14, 38, 0.06), transparent 44%),
+ radial-gradient(circle at 86% 78%, rgba(29, 29, 31, 0.05), transparent 46%),
+ #F0F0F4;
+ }
+.kg-section-header {
+ display: flex;
+ align-items: flex-end;
+ justify-content: space-between;
+ gap: 32px;
+ margin-bottom: 48px;
+ }
+.kg-section-subtitle {
+ max-width: 42ch;
+ font-size: 16px;
+ line-height: 1.5;
+ letter-spacing: -0.01em;
+ color: var(--kg-color-ink-muted);
+ }
+.kg-cases-grid {
+ display: grid;
+ grid-template-columns: repeat(3, 1fr);
+ gap: 24px;
+ align-items: stretch;
+ }
+.kg-dossier-card {
+ background: rgba(255, 255, 255, 0.74);
+ backdrop-filter: saturate(180%) blur(22px);
+ -webkit-backdrop-filter: saturate(180%) blur(22px);
+ border: 1px solid rgba(255, 255, 255, 0.9);
+ border-radius: 22px;
+ padding: 28px;
+ display: flex;
+ flex-direction: column;
+ justify-content: space-between;
+ box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+ transition: transform 0.4s var(--kg-ease-apple), box-shadow 0.4s var(--kg-ease-apple), border-color 0.3s var(--kg-ease-smooth), background 0.3s var(--kg-ease-smooth);
+ }
+.kg-dossier-card:hover {
+ transform: translateY(-6px);
+ background: rgba(255, 255, 255, 0.88);
+ box-shadow: 0 22px 48px rgba(0, 0, 0, 0.09), inset 0 1px 0 rgba(255, 255, 255, 1);
+ border-color: rgba(114, 14, 38, 0.32);
+ }
+.kg-dossier-top {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ margin-bottom: 20px;
+ }
+.kg-dossier-pill {
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+ padding: 5px 12px;
+ border-radius: 9999px;
+ background: rgba(114, 14, 38, 0.09);
+ color: var(--kg-color-bordeaux);
+ font-family: var(--kg-font-mono);
+ font-size: 11px;
+ font-weight: 600;
+ letter-spacing: 0.04em;
+ }
+.kg-dossier-year {
+ font-family: var(--kg-font-mono);
+ font-size: 12px;
+ color: var(--kg-color-ink-muted);
+ }
+.kg-dossier-industry {
+ font-size: 13px;
+ font-weight: 500;
+ color: var(--kg-color-ink-muted);
+ margin-bottom: 6px;
+ }
+.kg-dossier-name {
+ font-family: var(--kg-font-display);
+ font-size: 26px;
+ font-weight: 600;
+ letter-spacing: -0.025em;
+ line-height: 1.15;
+ color: var(--kg-color-ink);
+ margin-bottom: 14px;
+ }
+.kg-dossier-chart-box {
+ padding: 16px 18px;
+ border-radius: 14px;
+ background: rgba(245, 245, 247, 0.7);
+ backdrop-filter: blur(12px);
+ -webkit-backdrop-filter: blur(12px);
+ border: 1px solid rgba(0, 0, 0, 0.05);
+ margin-bottom: 18px;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 12px;
+ }
+.kg-dossier-result-num {
+ font-family: var(--kg-font-display);
+ font-size: 32px;
+ font-weight: 600;
+ letter-spacing: -0.03em;
+ line-height: 1;
+ color: var(--kg-color-bordeaux);
+ font-variant-numeric: tabular-nums;
+ margin-bottom: 4px;
+ }
+.kg-dossier-result-label {
+ font-size: 12px;
+ color: var(--kg-color-ink-muted);
+ }
+.kg-dossier-desc {
+ font-size: 14.5px;
+ line-height: 1.55;
+ color: var(--kg-color-ink-muted);
+ margin-bottom: 22px;
+ }
+.kg-dossier-tags {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 6px;
+ margin-bottom: 22px;
+ }
+.kg-dossier-tag {
+ padding: 4px 10px;
+ border-radius: 9999px;
+ background: rgba(245, 245, 247, 0.85);
+ border: 1px solid rgba(0, 0, 0, 0.05);
+ font-size: 11.5px;
+ font-weight: 500;
+ color: var(--kg-color-ink);
+ }
+.kg-dossier-cta {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding: 12px 16px;
+ border-radius: 12px;
+ background: rgba(245, 245, 247, 0.85);
+ font-size: 13.5px;
+ font-weight: 600;
+ color: var(--kg-color-ink);
+ transition: background-color 0.25s var(--kg-ease-smooth), color 0.25s var(--kg-ease-smooth);
+ }
+.kg-dossier-card:hover .kg-dossier-cta {
+ background: var(--kg-color-bordeaux);
+ color: #FFFFFF;
+ }
+.kg-site-footer {
+ background:
+ radial-gradient(circle at 20% 0%, rgba(114, 14, 38, 0.16), transparent 45%),
+ var(--kg-color-dark-bg);
+ color: var(--kg-color-dark-ink);
+ padding: 88px 0 44px;
+ }
+.kg-footer-bottom {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ font-size: 12.5px;
+ color: var(--kg-color-dark-muted);
+ }
+.kg-footer-socials {
+ display: flex;
+ gap: 10px;
+ }
+.kg-social-icon-btn {
+ width: 38px;
+ height: 38px;
+ border-radius: 9999px;
+ background: rgba(255, 255, 255, 0.08);
+ backdrop-filter: blur(14px);
+ -webkit-backdrop-filter: blur(14px);
+ border: 1px solid rgba(255, 255, 255, 0.14);
+ display: inline-flex;
+ align-items: center;
+ justify-content: center;
+ color: var(--kg-color-dark-ink);
+ transition: background-color 0.25s var(--kg-ease-smooth), border-color 0.25s var(--kg-ease-smooth), transform 0.3s var(--kg-ease-apple);
+ }
+.kg-social-icon-btn:hover {
+ background: var(--kg-color-bordeaux);
+ border-color: var(--kg-color-bordeaux);
+ color: #FFFFFF;
+ transform: translateY(-2px);
+ }
+@keyframes kg-headerDrop {
+ from {
+ opacity: 0;
+ transform: translateY(-16px);
+ }
+ to {
+ opacity: 1;
+ transform: translateY(0);
+ }
+ }
+@keyframes kg-heroReveal {
+ from {
+ opacity: 0;
+ transform: translateY(28px) scale(0.985);
+ }
+ to {
+ opacity: 1;
+ transform: translateY(0) scale(1);
+ }
+ }
+@keyframes kg-portraitSettle {
+ from {
+ opacity: 0;
+ transform: translateY(24px) scale(1.035);
+ }
+ to {
+ opacity: 1;
+ transform: translateY(0) scale(1);
+ }
+ }
+@keyframes kg-glassSlideUp {
+ from {
+ opacity: 0;
+ transform: translateY(16px);
+ }
+ to {
+ opacity: 1;
+ transform: translateY(0);
+ }
+ }
+@keyframes kg-luxuryRise {
+ from {
+ opacity: 0;
+ transform: translateY(26px) scale(0.985);
+ }
+ to {
+ opacity: 1;
+ transform: translateY(0) scale(1);
+ }
+ }
+@keyframes kg-pulseDot {
+ 0%, 100% {
+ opacity: 1;
+ transform: scale(1);
+ }
+ 50% {
+ opacity: 0.45;
+ transform: scale(0.82);
+ }
+ }
+@keyframes kg-faqFade {
+ from {
+ opacity: 0;
+ transform: translateY(-6px);
+ }
+ to {
+ opacity: 1;
+ transform: translateY(0);
+ }
+ }
+.kg-anim-reveal {
+ animation: kg-heroReveal 0.95s var(--kg-ease-apple) both;
+ }
+.kg-anim-delay-1 { animation-delay: 0.09s; }
+.kg-anim-delay-2 { animation-delay: 0.18s; }
+.kg-anim-delay-3 { animation-delay: 0.27s; }
+.kg-dossier-card {
+ animation: kg-luxuryRise 0.85s var(--kg-ease-apple) both;
+ }
+.kg-dossier-card:nth-child(1) { animation-delay: 0.1s; }
+.kg-dossier-card:nth-child(2) { animation-delay: 0.18s; }
+.kg-dossier-card:nth-child(3) { animation-delay: 0.26s; }
+.kg-glass-drawer .kg-drawer-link {
+ opacity: 0;
+ transform: translateX(22px);
+ }
+.kg-glass-drawer.kg-is-open .kg-drawer-link {
+ opacity: 1;
+ transform: translateX(0);
+ }
+.kg-glass-drawer.kg-is-open .kg-drawer-link:nth-child(1) { transition-delay: 0.07s; }
+.kg-glass-drawer.kg-is-open .kg-drawer-link:nth-child(2) { transition-delay: 0.11s; }
+.kg-glass-drawer.kg-is-open .kg-drawer-link:nth-child(3) { transition-delay: 0.15s; }
+.kg-glass-drawer.kg-is-open .kg-drawer-link:nth-child(4) { transition-delay: 0.19s; }
+.kg-glass-drawer.kg-is-open .kg-drawer-link:nth-child(5) { transition-delay: 0.23s; }
+@media (max-width: 1024px) {.kg-cases-grid {
+ grid-template-columns: 1fr;
+ }
+ }
+@media (max-width: 768px) {.kg-top-logo-bar {
+ top: 12px;
+ }
+.kg-container, .kg-header-inner {
+ padding-left: 18px;
+ padding-right: 18px;
+ }
+.kg-brand-logo-img {
+ height: 32px;
+ }
+.kg-menu-trigger {
+ top: 12px;
+ right: 18px;
+ height: 36px;
+ padding: 4px 4px 4px 13px;
+ font-size: 12.5px;
+ gap: 8px;
+ }
+.kg-menu-lines {
+ width: 26px;
+ height: 26px;
+ }
+.kg-glass-drawer {
+ top: 10px;
+ right: 10px;
+ bottom: 10px;
+ width: min(390px, calc(100vw - 20px));
+ border-radius: 26px;
+ }
+.kg-drawer-inner {
+ padding: 18px 18px 20px;
+ }
+.kg-drawer-nav {
+ padding: 16px 0;
+ gap: 8px;
+ }
+.kg-drawer-link {
+ padding: 11px 14px;
+ border-radius: 16px;
+ }
+.kg-drawer-icon-badge {
+ width: 34px;
+ height: 34px;
+ border-radius: 10px;
+ }
+.kg-drawer-label {
+ font-size: 17px;
+ }
+.kg-drawer-footer {
+ padding: 14px;
+ border-radius: 18px;
+ }
+.kg-cases-section {
+ padding: 68px 0;
+ }
+.kg-section-header {
+ flex-direction: column;
+ align-items: flex-start;
+ gap: 12px;
+ margin-bottom: 28px;
+ }
+.kg-eyebrow-pill {
+ margin-bottom: 12px;
+ padding: 5px 12px;
+ font-size: 11.5px;
+ }
+.kg-section-subtitle {
+ font-size: 15px;
+ }
+.kg-cases-grid {
+ gap: 16px;
+ }
+.kg-dossier-card {
+ padding: 22px;
+ border-radius: 20px;
+ }
+.kg-dossier-name {
+ font-size: 23px;
+ }
+.kg-dossier-result-num {
+ font-size: 28px;
+ }
+.kg-site-footer {
+ padding: 60px 0 36px;
+ }
+.kg-footer-bottom {
+ flex-direction: column;
+ align-items: flex-start;
+ gap: 14px;
+ }
+ }
+@media (prefers-reduced-motion: reduce) {:where(.kg-root) *, :where(.kg-root) *::before, :where(.kg-root) *::after {
+ animation-duration: 0.01ms !important;
+ transition-duration: 0.01ms !important;
+ scroll-behavior: auto !important;
+ }
+ }
+.kg-cases-page {
+ padding: 128px 0 112px;
+ min-height: calc(100vh - 180px);
+ }
+.kg-cases-page-title {
+ font-family: var(--kg-font-display);
+ font-size: clamp(48px, 7vw, 88px);
+ font-weight: 600;
+ letter-spacing: -0.045em;
+ line-height: 1;
+ color: var(--kg-color-ink);
+ margin-top: 18px;
+ }
+.kg-case-filter {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 8px;
+ margin-bottom: 32px;
+ }
+.kg-filter-chip {
+ padding: 10px 18px;
+ border-radius: 9999px;
+ background: rgba(255, 255, 255, 0.7);
+ border: 1px solid var(--kg-color-outline-variant);
+ font-size: 14px;
+ font-weight: 500;
+ color: var(--kg-color-ink-muted);
+ cursor: pointer;
+ transition: background-color 0.25s var(--kg-ease-smooth), color 0.25s var(--kg-ease-smooth), border-color 0.25s var(--kg-ease-smooth);
+ }
+.kg-filter-chip:hover {
+ color: var(--kg-color-ink);
+ border-color: var(--kg-color-outline);
+ }
+.kg-filter-chip.kg-is-active {
+ background: var(--kg-color-ink);
+ border-color: var(--kg-color-ink);
+ color: #FFFFFF;
+ }
+.kg-cases-page-grid {
+ grid-template-columns: repeat(2, 1fr);
+ }
+.kg-dossier-card--next {
+ background:
+ radial-gradient(circle at 86% 12%, rgba(158, 36, 63, 0.4), transparent 50%),
+ #121215;
+ border-color: rgba(255, 255, 255, 0.12);
+ color: #FFFFFF;
+ }
+.kg-dossier-card--next .kg-dossier-name, .kg-dossier-card--next .kg-dossier-desc {
+ color: #FFFFFF;
+ }
+.kg-dossier-card--next .kg-dossier-industry, .kg-dossier-card--next .kg-dossier-year {
+ color: rgba(255, 255, 255, 0.6);
+ }
+.kg-dossier-card--next .kg-dossier-pill {
+ background: rgba(255, 255, 255, 0.1);
+ color: #FFDADB;
+ }
+.kg-dossier-card--next .kg-dossier-cta {
+ background: var(--kg-color-bordeaux);
+ color: #FFFFFF;
+ }
+.kg-site-footer {
+ padding: 32px 0;
+ border-top: 1px solid rgba(255, 255, 255, 0.06);
+ }
+@media (max-width: 768px) {.kg-cases-page {
+ padding: 96px 0 72px;
+ }
+.kg-cases-page-grid {
+ grid-template-columns: 1fr;
+ }
+ }
+.kg-drawer-link.kg-is-active {
+ background: rgba(255, 255, 255, 0.12);
+ border-color: rgba(255, 255, 255, 0.2);
+ box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+ }
+.kg-drawer-link.kg-is-active .kg-drawer-icon-badge {
+ background: rgba(255, 255, 255, 0.16);
+ border-color: rgba(255, 255, 255, 0.24);
+ color: #FFFFFF;
+ }
+.kg-drawer-link.kg-is-active .kg-drawer-arrow {
+ color: #FFFFFF;
+ }
+</style>
+
+<div class="kg-root" id="kg-top">
+<!-- Non-Floating Top Logo Only -->
+  <header class="kg-top-logo-bar">
+    <div class="kg-header-inner">
+      <a href="preview-main.html" class="kg-brand-mark" aria-label="Карина Гришай — на главную">
+        <img src="../images/image_1.png" alt="Логотип Карины Гришай" class="kg-brand-logo-img">
+      </a>
+    </div>
+  </header>
+
+  <!-- Floating Fixed Menu Button Only -->
+  <button type="button" class="kg-menu-trigger" id="kg-menuOpenBtn" aria-expanded="false" aria-controls="kg-glassDrawer">
+    <span>Меню</span>
+    <span class="kg-menu-lines" aria-hidden="true">
+      <span></span>
+      <span></span>
+    </span>
+  </button>
+
+  <!-- Frosted Glass Backdrop & Floating Rounded Slide-In Drawer -->
+  <div class="kg-drawer-backdrop" id="kg-drawerBackdrop" aria-hidden="true"></div>
+  <aside class="kg-glass-drawer" id="kg-glassDrawer" aria-label="Навигация сайта" aria-hidden="true">
+    <div class="kg-drawer-inner">
+      <div class="kg-drawer-top">
+        <a href="preview-main.html" class="kg-drawer-brand" data-drawer-link>
+          <span>KARINA GRISHAY</span>
+          <span class="kg-brand-dot" aria-hidden="true"></span>
+        </a>
+        <button type="button" class="kg-drawer-close" id="kg-menuCloseBtn" aria-label="Закрыть меню">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <path d="M1 1L13 13M13 1L1 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="kg-drawer-nav" aria-label="Основные разделы">
+        <a href="preview-main.html" class="kg-drawer-link" data-drawer-link>
+          <span class="kg-drawer-link-main">
+            <span class="kg-drawer-icon-badge" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <path d="M3 10.5L12 3L21 10.5V20C21 20.5523 20.5523 21 20 21H15V14H9V21H4C3.44772 21 3 20.5523 3 20V10.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+            <span class="kg-drawer-label">Главная</span>
+          </span>
+          <span class="kg-drawer-link-meta">
+            <span class="kg-drawer-num">01</span>
+            <svg class="kg-drawer-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+        </a>
+
+        <a href="#kg-top" class="kg-drawer-link kg-is-active" aria-current="page" data-drawer-link>
+          <span class="kg-drawer-link-main">
+            <span class="kg-drawer-icon-badge" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <path d="M3 7C3 5.89543 3.89543 5 5 5H9.5L11.5 7.5H19C20.1046 7.5 21 8.39543 21 9.5V18C21 19.1046 20.1046 20 19 20H5C3.89543 20 3 19.1046 3 18V7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+            <span class="kg-drawer-label">Кейсы</span>
+          </span>
+          <span class="kg-drawer-link-meta">
+            <span class="kg-drawer-num">02</span>
+            <svg class="kg-drawer-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+        </a>
+
+        <a href="preview-main.html#kg-offer" class="kg-drawer-link" data-drawer-link>
+          <span class="kg-drawer-link-main">
+            <span class="kg-drawer-icon-badge" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+            <span class="kg-drawer-label">Прайс</span>
+          </span>
+          <span class="kg-drawer-link-meta">
+            <span class="kg-drawer-num">03</span>
+            <svg class="kg-drawer-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+        </a>
+
+        <a href="preview-main.html#kg-faq" class="kg-drawer-link" data-drawer-link>
+          <span class="kg-drawer-link-main">
+            <span class="kg-drawer-icon-badge" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <path d="M21 15C21 16.1046 20.1046 17 19 17H8L3 21V5C3 3.89543 3.89543 3 5 3H19C20.1046 3 21 3.89543 21 5V15Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+            <span class="kg-drawer-label">FAQ</span>
+          </span>
+          <span class="kg-drawer-link-meta">
+            <span class="kg-drawer-num">04</span>
+            <svg class="kg-drawer-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+        </a>
+
+        <a href="preview-contacts.html" class="kg-drawer-link" data-drawer-link>
+          <span class="kg-drawer-link-main">
+            <span class="kg-drawer-icon-badge" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+            <span class="kg-drawer-label">Контакты</span>
+          </span>
+          <span class="kg-drawer-link-meta">
+            <span class="kg-drawer-num">05</span>
+            <svg class="kg-drawer-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+        </a>
+      </nav>
+
+      <div class="kg-drawer-footer">
+        <span>Персональный маркетинг для премиальных брендов</span>
+        <div class="kg-drawer-footer-links">
+          <a href="mailto:karina@grishay-brand.ru" class="kg-drawer-chip">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"></rect>
+              <path d="M3 7L12 13L21 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+            </svg>
+            <span>Почта</span>
+          </a>
+          <a href="https://t.me/itskarinashay" target="_blank" rel="noopener noreferrer" class="kg-drawer-chip" data-drawer-link>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <span>Telegram</span>
+          </a>
+          <a href="https://www.instagram.com/karissshay/" target="_blank" rel="noopener noreferrer" class="kg-drawer-chip" data-drawer-link>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"></rect>
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"></circle>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle>
+            </svg>
+            <span>Instagram</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<div class="kg-root">
+<section class="kg-cases-section kg-cases-page">
+      <div class="kg-container">
+        <div class="kg-section-header kg-cases-page-header">
+          <div>
+            <div class="kg-eyebrow-pill kg-anim-reveal">
+              <span class="kg-status-pulse" aria-hidden="true"></span>
+              <span>Портфолио · Избранные дела</span>
+            </div>
+            <h1 class="kg-cases-page-title kg-anim-reveal kg-anim-delay-1">Кейсы</h1>
+          </div>
+          <p class="kg-section-subtitle kg-anim-reveal kg-anim-delay-2">
+            Каждый проект — это расследование точек роста, точная архитектура воронки и измеримый финансовый результат. Подробные разборы скоро появятся.
+          </p>
+        </div>
+
+        <div class="kg-case-filter kg-anim-reveal kg-anim-delay-3" role="group" aria-label="Фильтр по нишам">
+          <button type="button" class="kg-filter-chip kg-is-active" data-filter="all">Все</button>
+          <button type="button" class="kg-filter-chip" data-filter="retail">Ритейл и бренды</button>
+          <button type="button" class="kg-filter-chip" data-filter="medicine">Медицина</button>
+          <button type="button" class="kg-filter-chip" data-filter="b2b">B2B</button>
+        </div>
+
+        <div class="kg-cases-grid kg-cases-page-grid">
+          <!-- Case 1 -->
+          <article class="kg-dossier-card" data-cat="retail">
+            <div>
+              <div class="kg-dossier-top">
+                <span class="kg-dossier-pill">ДЕЛО № 01</span>
+                <span class="kg-dossier-year">2025</span>
+              </div>
+              <div class="kg-dossier-industry">Нишевая парфюмерия</div>
+              <h3 class="kg-dossier-name">Maison Noir</h3>
+              <div class="kg-dossier-chart-box">
+                <div>
+                  <div class="kg-dossier-result-num">+240%</div>
+                  <div class="kg-dossier-result-label">к выручке за 6 мес.</div>
+                </div>
+                <svg width="76" height="36" viewBox="0 0 76 36" fill="none" aria-hidden="true">
+                  <path d="M2 32C14 30 22 24 34 22C46 20 56 10 74 4" stroke="#720E26" stroke-width="2.4" stroke-linecap="round"></path>
+                  <circle cx="74" cy="4" r="3" fill="#720E26"></circle>
+                </svg>
+              </div>
+              <p class="kg-dossier-desc">
+                Вывод селективного бренда на рынок и создание закрытого клуба лояльных покупателей. Пересобрали визуальный код и запустили омниканальную воронку.
+              </p>
+              <div class="kg-dossier-tags">
+                <span class="kg-dossier-tag">Позиционирование</span>
+                <span class="kg-dossier-tag">CRM-маркетинг</span>
+              </div>
+            </div>
+            <a href="preview-contacts.html" class="kg-dossier-cta">
+              <span>Обсудить похожий проект</span>
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Case 2 -->
+          <article class="kg-dossier-card" data-cat="medicine">
+            <div>
+              <div class="kg-dossier-top">
+                <span class="kg-dossier-pill">ДЕЛО № 02</span>
+                <span class="kg-dossier-year">2024</span>
+              </div>
+              <div class="kg-dossier-industry">Эстетическая медицина</div>
+              <h3 class="kg-dossier-name">Vespera Clinic</h3>
+              <div class="kg-dossier-chart-box">
+                <div>
+                  <div class="kg-dossier-result-num">−38%</div>
+                  <div class="kg-dossier-result-label">стоимость привлечения</div>
+                </div>
+                <svg width="76" height="36" viewBox="0 0 76 36" fill="none" aria-hidden="true">
+                  <path d="M2 6C16 8 28 14 40 20C52 26 62 29 74 31" stroke="#720E26" stroke-width="2.4" stroke-linecap="round"></path>
+                  <circle cx="74" cy="31" r="3" fill="#720E26"></circle>
+                </svg>
+              </div>
+              <p class="kg-dossier-desc">
+                Ребрендинг позиционирования и перестройка performance-маркетинга для клиники премиум-класса. Сместили фокус со скидок на экспертность врачей.
+              </p>
+              <div class="kg-dossier-tags">
+                <span class="kg-dossier-tag">Performance</span>
+                <span class="kg-dossier-tag">Ребрендинг</span>
+              </div>
+            </div>
+            <a href="preview-contacts.html" class="kg-dossier-cta">
+              <span>Обсудить похожий проект</span>
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Case 3 -->
+          <article class="kg-dossier-card" data-cat="b2b">
+            <div>
+              <div class="kg-dossier-top">
+                <span class="kg-dossier-pill">ДЕЛО № 03</span>
+                <span class="kg-dossier-year">2024</span>
+              </div>
+              <div class="kg-dossier-industry">Архитектурное бюро</div>
+              <h3 class="kg-dossier-name">Aura Architecture</h3>
+              <div class="kg-dossier-chart-box">
+                <div>
+                  <div class="kg-dossier-result-num">14</div>
+                  <div class="kg-dossier-result-label">контрактов за год</div>
+                </div>
+                <svg width="76" height="36" viewBox="0 0 76 36" fill="none" aria-hidden="true">
+                  <rect x="4" y="24" width="10" height="10" rx="2" fill="#D2D2D7"></rect>
+                  <rect x="20" y="18" width="10" height="16" rx="2" fill="#D2D2D7"></rect>
+                  <rect x="36" y="12" width="10" height="22" rx="2" fill="#9E243F"></rect>
+                  <rect x="52" y="4" width="10" height="30" rx="2" fill="#720E26"></rect>
+                </svg>
+              </div>
+              <p class="kg-dossier-desc">
+                Контент-система и деловой PR для привлечения крупных коммерческих девелоперов. Выстроили воронку доверия через публикации и закрытые презентации.
+              </p>
+              <div class="kg-dossier-tags">
+                <span class="kg-dossier-tag">B2B PR</span>
+                <span class="kg-dossier-tag">Контент-система</span>
+              </div>
+            </div>
+            <a href="preview-contacts.html" class="kg-dossier-cta">
+              <span>Обсудить похожий проект</span>
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </article>
+          <!-- Next case CTA -->
+          <article class="kg-dossier-card kg-dossier-card--next" data-cat="all">
+            <div>
+              <div class="kg-dossier-top">
+                <span class="kg-dossier-pill">ДЕЛО № 04</span>
+                <span class="kg-dossier-year">2026</span>
+              </div>
+              <div class="kg-dossier-industry">Ваша ниша</div>
+              <h3 class="kg-dossier-name">Ваш бренд</h3>
+              <p class="kg-dossier-desc">
+                Следующий кейс может быть вашим. Расскажите о задаче — разберём точки роста и предложим формат работы.
+              </p>
+            </div>
+            <a href="preview-contacts.html" class="kg-dossier-cta">
+              <span>Обсудить проект</span>
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+</div>
+
+<div class="kg-root">
+<footer class="kg-site-footer" id="kg-contacts">
+    <div class="kg-container">
+      <div class="kg-footer-bottom">
+        <span>© 2026 Карина Гришай · Маркетинг и бренд-стратегия</span>
+        <div class="kg-footer-socials">
+          <a href="https://t.me/itskarinashay" target="_blank" rel="noopener noreferrer" class="kg-social-icon-btn" aria-label="Telegram @itskarinashay">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/karissshay/" target="_blank" rel="noopener noreferrer" class="kg-social-icon-btn" aria-label="Instagram @karissshay">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.7"></rect>
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"></circle>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script>
+    (function () {
+      /* 1. Glass Drawer */
+      var drawer = document.getElementById('kg-glassDrawer');
+      var backdrop = document.getElementById('kg-drawerBackdrop');
+      var openBtn = document.getElementById('kg-menuOpenBtn');
+      var closeBtn = document.getElementById('kg-menuCloseBtn');
+      var drawerLinks = document.querySelectorAll('[data-drawer-link]');
+
+      function setDrawer(open) {
+        if (!drawer || !backdrop || !openBtn) return;
+        drawer.classList.toggle('kg-is-open', open);
+        backdrop.classList.toggle('kg-is-open', open);
+        drawer.setAttribute('aria-hidden', String(!open));
+        backdrop.setAttribute('aria-hidden', String(!open));
+        openBtn.setAttribute('aria-expanded', String(open));
+        document.body.style.overflow = open ? 'hidden' : '';
+      }
+
+      if (openBtn) {
+        openBtn.addEventListener('click', function () {
+          setDrawer(!drawer.classList.contains('kg-is-open'));
+        });
+      }
+
+      if (closeBtn) {
+        closeBtn.addEventListener('click', function () {
+          setDrawer(false);
+        });
+      }
+
+      if (backdrop) {
+        backdrop.addEventListener('click', function () {
+          setDrawer(false);
+        });
+      }
+
+      drawerLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          setDrawer(false);
+        });
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && drawer && drawer.classList.contains('kg-is-open')) {
+          setDrawer(false);
+        }
+      });
+
+      /* 2. Case filter */
+      var chips = document.querySelectorAll('[data-filter]');
+      var cases = document.querySelectorAll('[data-cat]');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var f = chip.getAttribute('data-filter');
+          chips.forEach(function (c) { c.classList.toggle('kg-is-active', c === chip); });
+          cases.forEach(function (card) {
+            var cat = card.getAttribute('data-cat');
+            card.classList.toggle('kg-is-hidden', !(f === 'all' || cat === f || cat === 'all'));
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1517,6 +1517,25 @@
  scroll-behavior: auto !important;
  }
  }
+.kg-all-cases-link {
+ display: inline-flex;
+ align-items: center;
+ gap: 8px;
+ margin-top: 16px;
+ padding: 10px 18px;
+ border-radius: 9999px;
+ background: rgba(255, 255, 255, 0.8);
+ border: 1px solid var(--kg-color-outline-variant);
+ font-size: 14px;
+ font-weight: 600;
+ color: var(--kg-color-ink);
+ transition: background-color 0.25s var(--kg-ease-smooth), color 0.25s var(--kg-ease-smooth), border-color 0.25s var(--kg-ease-smooth);
+ }
+.kg-all-cases-link:hover {
+ background: var(--kg-color-bordeaux);
+ border-color: var(--kg-color-bordeaux);
+ color: #FFFFFF;
+ }
 </style>
 
 <div class="kg-root">
@@ -1572,7 +1591,7 @@
           </span>
         </a>
 
-        <a href="#kg-cases" class="kg-drawer-link" data-drawer-link>
+        <a href="preview-cases.html" class="kg-drawer-link" data-drawer-link>
           <span class="kg-drawer-link-main">
             <span class="kg-drawer-icon-badge" aria-hidden="true">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
@@ -1775,6 +1794,10 @@
           <div>
             <div class="kg-eyebrow-pill">Избранные дела</div>
             <h2 class="kg-section-title">Кейсы</h2>
+            <a href="preview-cases.html" class="kg-all-cases-link">
+              <span>Все кейсы</span>
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </a>
           </div>
           <p class="kg-section-subtitle">
             Каждый проект — это расследование точек роста, точная архитектура воронки и измеримый финансовый результат.
