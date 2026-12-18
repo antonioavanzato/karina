@@ -4,7 +4,25 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Контакты — Карина Гришай · Маркетолог и бренд-стратег</title>
+  <link rel="preload" href="fonts/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <style>
+    @font-face {
+      font-family: "Inter";
+      font-style: normal;
+      font-display: swap;
+      font-weight: 100 900;
+      src: url("fonts/inter-cyrillic-wght-normal.woff2") format("woff2");
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: "Inter";
+      font-style: normal;
+      font-display: swap;
+      font-weight: 100 900;
+      src: url("fonts/inter-latin-wght-normal.woff2") format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD, U+20BD;
+    }
+
     :root {
       --color-bordeaux: #720E26;
       --color-bordeaux-deep: #4E0015;
@@ -2309,7 +2327,7 @@
             <div class="concierge-profile">
               <div class="concierge-author">
                 <div class="concierge-avatar">
-                  <img src="images/image_2.png" alt="Карина Гришай">
+                  <picture><source srcset="images/karina.webp" type="image/webp"><img src="images/karina.jpg" alt="Карина Гришай" decoding="async"></picture>
                 </div>
                 <div>
                   <div class="concierge-name">Карина Гришай</div>
@@ -2860,14 +2878,6 @@
           <a href="https://t.me/itskarinashay" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Telegram @itskarinashay">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
-            </svg>
-          </a>
-          <a href="index.html#cases" class="social-icon-btn" aria-label="Кейсы">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M3 6H9.5C11.433 6 13 7.567 13 9.5C13 11.433 11.433 13 9.5 13H3V6Z" stroke="currentColor" stroke-width="1.7"></path>
-              <path d="M3 13H10C12.2091 13 14 14.7909 14 17C14 19.2091 12.2091 21 10 21H3V13Z" stroke="currentColor" stroke-width="1.7"></path>
-              <path d="M16 10H21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
-              <circle cx="18.5" cy="16.5" r="3.5" stroke="currentColor" stroke-width="1.7"></circle>
             </svg>
           </a>
           <a href="https://www.instagram.com/karissshay?fqnt=MWEwbmgyeDF6OXk5dA==" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram @karissshay">
