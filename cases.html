@@ -1939,39 +1939,6 @@
       color: rgba(255, 255, 255, 0.55);
     }
 
-    /* Marquee */
-    .cx-marquee {
-      margin-top: 56px;
-      overflow: hidden;
-      background: var(--color-bordeaux);
-      transform: rotate(-1.2deg);
-      box-shadow: 0 18px 40px rgba(114, 14, 38, 0.25);
-    }
-
-    .cx-marquee-track {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-      width: max-content;
-      padding: 18px 0;
-      animation: cxMarquee 38s linear infinite;
-      font-family: var(--font-display);
-      font-size: 22px;
-      font-weight: 500;
-      letter-spacing: -0.01em;
-      color: #FFFFFF;
-      white-space: nowrap;
-    }
-
-    .cx-star {
-      color: #FF8795;
-      font-size: 16px;
-    }
-
-    @keyframes cxMarquee {
-      from { transform: translateX(0); }
-      to { transform: translateX(-50%); }
-    }
 
     /* List */
     .cx-list-section {
@@ -2334,10 +2301,6 @@
         font-size: 32px;
       }
 
-      .cx-marquee-track {
-        font-size: 17px;
-        padding: 14px 0;
-      }
 
       .cx-list-section {
         padding-top: 72px;
@@ -2368,9 +2331,6 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .cx-marquee-track {
-        animation: none;
-      }
 
       .cx-reveal {
         opacity: 1;
@@ -2555,10 +2515,6 @@
       </div>
     </section>
 
-    <!-- Marquee -->
-    <div class="cx-marquee" aria-hidden="true">
-      <div class="cx-marquee-track"><span>Позиционирование</span><span class="cx-star" aria-hidden="true">✦</span><span>Бренд-стратегия</span><span class="cx-star" aria-hidden="true">✦</span><span>CRM-маркетинг</span><span class="cx-star" aria-hidden="true">✦</span><span>Performance</span><span class="cx-star" aria-hidden="true">✦</span><span>Ребрендинг</span><span class="cx-star" aria-hidden="true">✦</span><span>B2B PR</span><span class="cx-star" aria-hidden="true">✦</span><span>Контент-система</span><span class="cx-star" aria-hidden="true">✦</span><span>Омниканальные воронки</span><span class="cx-star" aria-hidden="true">✦</span><span>Позиционирование</span><span class="cx-star" aria-hidden="true">✦</span><span>Бренд-стратегия</span><span class="cx-star" aria-hidden="true">✦</span><span>CRM-маркетинг</span><span class="cx-star" aria-hidden="true">✦</span><span>Performance</span><span class="cx-star" aria-hidden="true">✦</span><span>Ребрендинг</span><span class="cx-star" aria-hidden="true">✦</span><span>B2B PR</span><span class="cx-star" aria-hidden="true">✦</span><span>Контент-система</span><span class="cx-star" aria-hidden="true">✦</span><span>Омниканальные воронки</span><span class="cx-star" aria-hidden="true">✦</span></div>
-    </div>
 
     <!-- Case list -->
     <section class="cx-list-section">
