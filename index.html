@@ -227,6 +227,11 @@
     }
 
     /* Floating Rounded Frosted Glass Right-Side Slide-In Drawer */
+    .drawer-brand .brand-dot {
+      background-color: rgba(255, 255, 255, 0.7);
+      box-shadow: none;
+    }
+
     .drawer-backdrop {
       position: fixed;
       inset: 0;
@@ -253,11 +258,10 @@
       z-index: 120;
       border-radius: 28px;
       background:
-        radial-gradient(circle at 88% 10%, rgba(158, 36, 63, 0.28), transparent 46%),
-        radial-gradient(circle at 12% 92%, rgba(114, 14, 38, 0.22), transparent 50%),
-        rgba(18, 18, 22, 0.84);
-      backdrop-filter: saturate(180%) blur(34px);
-      -webkit-backdrop-filter: saturate(180%) blur(34px);
+        linear-gradient(160deg, rgba(255, 255, 255, 0.10), rgba(255, 255, 255, 0.02) 60%),
+        rgba(58, 58, 62, 0.62);
+      backdrop-filter: saturate(0%) blur(40px);
+      -webkit-backdrop-filter: saturate(0%) blur(40px);
       border: 1px solid rgba(255, 255, 255, 0.16);
       box-shadow:
         -24px 16px 64px rgba(0, 0, 0, 0.48),
@@ -322,8 +326,8 @@
     }
 
     .drawer-close:hover {
-      background: var(--color-bordeaux);
-      border-color: rgba(255, 178, 185, 0.4);
+      background: rgba(255, 255, 255, 0.2);
+      border-color: rgba(255, 255, 255, 0.3);
       transform: rotate(90deg);
     }
 
@@ -349,8 +353,8 @@
     }
 
     .drawer-link:hover {
-      background: rgba(114, 14, 38, 0.42);
-      border-color: rgba(255, 178, 185, 0.38);
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.2);
       box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.14);
       transform: translateX(-4px);
     }
@@ -376,8 +380,8 @@
     }
 
     .drawer-link:hover .drawer-icon-badge {
-      background: rgba(255, 255, 255, 0.14);
-      border-color: rgba(255, 178, 185, 0.35);
+      background: rgba(255, 255, 255, 0.16);
+      border-color: rgba(255, 255, 255, 0.24);
       color: #FFFFFF;
     }
 
@@ -399,7 +403,7 @@
       font-family: var(--font-mono);
       font-size: 11px;
       letter-spacing: 0.08em;
-      color: #FF8795;
+      color: rgba(255, 255, 255, 0.5);
     }
 
     .drawer-arrow {
@@ -447,8 +451,8 @@
     }
 
     .drawer-chip:hover {
-      background: var(--color-bordeaux);
-      border-color: rgba(255, 178, 185, 0.35);
+      background: rgba(255, 255, 255, 0.16);
+      border-color: rgba(255, 255, 255, 0.26);
       color: #FFFFFF;
     }
 
