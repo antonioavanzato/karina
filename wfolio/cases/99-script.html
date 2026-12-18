@@ -47,19 +47,30 @@
           setDrawer(false);
         }
       });
-
       /* 2. Case filter */
       var chips = document.querySelectorAll('[data-filter]');
-      var cases = document.querySelectorAll('[data-cat]');
+      var rows = document.querySelectorAll('[data-cat]');
       chips.forEach(function (chip) {
         chip.addEventListener('click', function () {
           var f = chip.getAttribute('data-filter');
           chips.forEach(function (c) { c.classList.toggle('kg-is-active', c === chip); });
-          cases.forEach(function (card) {
-            var cat = card.getAttribute('data-cat');
-            card.classList.toggle('kg-is-hidden', !(f === 'all' || cat === f || cat === 'all'));
+          rows.forEach(function (row) {
+            row.classList.toggle('kg-is-hidden', f !== 'all' && row.getAttribute('data-cat') !== f);
           });
         });
       });
+
+      /* 3. Reveal on scroll */
+      var reveal = document.querySelectorAll('.kg-cx-reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { en.target.classList.add('kg-is-in'); io.unobserve(en.target); }
+          });
+        }, { threshold: 0.15 });
+        reveal.forEach(function (el) { io.observe(el); });
+      } else {
+        reveal.forEach(function (el) { el.classList.add('kg-is-in'); });
+      }
     })();
   </script>

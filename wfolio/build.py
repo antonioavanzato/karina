@@ -133,9 +133,10 @@ def t_js(js):
     return js
 
 
-def wrap(inner, extra_id=None):
+def wrap(inner, extra_id=None, extra_cls=""):
     idattr = f' id="{P}{extra_id}"' if extra_id else ""
-    return f'<div class="kg-root"{idattr}>\n{inner.strip()}\n</div>\n'
+    cls = ("kg-root " + extra_cls).strip()
+    return f'<div class="{cls}"{idattr}>\n{inner.strip()}\n</div>\n'
 
 
 HEAD_NOTE = "<!-- Блок «{name}» для wfolio. Сгенерирован wfolio/build.py, правьте исходники index.html / contacts.html -->\n"
@@ -146,7 +147,7 @@ def build(page, src):
     css = re.search(r"<style>(.*?)</style>", s, re.S).group(1)
     global USED
     USED = set(c for m in re.findall(r'class="([^"]*)"', s) for c in m.split())
-    USED |= {"is-open", "is-visible", "is-selected"}
+    USED |= set(re.findall(r"classList\.(?:add|remove|toggle|contains)\('([^']+)'", s))
     font_pre = re.findall(r'<link rel="preload"[^>]*>', s)
     js = re.search(r"<script>(.*?)</script>", s, re.S).group(1)
     body_tag = re.search(r"<body([^>]*)>", s).group(1)
@@ -159,15 +160,20 @@ def build(page, src):
     styles += f"\n<style>\n{process_css(css)}\n</style>\n"
     blocks.append(("00-styles", "Стили (вставить первым)", styles))
 
-    header = body[:body.index("<main>")]
+    mm = re.search(r"<main([^>]*)>", body)
+    main_cls = re.search(r'class="([^"]+)"', mm.group(1))
+    main_cls = " ".join(P + c for c in main_cls.group(1).split()) if main_cls else ""
+    header = body[:mm.start()]
     blocks.append(("01-header-menu", "Логотип и меню-шторка (необязательный)",
                    wrap(t_html(header), body_id.group(1) if body_id else None)))
 
-    for n, sec in enumerate(re.findall(r"<section.*?</section>", body, re.S), start=2):
+    main_inner = body[mm.end():body.index("</main>")]
+    parts = [m.group(0) for m in re.finditer(r"(?ms)^    <(section|div)\b.*?^    </\1>", main_inner)]
+    for n, sec in enumerate(parts, start=2):
         sid = re.search(r'id="([^"]+)"', sec.split(">")[0])
         cls = re.search(r'class="([^"]+)"', sec.split(">")[0]).group(1).split()[0]
-        name = sid.group(1) if sid else cls.replace("-section", "")
-        blocks.append((f"{n:02d}-{name}", f"Секция {name}", wrap(t_html(sec))))
+        name = sid.group(1) if sid else cls.replace("-section", "").replace("-wrap", "")
+        blocks.append((f"{n:02d}-{name}", f"Секция {name}", wrap(t_html(sec), extra_cls=main_cls)))
 
     footer = re.search(r"<footer.*?</footer>", body, re.S).group(0)
     blocks.append((f"{int(blocks[-1][0][:2])+1:02d}-footer", "Подвал", wrap(t_html(footer))))

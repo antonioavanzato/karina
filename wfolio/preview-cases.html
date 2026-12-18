@@ -405,172 +405,6 @@
  border-color: rgba(255, 255, 255, 0.26);
  color: #FFFFFF;
  }
-.kg-eyebrow-pill {
- display: inline-flex;
- align-items: center;
- gap: 8px;
- padding: 6px 14px;
- border-radius: 9999px;
- background: rgba(114, 14, 38, 0.08);
- backdrop-filter: blur(12px);
- -webkit-backdrop-filter: blur(12px);
- border: 1px solid rgba(114, 14, 38, 0.16);
- font-size: 12px;
- font-weight: 600;
- letter-spacing: -0.01em;
- color: var(--kg-color-bordeaux);
- margin-bottom: 24px;
- width: fit-content;
- }
-.kg-cases-section {
- padding: 104px 0;
- background:
- radial-gradient(circle at 16% 24%, rgba(114, 14, 38, 0.06), transparent 44%),
- radial-gradient(circle at 86% 78%, rgba(29, 29, 31, 0.05), transparent 46%),
- #F0F0F4;
- }
-.kg-section-header {
- display: flex;
- align-items: flex-end;
- justify-content: space-between;
- gap: 32px;
- margin-bottom: 48px;
- }
-.kg-section-subtitle {
- max-width: 42ch;
- font-size: 16px;
- line-height: 1.5;
- letter-spacing: -0.01em;
- color: var(--kg-color-ink-muted);
- }
-.kg-cases-grid {
- display: grid;
- grid-template-columns: repeat(3, 1fr);
- gap: 24px;
- align-items: stretch;
- }
-.kg-dossier-card {
- background: rgba(255, 255, 255, 0.74);
- backdrop-filter: saturate(180%) blur(22px);
- -webkit-backdrop-filter: saturate(180%) blur(22px);
- border: 1px solid rgba(255, 255, 255, 0.9);
- border-radius: 22px;
- padding: 28px;
- display: flex;
- flex-direction: column;
- justify-content: space-between;
- box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.95);
- transition: transform 0.4s var(--kg-ease-apple), box-shadow 0.4s var(--kg-ease-apple), border-color 0.3s var(--kg-ease-smooth), background 0.3s var(--kg-ease-smooth);
- }
-.kg-dossier-card:hover {
- transform: translateY(-6px);
- background: rgba(255, 255, 255, 0.88);
- box-shadow: 0 22px 48px rgba(0, 0, 0, 0.09), inset 0 1px 0 rgba(255, 255, 255, 1);
- border-color: rgba(114, 14, 38, 0.32);
- }
-.kg-dossier-top {
- display: flex;
- align-items: center;
- justify-content: space-between;
- margin-bottom: 20px;
- }
-.kg-dossier-pill {
- display: inline-flex;
- align-items: center;
- gap: 6px;
- padding: 5px 12px;
- border-radius: 9999px;
- background: rgba(114, 14, 38, 0.09);
- color: var(--kg-color-bordeaux);
- font-family: var(--kg-font-mono);
- font-size: 11px;
- font-weight: 600;
- letter-spacing: 0.04em;
- }
-.kg-dossier-year {
- font-family: var(--kg-font-mono);
- font-size: 12px;
- color: var(--kg-color-ink-muted);
- }
-.kg-dossier-industry {
- font-size: 13px;
- font-weight: 500;
- color: var(--kg-color-ink-muted);
- margin-bottom: 6px;
- }
-.kg-dossier-name {
- font-family: var(--kg-font-display);
- font-size: 26px;
- font-weight: 600;
- letter-spacing: -0.025em;
- line-height: 1.15;
- color: var(--kg-color-ink);
- margin-bottom: 14px;
- }
-.kg-dossier-chart-box {
- padding: 16px 18px;
- border-radius: 14px;
- background: rgba(245, 245, 247, 0.7);
- backdrop-filter: blur(12px);
- -webkit-backdrop-filter: blur(12px);
- border: 1px solid rgba(0, 0, 0, 0.05);
- margin-bottom: 18px;
- display: flex;
- align-items: center;
- justify-content: space-between;
- gap: 12px;
- }
-.kg-dossier-result-num {
- font-family: var(--kg-font-display);
- font-size: 32px;
- font-weight: 600;
- letter-spacing: -0.03em;
- line-height: 1;
- color: var(--kg-color-bordeaux);
- font-variant-numeric: tabular-nums;
- margin-bottom: 4px;
- }
-.kg-dossier-result-label {
- font-size: 12px;
- color: var(--kg-color-ink-muted);
- }
-.kg-dossier-desc {
- font-size: 14.5px;
- line-height: 1.55;
- color: var(--kg-color-ink-muted);
- margin-bottom: 22px;
- }
-.kg-dossier-tags {
- display: flex;
- flex-wrap: wrap;
- gap: 6px;
- margin-bottom: 22px;
- }
-.kg-dossier-tag {
- padding: 4px 10px;
- border-radius: 9999px;
- background: rgba(245, 245, 247, 0.85);
- border: 1px solid rgba(0, 0, 0, 0.05);
- font-size: 11.5px;
- font-weight: 500;
- color: var(--kg-color-ink);
- }
-.kg-dossier-cta {
- display: flex;
- align-items: center;
- justify-content: space-between;
- padding: 12px 16px;
- border-radius: 12px;
- background: rgba(245, 245, 247, 0.85);
- font-size: 13.5px;
- font-weight: 600;
- color: var(--kg-color-ink);
- transition: background-color 0.25s var(--kg-ease-smooth), color 0.25s var(--kg-ease-smooth);
- }
-.kg-dossier-card:hover .kg-dossier-cta {
- background: var(--kg-color-bordeaux);
- color: #FFFFFF;
- }
 .kg-site-footer {
  background:
  radial-gradient(circle at 20% 0%, rgba(114, 14, 38, 0.16), transparent 45%),
@@ -679,18 +513,6 @@
  transform: translateY(0);
  }
  }
-.kg-anim-reveal {
- animation: kg-heroReveal 0.95s var(--kg-ease-apple) both;
- }
-.kg-anim-delay-1 { animation-delay: 0.09s; }
-.kg-anim-delay-2 { animation-delay: 0.18s; }
-.kg-anim-delay-3 { animation-delay: 0.27s; }
-.kg-dossier-card {
- animation: kg-luxuryRise 0.85s var(--kg-ease-apple) both;
- }
-.kg-dossier-card:nth-child(1) { animation-delay: 0.1s; }
-.kg-dossier-card:nth-child(2) { animation-delay: 0.18s; }
-.kg-dossier-card:nth-child(3) { animation-delay: 0.26s; }
 .kg-glass-drawer .kg-drawer-link {
  opacity: 0;
  transform: translateX(22px);
@@ -704,10 +526,6 @@
 .kg-glass-drawer.kg-is-open .kg-drawer-link:nth-child(3) { transition-delay: 0.15s; }
 .kg-glass-drawer.kg-is-open .kg-drawer-link:nth-child(4) { transition-delay: 0.19s; }
 .kg-glass-drawer.kg-is-open .kg-drawer-link:nth-child(5) { transition-delay: 0.23s; }
-@media (max-width: 1024px) {.kg-cases-grid {
- grid-template-columns: 1fr;
- }
- }
 @media (max-width: 768px) {.kg-top-logo-bar {
  top: 12px;
  }
@@ -760,36 +578,6 @@
  padding: 14px;
  border-radius: 18px;
  }
-.kg-cases-section {
- padding: 68px 0;
- }
-.kg-section-header {
- flex-direction: column;
- align-items: flex-start;
- gap: 12px;
- margin-bottom: 28px;
- }
-.kg-eyebrow-pill {
- margin-bottom: 12px;
- padding: 5px 12px;
- font-size: 11.5px;
- }
-.kg-section-subtitle {
- font-size: 15px;
- }
-.kg-cases-grid {
- gap: 16px;
- }
-.kg-dossier-card {
- padding: 22px;
- border-radius: 20px;
- }
-.kg-dossier-name {
- font-size: 23px;
- }
-.kg-dossier-result-num {
- font-size: 28px;
- }
 .kg-site-footer {
  padding: 60px 0 36px;
  }
@@ -805,79 +593,405 @@
  scroll-behavior: auto !important;
  }
  }
-.kg-cases-page {
- padding: 128px 0 112px;
- min-height: calc(100vh - 180px);
+.kg-cx-page {
+ background: #F5F4F2;
+ overflow-x: clip;
  }
-.kg-cases-page-title {
+.kg-cx-cover-wrap {
+ padding: 92px 0 0;
+ }
+.kg-cx-cover {
+ position: relative;
+ overflow: hidden;
+ border-radius: 36px;
+ padding: 40px 48px 48px;
+ min-height: 560px;
+ display: flex;
+ flex-direction: column;
+ justify-content: space-between;
+ color: #FFFFFF;
+ background:
+ radial-gradient(ellipse at 85% 15%, rgba(158, 36, 63, 0.55), transparent 55%),
+ radial-gradient(ellipse at 10% 110%, rgba(114, 14, 38, 0.45), transparent 50%),
+ #0C0C0E;
+ box-shadow: 0 40px 80px rgba(20, 0, 8, 0.18);
+ animation: kg-heroReveal 0.95s var(--kg-ease-apple) both;
+ }
+.kg-cx-cover::after {
+ content: "";
+ position: absolute;
+ inset: 0;
+ background-image: linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+ background-size: 64px 64px;
+ mask-image: linear-gradient(180deg, transparent, #000 40%, transparent);
+ -webkit-mask-image: linear-gradient(180deg, transparent, #000 40%, transparent);
+ pointer-events: none;
+ }
+.kg-cx-cover > * {
+ position: relative;
+ z-index: 1;
+ }
+.kg-cx-cover-top {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ gap: 16px;
+ }
+.kg-cx-kicker {
+ display: inline-flex;
+ align-items: center;
+ gap: 10px;
+ font-family: var(--kg-font-mono);
+ font-size: 12px;
+ letter-spacing: 0.14em;
+ text-transform: uppercase;
+ color: rgba(255, 255, 255, 0.82);
+ }
+.kg-cx-kicker .kg-status-pulse {
+ background-color: #FF8795;
+ }
+.kg-cx-kicker--muted {
+ color: rgba(255, 255, 255, 0.45);
+ }
+.kg-cx-title {
  font-family: var(--kg-font-display);
- font-size: clamp(48px, 7vw, 88px);
+ font-size: clamp(88px, 17vw, 248px);
  font-weight: 600;
- letter-spacing: -0.045em;
- line-height: 1;
- color: var(--kg-color-ink);
- margin-top: 18px;
+ letter-spacing: -0.06em;
+ line-height: 0.86;
+ margin: 48px 0 40px -0.04em;
+ background: linear-gradient(180deg, #FFFFFF 30%, rgba(255, 255, 255, 0.55));
+ -webkit-background-clip: text;
+ background-clip: text;
+ color: transparent;
  }
-.kg-case-filter {
+.kg-cx-title sup {
+ font-family: var(--kg-font-mono);
+ font-size: 0.11em;
+ font-weight: 400;
+ letter-spacing: 0;
+ vertical-align: top;
+ margin-left: 0.25em;
+ position: relative;
+ top: 0.9em;
+ color: #FF8795;
+ -webkit-text-fill-color: #FF8795;
+ }
+.kg-cx-cover-bottom {
+ display: flex;
+ justify-content: space-between;
+ align-items: flex-end;
+ gap: 40px;
+ padding-top: 28px;
+ border-top: 1px solid rgba(255, 255, 255, 0.12);
+ }
+.kg-cx-lead {
+ max-width: 460px;
+ font-size: 17px;
+ line-height: 1.55;
+ color: rgba(255, 255, 255, 0.7);
+ }
+.kg-cx-stats {
+ display: flex;
+ gap: 40px;
+ }
+.kg-cx-stats div {
+ display: flex;
+ flex-direction: column;
+ gap: 4px;
+ }
+.kg-cx-stats strong {
+ font-family: var(--kg-font-display);
+ font-size: 40px;
+ font-weight: 600;
+ letter-spacing: -0.04em;
+ line-height: 1;
+ }
+.kg-cx-stats span {
+ font-size: 12.5px;
+ color: rgba(255, 255, 255, 0.55);
+ }
+.kg-cx-marquee {
+ margin-top: 56px;
+ overflow: hidden;
+ background: var(--kg-color-bordeaux);
+ transform: rotate(-1.2deg);
+ box-shadow: 0 18px 40px rgba(114, 14, 38, 0.25);
+ }
+.kg-cx-marquee-track {
+ display: flex;
+ align-items: center;
+ gap: 28px;
+ width: max-content;
+ padding: 18px 0;
+ animation: kg-cxMarquee 38s linear infinite;
+ font-family: var(--kg-font-display);
+ font-size: 22px;
+ font-weight: 500;
+ letter-spacing: -0.01em;
+ color: #FFFFFF;
+ white-space: nowrap;
+ }
+.kg-cx-star {
+ color: #FF8795;
+ font-size: 16px;
+ }
+@keyframes kg-cxMarquee {
+ from { transform: translateX(0); }
+ to { transform: translateX(-50%); }
+ }
+.kg-cx-list-section {
+ padding: 104px 0 40px;
+ }
+.kg-cx-list-head {
+ display: flex;
+ justify-content: space-between;
+ align-items: flex-end;
+ gap: 24px;
+ flex-wrap: wrap;
+ margin-bottom: 24px;
+ }
+.kg-cx-list-title {
+ font-family: var(--kg-font-display);
+ font-size: clamp(32px, 4vw, 48px);
+ font-weight: 600;
+ letter-spacing: -0.04em;
+ color: var(--kg-color-ink);
+ }
+.kg-cx-filter {
  display: flex;
  flex-wrap: wrap;
- gap: 8px;
- margin-bottom: 32px;
- }
-.kg-filter-chip {
- padding: 10px 18px;
+ gap: 6px;
+ padding: 5px;
  border-radius: 9999px;
- background: rgba(255, 255, 255, 0.7);
+ background: #FFFFFF;
  border: 1px solid var(--kg-color-outline-variant);
+ }
+.kg-cx-chip {
+ padding: 9px 18px;
+ border-radius: 9999px;
+ background: transparent;
+ border: 0;
  font-size: 14px;
  font-weight: 500;
  color: var(--kg-color-ink-muted);
  cursor: pointer;
- transition: background-color 0.25s var(--kg-ease-smooth), color 0.25s var(--kg-ease-smooth), border-color 0.25s var(--kg-ease-smooth);
+ transition: background-color 0.3s var(--kg-ease-smooth), color 0.3s var(--kg-ease-smooth);
  }
-.kg-filter-chip:hover {
+.kg-cx-chip:hover {
  color: var(--kg-color-ink);
- border-color: var(--kg-color-outline);
  }
-.kg-filter-chip.kg-is-active {
+.kg-cx-chip.kg-is-active {
  background: var(--kg-color-ink);
- border-color: var(--kg-color-ink);
  color: #FFFFFF;
  }
-.kg-cases-page-grid {
- grid-template-columns: repeat(2, 1fr);
+.kg-cx-list {
+ border-top: 1px solid var(--kg-color-ink);
  }
-.kg-dossier-card--next {
+.kg-cx-row {
+ position: relative;
+ display: grid;
+ grid-template-columns: 120px 1fr 320px;
+ gap: 40px;
+ padding: 48px 0;
+ border-bottom: 1px solid rgba(29, 29, 31, 0.14);
+ }
+.kg-cx-row::before {
+ content: "";
+ position: absolute;
+ inset: 0 -24px;
+ border-radius: 28px;
+ background: #FFFFFF;
+ opacity: 0;
+ transform: scale(0.98);
+ transition: opacity 0.4s var(--kg-ease-smooth), transform 0.5s var(--kg-ease-apple);
+ z-index: 0;
+ }
+.kg-cx-row:hover::before {
+ opacity: 1;
+ transform: scale(1);
+ }
+.kg-cx-row > * {
+ position: relative;
+ z-index: 1;
+ }
+.kg-cx-row.kg-is-hidden {
+ display: none;
+ }
+.kg-cx-index {
+ font-family: var(--kg-font-display);
+ font-size: 88px;
+ font-weight: 600;
+ line-height: 0.8;
+ letter-spacing: -0.06em;
+ color: transparent;
+ -webkit-text-stroke: 1.4px rgba(29, 29, 31, 0.35);
+ transition: -webkit-text-stroke-color 0.35s var(--kg-ease-smooth), color 0.35s var(--kg-ease-smooth);
+ }
+.kg-cx-row:hover .kg-cx-index {
+ color: var(--kg-color-bordeaux);
+ -webkit-text-stroke-color: var(--kg-color-bordeaux);
+ }
+.kg-cx-meta {
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ font-family: var(--kg-font-mono);
+ font-size: 12px;
+ letter-spacing: 0.1em;
+ text-transform: uppercase;
+ color: var(--kg-color-ink-muted);
+ }
+.kg-cx-dot {
+ width: 4px;
+ height: 4px;
+ border-radius: 50%;
+ background: var(--kg-color-bordeaux);
+ }
+.kg-cx-name {
+ margin: 14px 0 16px;
+ font-family: var(--kg-font-display);
+ font-size: clamp(36px, 4.6vw, 64px);
+ font-weight: 600;
+ letter-spacing: -0.045em;
+ line-height: 1;
+ color: var(--kg-color-ink);
+ }
+.kg-cx-desc {
+ max-width: 560px;
+ font-size: 16px;
+ line-height: 1.6;
+ color: var(--kg-color-ink-muted);
+ }
+.kg-cx-tags {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 8px;
+ margin-top: 22px;
+ }
+.kg-cx-tag {
+ padding: 6px 12px;
+ border-radius: 9999px;
+ border: 1px solid rgba(29, 29, 31, 0.16);
+ font-size: 12.5px;
+ font-weight: 500;
+ color: var(--kg-color-ink);
+ }
+.kg-cx-result {
+ display: flex;
+ flex-direction: column;
+ align-items: flex-end;
+ text-align: right;
+ }
+.kg-cx-num {
+ font-family: var(--kg-font-display);
+ font-size: clamp(56px, 7vw, 104px);
+ font-weight: 600;
+ letter-spacing: -0.06em;
+ line-height: 0.9;
+ color: var(--kg-color-bordeaux);
+ }
+.kg-cx-lab {
+ margin-top: 10px;
+ font-size: 13.5px;
+ color: var(--kg-color-ink-muted);
+ }
+.kg-cx-link {
+ margin-top: auto;
+ display: inline-flex;
+ align-items: center;
+ gap: 10px;
+ padding-top: 28px;
+ font-size: 14px;
+ font-weight: 600;
+ color: var(--kg-color-ink);
+ }
+.kg-cx-link svg {
+ width: 44px;
+ height: 44px;
+ padding: 11px;
+ border-radius: 50%;
+ border: 1px solid rgba(29, 29, 31, 0.18);
+ transition: background-color 0.3s var(--kg-ease-smooth), color 0.3s var(--kg-ease-smooth), transform 0.4s var(--kg-ease-apple), border-color 0.3s var(--kg-ease-smooth);
+ }
+.kg-cx-row:hover .kg-cx-link svg {
+ background: var(--kg-color-bordeaux);
+ border-color: var(--kg-color-bordeaux);
+ color: #FFFFFF;
+ transform: rotate(45deg);
+ }
+.kg-cx-cta-wrap {
+ padding: 64px 0 112px;
+ }
+.kg-cx-cta {
+ position: relative;
+ overflow: hidden;
+ display: flex;
+ flex-direction: column;
+ gap: 28px;
+ padding: 56px 48px;
+ border-radius: 36px;
+ color: #FFFFFF;
  background:
- radial-gradient(circle at 86% 12%, rgba(158, 36, 63, 0.4), transparent 50%),
- #121215;
- border-color: rgba(255, 255, 255, 0.12);
- color: #FFFFFF;
+ radial-gradient(ellipse at 100% 0%, rgba(255, 135, 149, 0.35), transparent 45%),
+ linear-gradient(135deg, #9E243F, #4E0015);
+ box-shadow: 0 40px 80px rgba(78, 0, 21, 0.25);
  }
-.kg-dossier-card--next .kg-dossier-name, .kg-dossier-card--next .kg-dossier-desc {
- color: #FFFFFF;
+.kg-cx-cta-kicker {
+ font-family: var(--kg-font-mono);
+ font-size: 12px;
+ letter-spacing: 0.14em;
+ text-transform: uppercase;
+ color: rgba(255, 255, 255, 0.7);
  }
-.kg-dossier-card--next .kg-dossier-industry, .kg-dossier-card--next .kg-dossier-year {
- color: rgba(255, 255, 255, 0.6);
+.kg-cx-cta-title {
+ font-family: var(--kg-font-display);
+ font-size: clamp(44px, 7vw, 104px);
+ font-weight: 600;
+ letter-spacing: -0.055em;
+ line-height: 0.95;
  }
-.kg-dossier-card--next .kg-dossier-pill {
- background: rgba(255, 255, 255, 0.1);
+.kg-cx-cta-title em {
+ font-style: italic;
+ font-weight: 300;
  color: #FFDADB;
  }
-.kg-dossier-card--next .kg-dossier-cta {
- background: var(--kg-color-bordeaux);
+.kg-cx-cta-btn {
+ align-self: flex-start;
+ display: inline-flex;
+ align-items: center;
+ gap: 14px;
+ padding: 10px 10px 10px 26px;
+ border-radius: 9999px;
+ background: #FFFFFF;
+ color: var(--kg-color-ink);
+ font-size: 15px;
+ font-weight: 600;
+ }
+.kg-cx-cta-btn svg {
+ width: 44px;
+ height: 44px;
+ padding: 11px;
+ border-radius: 50%;
+ background: var(--kg-color-ink);
  color: #FFFFFF;
+ transition: transform 0.4s var(--kg-ease-apple);
+ }
+.kg-cx-cta:hover .kg-cx-cta-btn svg {
+ transform: rotate(45deg);
+ }
+.kg-cx-reveal {
+ opacity: 0;
+ transform: translateY(40px);
+ transition: opacity 0.9s var(--kg-ease-smooth), transform 0.9s var(--kg-ease-apple);
+ }
+.kg-cx-reveal.kg-is-in {
+ opacity: 1;
+ transform: none;
  }
 .kg-site-footer {
  padding: 32px 0;
  border-top: 1px solid rgba(255, 255, 255, 0.06);
- }
-@media (max-width: 768px) {.kg-cases-page {
- padding: 96px 0 72px;
- }
-.kg-cases-page-grid {
- grid-template-columns: 1fr;
- }
  }
 .kg-drawer-link.kg-is-active {
  background: rgba(255, 255, 255, 0.12);
@@ -891,6 +1005,78 @@
  }
 .kg-drawer-link.kg-is-active .kg-drawer-arrow {
  color: #FFFFFF;
+ }
+@media (max-width: 1024px) {.kg-cx-row {
+ grid-template-columns: 80px 1fr;
+ }
+.kg-cx-result {
+ grid-column: 2;
+ align-items: flex-start;
+ text-align: left;
+ }
+.kg-cx-index {
+ font-size: 64px;
+ }
+ }
+@media (max-width: 768px) {.kg-cx-cover-wrap {
+ padding-top: 80px;
+ }
+.kg-cx-cover {
+ min-height: 0;
+ padding: 28px 24px 28px;
+ border-radius: 28px;
+ }
+.kg-cx-kicker--muted {
+ display: none;
+ }
+.kg-cx-title {
+ margin: 40px 0 28px;
+ }
+.kg-cx-cover-bottom {
+ flex-direction: column;
+ align-items: flex-start;
+ gap: 24px;
+ }
+.kg-cx-lead {
+ font-size: 15.5px;
+ }
+.kg-cx-stats strong {
+ font-size: 32px;
+ }
+.kg-cx-marquee-track {
+ font-size: 17px;
+ padding: 14px 0;
+ }
+.kg-cx-list-section {
+ padding-top: 72px;
+ }
+.kg-cx-row {
+ grid-template-columns: 1fr;
+ gap: 18px;
+ padding: 36px 0;
+ }
+.kg-cx-row::before {
+ inset: 0 -12px;
+ }
+.kg-cx-result {
+ grid-column: auto;
+ }
+.kg-cx-index {
+ font-size: 52px;
+ }
+.kg-cx-cta {
+ padding: 36px 24px;
+ border-radius: 28px;
+ }
+ }
+@media (prefers-reduced-motion: reduce) {.kg-cx-marquee-track {
+ animation: none;
+ }
+.kg-cx-reveal {
+ opacity: 1;
+ transform: none;
+ transition: none;
+ }
  }
 </style>
 
@@ -1048,157 +1234,113 @@
   </aside>
 </div>
 
-<div class="kg-root">
-<section class="kg-cases-section kg-cases-page">
+<div class="kg-root kg-cx-page">
+<section class="kg-cx-cover-wrap">
       <div class="kg-container">
-        <div class="kg-section-header kg-cases-page-header">
-          <div>
-            <div class="kg-eyebrow-pill kg-anim-reveal">
-              <span class="kg-status-pulse" aria-hidden="true"></span>
-              <span>Портфолио · Избранные дела</span>
-            </div>
-            <h1 class="kg-cases-page-title kg-anim-reveal kg-anim-delay-1">Кейсы</h1>
+        <div class="kg-cx-cover">
+          <div class="kg-cx-cover-top">
+            <span class="kg-cx-kicker"><span class="kg-status-pulse" aria-hidden="true"></span>Портфолио · Избранные дела</span>
+            <span class="kg-cx-kicker kg-cx-kicker--muted">2024 — 2026</span>
           </div>
-          <p class="kg-section-subtitle kg-anim-reveal kg-anim-delay-2">
-            Каждый проект — это расследование точек роста, точная архитектура воронки и измеримый финансовый результат. Подробные разборы скоро появятся.
-          </p>
+          <h1 class="kg-cx-title">Кейсы<sup>(03)</sup></h1>
+          <div class="kg-cx-cover-bottom">
+            <p class="kg-cx-lead">Каждый проект — расследование точек роста, точная архитектура воронки и измеримый финансовый результат.</p>
+            <div class="kg-cx-stats">
+              <div><strong>×3.4</strong><span>средний рост ROMI</span></div>
+              <div><strong>42</strong><span>бренда в работе</span></div>
+            </div>
+          </div>
         </div>
+      </div>
+    </section>
+</div>
 
-        <div class="kg-case-filter kg-anim-reveal kg-anim-delay-3" role="group" aria-label="Фильтр по нишам">
-          <button type="button" class="kg-filter-chip kg-is-active" data-filter="all">Все</button>
-          <button type="button" class="kg-filter-chip" data-filter="retail">Ритейл и бренды</button>
-          <button type="button" class="kg-filter-chip" data-filter="medicine">Медицина</button>
-          <button type="button" class="kg-filter-chip" data-filter="b2b">B2B</button>
+<div class="kg-root kg-cx-page">
+<div class="kg-cx-marquee" aria-hidden="true">
+      <div class="kg-cx-marquee-track"><span>Позиционирование</span><span class="kg-cx-star" aria-hidden="true">✦</span><span>Бренд-стратегия</span><span class="kg-cx-star" aria-hidden="true">✦</span><span>CRM-маркетинг</span><span class="kg-cx-star" aria-hidden="true">✦</span><span>Performance</span><span class="kg-cx-star" aria-hidden="true">✦</span><span>Ребрендинг</span><span class="kg-cx-star" aria-hidden="true">✦</span><span>B2B PR</span><span class="kg-cx-star" aria-hidden="true">✦</span><span>Контент-система</span><span class="kg-cx-star" aria-hidden="true">✦</span><span>Омниканальные воронки</span><span class="kg-cx-star" aria-hidden="true">✦</span><span>Позиционирование</span><span class="kg-cx-star" aria-hidden="true">✦</span><span>Бренд-стратегия</span><span class="kg-cx-star" aria-hidden="true">✦</span><span>CRM-маркетинг</span><span class="kg-cx-star" aria-hidden="true">✦</span><span>Performance</span><span class="kg-cx-star" aria-hidden="true">✦</span><span>Ребрендинг</span><span class="kg-cx-star" aria-hidden="true">✦</span><span>B2B PR</span><span class="kg-cx-star" aria-hidden="true">✦</span><span>Контент-система</span><span class="kg-cx-star" aria-hidden="true">✦</span><span>Омниканальные воронки</span><span class="kg-cx-star" aria-hidden="true">✦</span></div>
+    </div>
+</div>
+
+<div class="kg-root kg-cx-page">
+<section class="kg-cx-list-section">
+      <div class="kg-container">
+        <div class="kg-cx-list-head">
+          <h2 class="kg-cx-list-title">Избранные проекты</h2>
+          <div class="kg-cx-filter" role="group" aria-label="Фильтр по нишам">
+            <button type="button" class="kg-cx-chip kg-is-active" data-filter="all">Все</button>
+            <button type="button" class="kg-cx-chip" data-filter="retail">Бренды</button>
+            <button type="button" class="kg-cx-chip" data-filter="medicine">Медицина</button>
+            <button type="button" class="kg-cx-chip" data-filter="b2b">B2B</button>
+          </div>
         </div>
-
-        <div class="kg-cases-grid kg-cases-page-grid">
-          <!-- Case 1 -->
-          <article class="kg-dossier-card" data-cat="retail">
-            <div>
-              <div class="kg-dossier-top">
-                <span class="kg-dossier-pill">ДЕЛО № 01</span>
-                <span class="kg-dossier-year">2025</span>
-              </div>
-              <div class="kg-dossier-industry">Нишевая парфюмерия</div>
-              <h3 class="kg-dossier-name">Maison Noir</h3>
-              <div class="kg-dossier-chart-box">
-                <div>
-                  <div class="kg-dossier-result-num">+240%</div>
-                  <div class="kg-dossier-result-label">к выручке за 6 мес.</div>
-                </div>
-                <svg width="76" height="36" viewBox="0 0 76 36" fill="none" aria-hidden="true">
-                  <path d="M2 32C14 30 22 24 34 22C46 20 56 10 74 4" stroke="#720E26" stroke-width="2.4" stroke-linecap="round"></path>
-                  <circle cx="74" cy="4" r="3" fill="#720E26"></circle>
-                </svg>
-              </div>
-              <p class="kg-dossier-desc">
-                Вывод селективного бренда на рынок и создание закрытого клуба лояльных покупателей. Пересобрали визуальный код и запустили омниканальную воронку.
-              </p>
-              <div class="kg-dossier-tags">
-                <span class="kg-dossier-tag">Позиционирование</span>
-                <span class="kg-dossier-tag">CRM-маркетинг</span>
-              </div>
+        <div class="kg-cx-list">
+          <article class="kg-cx-row kg-cx-reveal" data-cat="retail">
+            <div class="kg-cx-index">01</div>
+            <div class="kg-cx-main">
+              <div class="kg-cx-meta"><span>Нишевая парфюмерия</span><span class="kg-cx-dot" aria-hidden="true"></span><span>2025</span></div>
+              <h2 class="kg-cx-name">Maison Noir</h2>
+              <p class="kg-cx-desc">Вывод селективного бренда на рынок и создание закрытого клуба лояльных покупателей. Пересобрали визуальный код и запустили омниканальную воронку.</p>
+              <div class="kg-cx-tags"><span class="kg-cx-tag">Позиционирование</span><span class="kg-cx-tag">CRM-маркетинг</span><span class="kg-cx-tag">Визуальный код</span></div>
             </div>
-            <a href="preview-contacts.html" class="kg-dossier-cta">
-              <span>Обсудить похожий проект</span>
-              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-            </a>
+            <div class="kg-cx-result">
+              <div class="kg-cx-num">+240%</div>
+              <div class="kg-cx-lab">к выручке за 6 месяцев</div>
+              <a href="preview-contacts.html" class="kg-cx-link">
+                <span>Обсудить похожий проект</span>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              </a>
+            </div>
           </article>
-
-          <!-- Case 2 -->
-          <article class="kg-dossier-card" data-cat="medicine">
-            <div>
-              <div class="kg-dossier-top">
-                <span class="kg-dossier-pill">ДЕЛО № 02</span>
-                <span class="kg-dossier-year">2024</span>
-              </div>
-              <div class="kg-dossier-industry">Эстетическая медицина</div>
-              <h3 class="kg-dossier-name">Vespera Clinic</h3>
-              <div class="kg-dossier-chart-box">
-                <div>
-                  <div class="kg-dossier-result-num">−38%</div>
-                  <div class="kg-dossier-result-label">стоимость привлечения</div>
-                </div>
-                <svg width="76" height="36" viewBox="0 0 76 36" fill="none" aria-hidden="true">
-                  <path d="M2 6C16 8 28 14 40 20C52 26 62 29 74 31" stroke="#720E26" stroke-width="2.4" stroke-linecap="round"></path>
-                  <circle cx="74" cy="31" r="3" fill="#720E26"></circle>
-                </svg>
-              </div>
-              <p class="kg-dossier-desc">
-                Ребрендинг позиционирования и перестройка performance-маркетинга для клиники премиум-класса. Сместили фокус со скидок на экспертность врачей.
-              </p>
-              <div class="kg-dossier-tags">
-                <span class="kg-dossier-tag">Performance</span>
-                <span class="kg-dossier-tag">Ребрендинг</span>
-              </div>
+          <article class="kg-cx-row kg-cx-reveal" data-cat="medicine">
+            <div class="kg-cx-index">02</div>
+            <div class="kg-cx-main">
+              <div class="kg-cx-meta"><span>Эстетическая медицина</span><span class="kg-cx-dot" aria-hidden="true"></span><span>2024</span></div>
+              <h2 class="kg-cx-name">Vespera Clinic</h2>
+              <p class="kg-cx-desc">Ребрендинг позиционирования и перестройка performance-маркетинга для клиники премиум-класса. Сместили фокус со скидок на экспертность врачей.</p>
+              <div class="kg-cx-tags"><span class="kg-cx-tag">Performance</span><span class="kg-cx-tag">Ребрендинг</span></div>
             </div>
-            <a href="preview-contacts.html" class="kg-dossier-cta">
-              <span>Обсудить похожий проект</span>
-              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-            </a>
+            <div class="kg-cx-result">
+              <div class="kg-cx-num">−38%</div>
+              <div class="kg-cx-lab">к стоимости привлечения</div>
+              <a href="preview-contacts.html" class="kg-cx-link">
+                <span>Обсудить похожий проект</span>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              </a>
+            </div>
           </article>
-
-          <!-- Case 3 -->
-          <article class="kg-dossier-card" data-cat="b2b">
-            <div>
-              <div class="kg-dossier-top">
-                <span class="kg-dossier-pill">ДЕЛО № 03</span>
-                <span class="kg-dossier-year">2024</span>
-              </div>
-              <div class="kg-dossier-industry">Архитектурное бюро</div>
-              <h3 class="kg-dossier-name">Aura Architecture</h3>
-              <div class="kg-dossier-chart-box">
-                <div>
-                  <div class="kg-dossier-result-num">14</div>
-                  <div class="kg-dossier-result-label">контрактов за год</div>
-                </div>
-                <svg width="76" height="36" viewBox="0 0 76 36" fill="none" aria-hidden="true">
-                  <rect x="4" y="24" width="10" height="10" rx="2" fill="#D2D2D7"></rect>
-                  <rect x="20" y="18" width="10" height="16" rx="2" fill="#D2D2D7"></rect>
-                  <rect x="36" y="12" width="10" height="22" rx="2" fill="#9E243F"></rect>
-                  <rect x="52" y="4" width="10" height="30" rx="2" fill="#720E26"></rect>
-                </svg>
-              </div>
-              <p class="kg-dossier-desc">
-                Контент-система и деловой PR для привлечения крупных коммерческих девелоперов. Выстроили воронку доверия через публикации и закрытые презентации.
-              </p>
-              <div class="kg-dossier-tags">
-                <span class="kg-dossier-tag">B2B PR</span>
-                <span class="kg-dossier-tag">Контент-система</span>
-              </div>
+          <article class="kg-cx-row kg-cx-reveal" data-cat="b2b">
+            <div class="kg-cx-index">03</div>
+            <div class="kg-cx-main">
+              <div class="kg-cx-meta"><span>Архитектурное бюро</span><span class="kg-cx-dot" aria-hidden="true"></span><span>2024</span></div>
+              <h2 class="kg-cx-name">Aura Architecture</h2>
+              <p class="kg-cx-desc">Контент-система и деловой PR для привлечения крупных коммерческих девелоперов. Выстроили воронку доверия через публикации и закрытые презентации.</p>
+              <div class="kg-cx-tags"><span class="kg-cx-tag">B2B PR</span><span class="kg-cx-tag">Контент-система</span></div>
             </div>
-            <a href="preview-contacts.html" class="kg-dossier-cta">
-              <span>Обсудить похожий проект</span>
-              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-            </a>
-          </article>
-          <!-- Next case CTA -->
-          <article class="kg-dossier-card kg-dossier-card--next" data-cat="all">
-            <div>
-              <div class="kg-dossier-top">
-                <span class="kg-dossier-pill">ДЕЛО № 04</span>
-                <span class="kg-dossier-year">2026</span>
-              </div>
-              <div class="kg-dossier-industry">Ваша ниша</div>
-              <h3 class="kg-dossier-name">Ваш бренд</h3>
-              <p class="kg-dossier-desc">
-                Следующий кейс может быть вашим. Расскажите о задаче — разберём точки роста и предложим формат работы.
-              </p>
+            <div class="kg-cx-result">
+              <div class="kg-cx-num">14</div>
+              <div class="kg-cx-lab">крупных контрактов за год</div>
+              <a href="preview-contacts.html" class="kg-cx-link">
+                <span>Обсудить похожий проект</span>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              </a>
             </div>
-            <a href="preview-contacts.html" class="kg-dossier-cta">
-              <span>Обсудить проект</span>
-              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-            </a>
           </article>
         </div>
+      </div>
+    </section>
+</div>
+
+<div class="kg-root kg-cx-page">
+<section class="kg-cx-cta-wrap">
+      <div class="kg-container">
+        <a href="preview-contacts.html" class="kg-cx-cta kg-cx-reveal">
+          <span class="kg-cx-cta-kicker">Дело № 04</span>
+          <span class="kg-cx-cta-title">Ваш бренд —<br>следующий <em>кейс</em></span>
+          <span class="kg-cx-cta-btn">
+            <span>Обсудить проект</span>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </span>
+        </a>
       </div>
     </section>
 </div>
@@ -1275,20 +1417,31 @@
           setDrawer(false);
         }
       });
-
       /* 2. Case filter */
       var chips = document.querySelectorAll('[data-filter]');
-      var cases = document.querySelectorAll('[data-cat]');
+      var rows = document.querySelectorAll('[data-cat]');
       chips.forEach(function (chip) {
         chip.addEventListener('click', function () {
           var f = chip.getAttribute('data-filter');
           chips.forEach(function (c) { c.classList.toggle('kg-is-active', c === chip); });
-          cases.forEach(function (card) {
-            var cat = card.getAttribute('data-cat');
-            card.classList.toggle('kg-is-hidden', !(f === 'all' || cat === f || cat === 'all'));
+          rows.forEach(function (row) {
+            row.classList.toggle('kg-is-hidden', f !== 'all' && row.getAttribute('data-cat') !== f);
           });
         });
       });
+
+      /* 3. Reveal on scroll */
+      var reveal = document.querySelectorAll('.kg-cx-reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { en.target.classList.add('kg-is-in'); io.unobserve(en.target); }
+          });
+        }, { threshold: 0.15 });
+        reveal.forEach(function (el) { io.observe(el); });
+      } else {
+        reveal.forEach(function (el) { el.classList.add('kg-is-in'); });
+      }
     })();
   </script>
 </body>
