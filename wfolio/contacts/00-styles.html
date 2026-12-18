@@ -538,7 +538,8 @@
  display: flex;
  align-items: center;
  justify-content: space-between;
- gap: 14px;
+ flex-wrap: wrap;
+ gap: 12px 14px;
  padding-bottom: 18px;
  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
  }
@@ -568,8 +569,10 @@
  font-weight: 600;
  letter-spacing: -0.02em;
  color: #FFFFFF;
+ white-space: nowrap;
  }
 .kg-concierge-role {
+ white-space: nowrap;
  font-size: 12.5px;
  color: var(--kg-color-dark-muted);
  margin-top: 2px;
@@ -941,5 +944,22 @@
 .kg-site-footer {
  padding: 32px 0;
  border-top: 1px solid rgba(255, 255, 255, 0.06);
+ }
+.kg-root {
+ display: flex;
+ flex-direction: column;
+ }
+:where(.kg-root) main {
+ flex: 1;
+ display: flex;
+ flex-direction: column;
+ }
+:where(.kg-root) main > .kg-hero-section {
+ flex: 1;
+ display: flex;
+ align-items: center;
+ }
+:where(.kg-root) main > .kg-hero-section > .kg-container {
+ width: 100%;
  }
 </style>
