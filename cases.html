@@ -2345,6 +2345,60 @@
       }
     }
 
+    /* ===== Cases page — animations ===== */
+    @keyframes cxRise {
+      from {
+        opacity: 0;
+        transform: translateY(26px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes cxTitleIn {
+      from {
+        opacity: 0;
+        transform: translateY(0.14em);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .cx-cover {
+      transform-origin: 50% 0;
+    }
+
+    .cx-num,
+    .cx-stats strong {
+      font-variant-numeric: tabular-nums;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      /* Появление обложки при загрузке: шапка, заголовок, нижний ряд по очереди */
+      .cx-cover-top { animation: cxRise 0.9s var(--ease-apple) 0.25s both; }
+      .cx-title { animation: cxTitleIn 1.2s var(--ease-apple) 0.4s both; }
+      .cx-cover-bottom { animation: cxRise 0.9s var(--ease-apple) 0.7s both; }
+
+      /* Каскад внутри строки кейса, когда она появляется на экране (и при смене фильтра) */
+      .cx-row.is-in .cx-index { animation: cxRise 0.8s var(--ease-apple) 0.10s both; }
+      .cx-row.is-in .cx-meta { animation: cxRise 0.8s var(--ease-apple) 0.15s both; }
+      .cx-row.is-in .cx-name { animation: cxRise 0.9s var(--ease-apple) 0.22s both; }
+      .cx-row.is-in .cx-desc { animation: cxRise 0.9s var(--ease-apple) 0.30s both; }
+      .cx-row.is-in .cx-tags { animation: cxRise 0.9s var(--ease-apple) 0.38s both; }
+      .cx-row.is-in .cx-num { animation: cxRise 0.9s var(--ease-apple) 0.25s both; }
+      .cx-row.is-in .cx-lab { animation: cxRise 0.9s var(--ease-apple) 0.35s both; }
+      .cx-row.is-in .cx-link { animation: cxRise 0.9s var(--ease-apple) 0.45s both; }
+
+      /* Финальный блок */
+      .cx-cta.is-in .cx-cta-kicker { animation: cxRise 0.9s var(--ease-apple) 0.10s both; }
+      .cx-cta.is-in .cx-cta-title { animation: cxRise 1s var(--ease-apple) 0.20s both; }
+      .cx-cta.is-in .cx-cta-btn { animation: cxRise 0.9s var(--ease-apple) 0.35s both; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
 
       .cx-reveal {
@@ -2681,17 +2735,77 @@
         });
       });
 
-      /* 3. Reveal on scroll */
+      /* 3. Reveal on scroll + счётчики */
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var hasIO = 'IntersectionObserver' in window;
+
+      function parseNum(el) {
+        var m = el.textContent.trim().match(/^([^0-9]*)(\d+(?:\.\d+)?)(.*)$/);
+        if (!m) return null;
+        return { pre: m[1], val: parseFloat(m[2]), dec: (m[2].split('.')[1] || '').length, post: m[3] };
+      }
+
+      function countUp(el, delay) {
+        var d = el._cx;
+        if (!d || el._cxDone) return;
+        el._cxDone = true;
+        setTimeout(function () {
+          var t0 = null, dur = 1400;
+          function step(t) {
+            if (t0 === null) t0 = t;
+            var p = Math.min((t - t0) / dur, 1);
+            var e = p === 1 ? 1 : 1 - Math.pow(2, -10 * p);
+            el.textContent = d.pre + (d.val * e).toFixed(d.dec) + d.post;
+            if (p < 1) requestAnimationFrame(step);
+          }
+          requestAnimationFrame(step);
+        }, delay);
+      }
+
+      if (hasIO && !reduce) {
+        document.querySelectorAll('.cx-num, .cx-stats strong').forEach(function (el) {
+          var d = parseNum(el);
+          if (!d) return;
+          el._cx = d;
+          el.textContent = d.pre + (0).toFixed(d.dec) + d.post;
+        });
+        document.querySelectorAll('.cx-stats strong').forEach(function (el, i) {
+          countUp(el, 900 + i * 120);
+        });
+      }
+
       var reveal = document.querySelectorAll('.cx-reveal');
-      if ('IntersectionObserver' in window) {
+      if (hasIO) {
         var io = new IntersectionObserver(function (entries) {
           entries.forEach(function (en) {
-            if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
+            if (!en.isIntersecting) return;
+            var el = en.target;
+            el.classList.add('is-in');
+            el.querySelectorAll('.cx-num').forEach(function (n) { countUp(n, 350); });
+            io.unobserve(el);
           });
-        }, { threshold: 0.15 });
+        }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
         reveal.forEach(function (el) { io.observe(el); });
       } else {
         reveal.forEach(function (el) { el.classList.add('is-in'); });
+      }
+
+      /* 4. Лёгкий параллакс обложки при прокрутке */
+      var cover = document.querySelector('.cx-cover');
+      var title = document.querySelector('.cx-title');
+      if (cover && title && !reduce) {
+        var ticking = false;
+        var update = function () {
+          ticking = false;
+          var h = cover.offsetHeight || 1;
+          var p = Math.min(Math.max(window.pageYOffset / h, 0), 1);
+          cover.style.scale = String(1 - p * 0.05);
+          title.style.translate = '0 ' + (p * 36).toFixed(1) + 'px';
+        };
+        window.addEventListener('scroll', function () {
+          if (!ticking) { ticking = true; requestAnimationFrame(update); }
+        }, { passive: true });
+        update();
       }
     })();
   </script>
