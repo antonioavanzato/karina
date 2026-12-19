@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Контакты — Карина Гришай · Маркетолог и бренд-стратег</title>
+  <link rel="preload" href="fonts/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="images/favicon.ico" sizes="48x48">
@@ -2235,6 +2236,124 @@
       transform: translate(2px, -2px);
     }
 
+    /* ===== Contacts page — animations ===== */
+    @keyframes ctRise {
+      from {
+        opacity: 0;
+        transform: translateY(18px) scale(0.98);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes ctPop {
+      from {
+        opacity: 0;
+        transform: scale(0.82);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    @keyframes ctRing {
+      0% { box-shadow: 0 0 0 0 rgba(169, 184, 192, 0.38); }
+      70%, 100% { box-shadow: 0 0 0 12px rgba(169, 184, 192, 0); }
+    }
+
+    @keyframes ctSweep {
+      from { background-position: 100% 0; }
+      to { background-position: 0 0; }
+    }
+
+    @keyframes ctShine {
+      from { left: -60%; }
+      to { left: 140%; }
+    }
+
+    @keyframes ctShineHover {
+      from { left: -60%; }
+      to { left: 140%; }
+    }
+
+    .contact-btn:active {
+      transform: scale(0.98);
+    }
+
+    .contact-btn--main {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-btn--main::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -60%;
+      width: 40%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+      transform: skewX(-20deg);
+      pointer-events: none;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      /* Карточка ниже первого экрана (телефон) ждёт, пока до неё доскроллят */
+      .concierge-card.ct-wait {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      .concierge-card.ct-in {
+        animation: heroReveal 0.95s var(--ease-apple) both;
+      }
+
+      /* Слово «бренд»: один световой проход после появления заголовка */
+      .hero-title .accent-word {
+        background: linear-gradient(100deg, var(--color-bordeaux) 42%, #A9B8C0 50%, var(--color-bordeaux) 58%) 100% 0 / 300% 100% no-repeat;
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: ctSweep 1.6s var(--ease-smooth) 1.1s both;
+      }
+
+      /* Каскад внутри карточки */
+      .concierge-card.ct-run .concierge-profile { animation: ctRise 0.9s var(--ease-apple) 0.35s backwards; }
+      .concierge-card.ct-run .concierge-status-pill { animation: ctPop 0.7s var(--ease-apple) 0.9s backwards; }
+      .concierge-card.ct-run .contact-btn:nth-child(1) { animation: ctRise 0.9s var(--ease-apple) 0.50s backwards; }
+      .concierge-card.ct-run .contact-btn:nth-child(2) { animation: ctRise 0.9s var(--ease-apple) 0.62s backwards; }
+      .concierge-card.ct-run .contact-btn:nth-child(3) { animation: ctRise 0.9s var(--ease-apple) 0.74s backwards; }
+
+      /* Кольцо вокруг аватара и блик на главной кнопке */
+      .concierge-card.ct-run .concierge-avatar { animation: ctRing 3.2s ease-out 1.4s 3; }
+      .concierge-card.ct-run .contact-btn--main::after { animation: ctShine 1.1s var(--ease-apple) 1.4s 1; }
+    }
+
+    /* Блик следует за курсором (только мышь) */
+    @media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+      .concierge-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        background: radial-gradient(520px circle at var(--mx, 50%) var(--my, 0%), rgba(255, 255, 255, 0.10), transparent 46%);
+        opacity: 0;
+        transition: opacity 0.4s var(--ease-smooth);
+        pointer-events: none;
+      }
+
+      .concierge-card:hover::before {
+        opacity: 1;
+      }
+
+      .contact-btn--main:hover::after {
+        animation: ctShineHover 0.9s var(--ease-apple) 1;
+      }
+    }
+
   </style>
 </head>
 <body id="top">
@@ -2514,6 +2633,63 @@
           setDrawer(false);
         }
       });
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var card = document.querySelector('.concierge-card');
+      if (!card || reduce) return;
+
+      var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+      var tiltReady = false;
+
+      // после появления освобождаем transform карточки для наклона
+      card.addEventListener('animationend', function (e) {
+        if (e.target !== card || e.animationName !== 'heroReveal') return;
+        card.classList.remove('anim-reveal', 'anim-delay-2', 'ct-in');
+        tiltReady = true;
+      });
+
+      function start(late) {
+        card.classList.add('ct-run');
+        if (late) {
+          card.classList.remove('ct-wait');
+          card.classList.add('ct-in');
+        }
+      }
+
+      // на первом экране — стартуем сразу, ниже (телефон) — когда карточка появится
+      if (card.getBoundingClientRect().top < window.innerHeight * 0.85 || !('IntersectionObserver' in window)) {
+        start(false);
+      } else {
+        card.classList.remove('anim-reveal', 'anim-delay-2');
+        card.classList.add('ct-wait');
+        var io = new IntersectionObserver(function (entries) {
+          if (entries[0].isIntersecting) { io.disconnect(); start(true); }
+        }, { threshold: 0.2 });
+        io.observe(card);
+      }
+
+      // лёгкий 3D-наклон карточки за курсором (только мышь)
+      if (fine) {
+        var max = 5;
+        card.addEventListener('pointermove', function (e) {
+          if (!tiltReady || e.pointerType !== 'mouse') return;
+          var r = card.getBoundingClientRect();
+          var px = (e.clientX - r.left) / r.width;
+          var py = (e.clientY - r.top) / r.height;
+          card.style.transition = 'transform 0.15s ease-out';
+          card.style.transform = 'perspective(1000px) rotateX(' + ((0.5 - py) * max * 2).toFixed(2) + 'deg) rotateY(' + ((px - 0.5) * max * 2).toFixed(2) + 'deg)';
+          card.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+          card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+        });
+        card.addEventListener('pointerleave', function () {
+          card.style.transition = 'transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)';
+          card.style.transform = '';
+        });
+      }
     })();
   </script>
 
