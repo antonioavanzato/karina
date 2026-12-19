@@ -21,6 +21,21 @@
 <meta property="og:image:alt" content="Карина Гришай — маркетолог и бренд-стратег">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://antonioavanzato.github.io/karina/images/og-1200x630.png">
+  <script>
+    (function () {
+      var d = document.documentElement, run = false;
+      try {
+        var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var forced = /[?&]splash\b/.test(location.search);
+        var seen = sessionStorage.getItem('splashSeen');
+        run = !reduce && !location.hash && (window.pageYOffset || 0) < 50 && (forced || !seen);
+      } catch (e) { run = false; }
+      if (!run) return;
+      d.classList.add('splash-on', 'splash-lock', 'splash-hold');
+      setTimeout(function () { d.classList.remove('splash-on', 'splash-lock', 'splash-hold'); }, 5000);
+    })();
+  </script>
+
   <style>
     @font-face {
       font-family: "Inter";
@@ -1398,26 +1413,6 @@
     .anim-delay-3 { animation-delay: 0.27s; }
     .anim-delay-4 { animation-delay: 0.36s; }
 
-    /* Staggered card & section entrance */
-    .dossier-card,
-    .offer-card,
-    .faq-item {
-      animation: luxuryRise 0.85s var(--ease-apple) both;
-    }
-
-    .dossier-card:nth-child(1),
-    .offer-card:nth-child(1),
-    .faq-item:nth-child(1) { animation-delay: 0.1s; }
-    .dossier-card:nth-child(2),
-    .offer-card:nth-child(2),
-    .faq-item:nth-child(2) { animation-delay: 0.18s; }
-    .dossier-card:nth-child(3),
-    .offer-card:nth-child(3),
-    .faq-item:nth-child(3) { animation-delay: 0.26s; }
-    .offer-card:nth-child(4),
-    .faq-item:nth-child(4) { animation-delay: 0.34s; }
-    .faq-item:nth-child(5) { animation-delay: 0.42s; }
-
     /* Staggered drawer links on open */
     .glass-drawer .drawer-link {
       opacity: 0;
@@ -1787,6 +1782,54 @@
       }
     }
 
+    /* Splash intro */
+    .splash {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-bg);
+      transition: background-color 0.9s var(--ease-smooth);
+    }
+
+    .splash-logo {
+      height: 84px;
+      width: auto;
+      opacity: 0;
+      transform: scale(0.9);
+      transition: opacity 0.8s var(--ease-smooth), transform 1s var(--ease-apple);
+      will-change: transform;
+    }
+
+    .splash.is-visible .splash-logo {
+      opacity: 1;
+      transform: none;
+    }
+
+    .splash.is-leaving {
+      background-color: transparent;
+    }
+
+    .splash.is-leaving .splash-logo {
+      transition: transform 1s cubic-bezier(0.65, 0, 0.35, 1);
+    }
+
+    html.splash-on { overflow: hidden; }
+    html.splash-on .splash { display: flex; }
+    html.splash-lock main *,
+    html.splash-lock .menu-trigger { animation-play-state: paused; }
+    html.splash-hold .top-logo-bar { animation: none; opacity: 0; }
+    html.splash-landed .top-logo-bar { animation: none; opacity: 1; transform: none; }
+
+    @media (max-width: 768px) {
+      .splash-logo { height: 72px; }
+    }
+
     /* Scroll reveal */
     .reveal {
       opacity: 0;
@@ -1803,7 +1846,7 @@
     @media (prefers-reduced-motion: reduce) {
       .reveal { opacity: 1; transform: none; }
     }
-    
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         animation-duration: 0.01ms !important;
@@ -1836,6 +1879,10 @@
   </style>
 </head>
 <body>
+  <div class="splash" id="splash" aria-hidden="true">
+    <img class="splash-logo" id="splashLogo" src="images/logo-mark.svg" alt="">
+  </div>
+
 
   <!-- Non-Floating Top Logo Only -->
   <header class="top-logo-bar">
@@ -2539,7 +2586,7 @@
     })();
   </script>
 
-    <script>
+  <script>
     (function () {
       if (!('IntersectionObserver' in window) ||
           window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -2571,5 +2618,50 @@
       });
     })();
   </script>
+
+  <script>
+    (function () {
+      var d = document.documentElement;
+      var splash = document.getElementById('splash');
+      var logo = document.getElementById('splashLogo');
+      if (!splash || !logo) return;
+      if (!d.classList.contains('splash-on')) { splash.remove(); return; }
+      try { sessionStorage.setItem('splashSeen', '1'); } catch (e) {}
+
+      function finish() {
+        d.classList.add('splash-landed');
+        d.classList.remove('splash-on', 'splash-lock', 'splash-hold');
+        splash.remove();
+      }
+
+      function fly() {
+        var target = document.querySelector('.brand-logo-img');
+        if (!target) { finish(); return; }
+        var a = logo.getBoundingClientRect();
+        var b = target.getBoundingClientRect();
+        var dx = (b.left + b.width / 2) - (a.left + a.width / 2);
+        var dy = (b.top + b.height / 2) - (a.top + a.height / 2);
+        var s = b.height / a.height;
+        splash.classList.add('is-leaving');
+        logo.style.transform = 'translate(' + dx + 'px,' + dy + 'px) scale(' + s + ')';
+        setTimeout(function () { d.classList.remove('splash-lock'); }, 450);
+        setTimeout(finish, 1000);
+      }
+
+      function start() {
+        requestAnimationFrame(function () {
+          splash.classList.add('is-visible');
+          setTimeout(fly, 1300);
+        });
+      }
+
+      if (logo.complete) start();
+      else {
+        logo.addEventListener('load', start);
+        logo.addEventListener('error', finish);
+      }
+    })();
+  </script>
+
 </body>
 </html>
