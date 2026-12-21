@@ -781,38 +781,38 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
   #kg .kg-pk-price { font-size: 28px; }
 }
 /* ===== Главная: воздух, крупный шрифт, минимум рамок ===== */
-#kg { --hm-air: clamp(120px, 13vw, 192px); }
+#kg { --hm-air: clamp(112px, 10.5vw, 168px); }
 #kg .kg-hm-hero { padding: 116px 0 var(--hm-air); background: var(--color-bg); }
 #kg .kg-hm-top { display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 72px; }
 #kg .kg-hm-photo { grid-column: 2; grid-row: 1 / 3; align-self: start; border: 0; border-radius: 36px; box-shadow: none; }
 #kg .kg-hm-photo::after { display: none; }
 #kg .kg-hm-role { display: flex; justify-content: space-between; gap: 24px; margin-bottom: 36px; font-size: 16px; font-weight: 500; color: var(--color-ink); }
 #kg .kg-hm-role span { color: var(--color-ink-muted); }
-#kg .kg-hm-title { font-family: var(--font-display); font-size: clamp(46px, 5.7vw, 108px); font-weight: 600; line-height: 1; letter-spacing: -0.05em; color: var(--color-ink); text-wrap: balance; }
+#kg .kg-hm-title { font-family: var(--font-display); font-size: clamp(40px, 4.2vw, 68px); font-weight: 600; line-height: 1; letter-spacing: -0.05em; color: var(--color-ink); text-wrap: balance; }
 #kg .kg-hm-title .kg-accent-word { color: var(--color-bordeaux-light); }
 #kg .kg-hm-body { align-self: end; padding-top: 48px; }
-#kg .kg-hm-bio { max-width: 34em; font-size: 19px; line-height: 1.55; letter-spacing: -0.012em; color: var(--color-ink-muted); text-wrap: pretty; }
+#kg .kg-hm-bio { max-width: 34em; font-size: 17.5px; line-height: 1.55; letter-spacing: -0.012em; color: var(--color-ink-muted); text-wrap: pretty; }
 #kg .kg-hm-actions { display: flex; align-items: center; gap: 32px; margin-top: 36px; }
 #kg .kg-hm-link { display: inline-block; padding: 10px 0; font-size: 16px; font-weight: 600; color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 7px; text-decoration-color: rgba(120, 140, 152, 0.65); transition: text-decoration-color 0.3s var(--ease-smooth); }
 #kg .kg-hm-link:hover { text-decoration-color: currentColor; }
 #kg .kg-hm-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: clamp(88px, 9vw, 136px); }
-#kg .kg-hm-fact { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 18px; }
-#kg .kg-hm-fact dd { font-family: var(--font-display); font-size: clamp(56px, 7vw, 132px); font-weight: 600; line-height: 0.92; letter-spacing: -0.06em; white-space: nowrap; color: var(--color-ink); }
-#kg .kg-hm-fact dt { max-width: 22ch; font-size: 16px; font-weight: 400; line-height: 1.45; color: var(--color-ink-muted); }
+#kg .kg-hm-fact { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 12px; }
+#kg .kg-hm-fact dd { font-family: var(--font-display); font-size: clamp(34px, 3.2vw, 50px); font-weight: 600; line-height: 0.92; letter-spacing: -0.06em; white-space: nowrap; color: var(--color-ink); }
+#kg .kg-hm-fact dt { max-width: 24ch; font-size: 15px; font-weight: 400; line-height: 1.45; color: var(--color-ink-muted); }
 
 #kg .kg-hm-sec { display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); column-gap: 72px; align-items: end; margin-bottom: clamp(56px, 6.5vw, 96px); }
-#kg .kg-hm-h2 { font-family: var(--font-display); font-size: clamp(44px, 6.4vw, 120px); font-weight: 600; line-height: 0.98; letter-spacing: -0.055em; color: inherit; text-wrap: balance; }
-#kg .kg-hm-sub { max-width: 38ch; font-size: 17px; line-height: 1.55; color: var(--color-ink-muted); text-wrap: pretty; }
+#kg .kg-hm-h2 { font-family: var(--font-display); font-size: clamp(34px, 3.5vw, 54px); font-weight: 600; line-height: 0.98; letter-spacing: -0.055em; color: inherit; text-wrap: balance; }
+#kg .kg-hm-sub { max-width: 40ch; font-size: 16px; line-height: 1.55; color: var(--color-ink-muted); text-wrap: pretty; }
 #kg .kg-hm-sec .kg-hm-link { margin-top: 14px; }
 
 #kg .kg-hm-cases { padding: var(--hm-air) 0; background: #EEF1F3; color: var(--color-ink); }
 #kg .kg-hm-case { position: relative; display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); column-gap: 72px; padding: 64px 0; border-top: 1px solid rgba(20, 25, 30, 0.14); }
 #kg .kg-hm-case:last-child { padding-bottom: 0; }
-#kg .kg-hm-res strong { display: block; font-family: var(--font-display); font-size: clamp(76px, 10.5vw, 204px); font-weight: 600; line-height: 0.84; letter-spacing: -0.065em; white-space: nowrap; color: var(--color-bordeaux); transition: color 0.4s var(--ease-smooth); }
-#kg .kg-hm-res span { display: block; margin-top: 24px; font-size: 16px; color: var(--color-ink-muted); }
-#kg .kg-hm-info h3 { padding-right: 76px; font-family: var(--font-display); font-size: clamp(28px, 2.7vw, 38px); font-weight: 600; line-height: 1.05; letter-spacing: -0.04em; }
+#kg .kg-hm-res strong { display: block; font-family: var(--font-display); font-size: clamp(44px, 4.6vw, 72px); font-weight: 600; line-height: 0.84; letter-spacing: -0.065em; white-space: nowrap; color: var(--color-bordeaux); transition: color 0.4s var(--ease-smooth); }
+#kg .kg-hm-res span { display: block; margin-top: 16px; font-size: 15px; color: var(--color-ink-muted); }
+#kg .kg-hm-info h3 { padding-right: 76px; font-family: var(--font-display); font-size: clamp(24px, 1.9vw, 30px); font-weight: 600; line-height: 1.05; letter-spacing: -0.04em; }
 #kg .kg-hm-meta { margin-top: 10px; font-size: 16px; font-weight: 500; color: var(--color-bordeaux); }
-#kg .kg-hm-desc { margin-top: 24px; font-size: 16.5px; line-height: 1.6; color: var(--color-ink-muted); text-wrap: pretty; }
+#kg .kg-hm-desc { margin-top: 24px; font-size: 15.5px; line-height: 1.6; color: var(--color-ink-muted); text-wrap: pretty; }
 #kg .kg-hm-tags { margin-top: 18px; font-size: 15px; font-weight: 500; color: var(--color-ink); }
 #kg .kg-hm-go { position: absolute; top: 64px; right: 0; display: inline-flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 50%; background: #FFFFFF; color: var(--color-ink); transition: background-color 0.35s var(--ease-smooth), color 0.35s var(--ease-smooth), transform 0.5s var(--ease-apple); }
 #kg .kg-hm-case > .kg-case-hit { position: absolute; inset: 0; z-index: 2; }
@@ -825,27 +825,29 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
 
 #kg .kg-offer-section { padding: var(--hm-air) 0; background: #0C1014; }
 #kg .kg-offer-section .kg-hm-sub { color: #B4BDC4; }
-#kg .kg-pk-card { min-height: 440px; padding: 36px; }
+#kg .kg-pk-card { min-height: 380px; padding: 34px; }
+#kg .kg-pk-name { font-size: clamp(30px, 2.4vw, 38px); }
+#kg .kg-pk-price { font-size: clamp(21px, 1.7vw, 26px); }
 
 #kg .kg-faq-section { padding: var(--hm-air) 0; background: var(--color-bg); color: var(--color-ink); }
 #kg .kg-faq-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.32fr); gap: 72px; }
-#kg .kg-faq-section .kg-hm-h2 { font-size: clamp(42px, 4.6vw, 64px); }
+#kg .kg-faq-section .kg-hm-h2 { font-size: clamp(32px, 2.9vw, 44px); }
 #kg .kg-faq-section .kg-hm-sub { margin-top: 28px; }
 #kg .kg-faq-list { gap: 0; }
 #kg .kg-faq-item, #kg .kg-faq-item:hover, #kg .kg-faq-item[open] { padding: 0; border: 0; border-bottom: 1px solid rgba(20, 25, 30, 0.14); border-radius: 0; background: none; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
 #kg .kg-faq-item:first-child { border-top: 1px solid rgba(20, 25, 30, 0.14); }
-#kg .kg-faq-item summary { padding: 30px 0; font-size: 21px; line-height: 1.3; letter-spacing: -0.025em; }
-#kg .kg-faq-answer { max-width: 56ch; padding: 0 64px 34px 0; font-size: 17px; line-height: 1.6; }
+#kg .kg-faq-item summary { padding: 26px 0; font-size: 18.5px; line-height: 1.3; letter-spacing: -0.025em; }
+#kg .kg-faq-answer { max-width: 60ch; padding: 0 64px 30px 0; font-size: 16px; line-height: 1.6; }
 
 #kg .kg-site-footer { padding: var(--hm-air) 0 44px; background: #0C1014; border-top: 0; }
 #kg .kg-footer-top { padding-bottom: clamp(88px, 9vw, 136px); }
-#kg .kg-footer-cta-title { max-width: 9ch; font-size: clamp(52px, 8.4vw, 160px); line-height: 0.95; letter-spacing: -0.06em; }
+#kg .kg-footer-cta-title { max-width: 9ch; font-size: clamp(40px, 4.6vw, 72px); line-height: 0.95; letter-spacing: -0.06em; }
 #kg .kg-footer-bottom { border-top: 0; }
 
 @media (max-width: 1024px) {
   #kg .kg-hm-top, #kg .kg-hm-sec { grid-template-columns: 1fr; }
   #kg .kg-hm-top { grid-template-rows: none; row-gap: 40px; }
-  #kg .kg-hm-title { font-size: clamp(46px, 8.8vw, 84px); }
+  #kg .kg-hm-title { font-size: clamp(40px, 6.4vw, 58px); }
   #kg .kg-pk-grid { grid-template-columns: minmax(0, 1fr); }
   #kg .kg-hm-photo { grid-column: 1; grid-row: 2; justify-self: stretch; max-width: none; margin: 0; aspect-ratio: 1 / 1; max-height: none; }
   #kg .kg-hm-body { padding-top: 0; }
@@ -855,29 +857,30 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
   #kg .kg-faq-grid { grid-template-columns: 1fr; gap: 56px; }
 }
 @media (max-width: 768px) {
-  #kg { --hm-air: 104px; }
+  #kg { --hm-air: 92px; }
   #kg .kg-hm-hero { padding-top: 92px; }
   #kg .kg-hm-top { row-gap: 30px; }
   #kg .kg-hm-role { flex-direction: column; gap: 2px; margin-bottom: 20px; font-size: 15px; }
-  #kg .kg-hm-title { font-size: clamp(38px, 11.2vw, 50px); }
+  #kg .kg-hm-title { font-size: clamp(31px, 9vw, 40px); }
   #kg .kg-hm-photo { aspect-ratio: 4 / 5; border-radius: 28px; }
   #kg .kg-hm-bio { font-size: 17px; }
   #kg .kg-hm-actions { flex-direction: column; align-items: stretch; gap: 14px; margin-top: 28px; text-align: center; }
   #kg .kg-hm-actions .kg-btn-primary { justify-content: center; min-height: 56px; }
   #kg .kg-hm-actions .kg-hm-link { align-self: center; }
-  #kg .kg-hm-facts { grid-template-columns: 1fr; gap: 44px; margin-top: 80px; }
+  #kg .kg-hm-facts { grid-template-columns: 1fr; gap: 28px; margin-top: 64px; }
   #kg .kg-hm-fact { gap: 10px; }
   #kg .kg-hm-fact dt { max-width: none; }
-  #kg .kg-hm-fact dd { font-size: 72px; }
+  #kg .kg-hm-fact dd { font-size: 34px; }
   #kg .kg-hm-case { display: block; padding: 48px 0; }
-  #kg .kg-hm-res strong { font-size: clamp(64px, 22.5vw, 112px); }
+  #kg .kg-hm-res strong { font-size: 44px; }
+  #kg .kg-footer-cta-title { font-size: 36px; }
   #kg .kg-hm-res span { margin-top: 16px; }
   #kg .kg-hm-info { margin: 36px 0 0; padding: 0; }
-  #kg .kg-hm-info h3 { padding-right: 0; font-size: 32px; }
+  #kg .kg-hm-info h3 { padding-right: 0; font-size: 25px; }
   #kg .kg-hm-desc { margin-top: 18px; }
   #kg .kg-hm-go { top: 48px; width: 48px; height: 48px; }
   #kg .kg-pk-card { padding: 28px 26px 26px; }
-  #kg .kg-faq-item summary { padding: 24px 0; font-size: 18.5px; }
+  #kg .kg-faq-item summary { padding: 22px 0; font-size: 17px; }
   #kg .kg-faq-answer { padding: 0 0 28px; font-size: 16px; }
   #kg .kg-footer-top { gap: 44px; }
 }
@@ -1025,7 +1028,7 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
         <div class="kg-hm-top">
           <div class="kg-hm-head">
             <p class="kg-hm-role kg-anim-reveal">Маркетолог и бренд-стратег<span>Москва · Дубай</span></p>
-            <h1 class="kg-hm-title kg-anim-reveal kg-anim-delay-1">Карина Гришай. <span class="kg-accent-word">Стратегия</span> и&nbsp;рост сильных брендов.</h1>
+            <h1 class="kg-hm-title kg-anim-reveal kg-anim-delay-1">Карина Гришай.<br><span class="kg-accent-word">Стратегия</span> и&nbsp;рост сильных брендов.</h1>
           </div>
           <div class="kg-hm-body">
             <p class="kg-hm-bio kg-anim-reveal kg-anim-delay-2">Помогаю основателям премиальных продуктов и&nbsp;сервисов выстраивать системный маркетинг: от точного позиционирования до омниканальных воронок, которые приносят предсказуемую выручку.</p>
@@ -1154,7 +1157,7 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
                 </span>
               </summary>
               <div class="kg-faq-answer">
-                Специализируюсь на премиальных и экспертных сегментах: эстетическая медицина, нишевый ритейл, архитектура, дизайн и B2B-сервисы. Оптимальный маркетинговый бюджет для системного роста — от 300&nbsp;000&nbsp;₽ в&nbsp;месяц.
+                Специализируюсь на премиальных и экспертных сегментах: эстетическая медицина, нишевый ритейл, архитектура, дизайн и B2B-сервисы. Оптимальный маркетинговый бюджет для системного роста&nbsp;— от&nbsp;300&nbsp;000&nbsp;₽ в&nbsp;месяц.
               </div>
             </details>
 
