@@ -693,6 +693,21 @@ body.kg-on .floating-button.-top { display: none !important; }
   #kg .kg-cs-duo > .kg-lg { aspect-ratio: 16 / 10; }
   #kg .kg-cs-duo.kg-cs-duo--one > * { aspect-ratio: 4 / 3; }
 }
+#kg .kg-cs-shot { display: block; width: 100%; object-fit: cover; border-radius: 28px; }
+#kg .kg-cs-duo .kg-cs-shot { height: 100%; }
+#kg .kg-cs-sheets { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; align-items: start; margin-top: 44px; }
+#kg .kg-cs-sheets img { display: block; width: 100%; height: auto; border-radius: clamp(20px, 2vw, 30px); }
+#kg .kg-cs-duo .kg-cs-shot { object-position: 50% 0; }
+#kg .kg-cs-credit { margin-top: 18px; font-size: 14px; color: var(--color-ink-muted); }
+@media (max-width: 1024px) {
+  #kg .kg-cs-sheets { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  #kg .kg-cs-shot { border-radius: 22px; }
+  #kg .kg-cs-sheets { display: flex; gap: 12px; margin: 28px -18px 0; padding: 0 18px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 18px; scrollbar-width: none; }
+  #kg .kg-cs-sheets::-webkit-scrollbar { display: none; }
+  #kg .kg-cs-sheets img { flex: 0 0 78%; width: 78%; scroll-snap-align: start; }
+}
 </style>
 
 <div id="kg" lang="ru">
@@ -810,14 +825,28 @@ body.kg-on .floating-button.-top { display: none !important; }
 
     <section class="kg-cs-hero">
       <div class="kg-container">
-        <div class="kg-cs-duo kg-cs-duo--one">
+        <div class="kg-cs-duo">
           <div class="kg-lg" style="background:#FCFCF0"><img src="images/cases/tres-logo.webp" alt="Логотип Très" width="373" height="202" decoding="async"></div>
+          <img class="kg-cs-shot" src="images/cases/tres-hero.webp" alt="Пиджак Très из новой коллекции" width="1200" height="1200" decoding="async">
         </div>
         <dl class="kg-cs-facts">
           <div><dt>Клиент</dt><dd>Très</dd></div>
           <div><dt>О клиенте</dt><dd>Fashion brand</dd></div>
           <div><dt>Моя работа</dt><dd>Маркетинговая стратегия для флагманского магазина</dd></div>
         </dl>
+      </div>
+    </section>
+
+    <section class="kg-cs-block">
+      <div class="kg-container kg-cx-reveal">
+        <h2 class="kg-cs-h2">Бренд в кадре</h2>
+        <div class="kg-cs-sheets">
+          <img src="images/cases/tres-1.webp" alt="Жакет Très" width="900" height="1350" decoding="async" loading="lazy">
+          <img src="images/cases/tres-2.webp" alt="Рубашка и брюки Très" width="900" height="1350" decoding="async" loading="lazy">
+          <img src="images/cases/tres-3.webp" alt="Съёмка Très в Париже" width="746" height="1120" decoding="async" loading="lazy">
+          <img src="images/cases/tres-4.webp" alt="Блуза Très" width="900" height="1350" decoding="async" loading="lazy">
+        </div>
+        <p class="kg-cs-credit">Фото: tres.su</p>
       </div>
     </section>
 
