@@ -779,6 +779,20 @@ body.kg-on .floating-button.-top { display: none !important; }
     animation: kg-ctShineHover 0.9s var(--ease-apple) 1;
   }
 }
+/* ===== Ширина контента: растёт вместе с экраном ===== */
+@media (min-width: 769px) {
+  #kg { --kg-gutter: clamp(40px, 4.2vw, 88px); --kg-wide: 1680px; }
+  #kg .kg-container, #kg .kg-header-inner { max-width: calc(var(--kg-wide) + 2 * var(--kg-gutter)); padding-left: var(--kg-gutter); padding-right: var(--kg-gutter); }
+  #kg .kg-menu-trigger { right: max(var(--kg-gutter), calc((100vw - var(--kg-wide)) / 2)); }
+}
+@media (min-width: 1025px) {
+  #kg .kg-hero-grid { gap: clamp(56px, 5vw, 104px); }
+  #kg .kg-hero-title { font-size: clamp(56px, 5.6vw, 108px); line-height: 1; letter-spacing: -0.05em; text-wrap: balance; }
+  #kg .kg-hero-bio { font-size: clamp(18px, 1.2vw, 22px); }
+  #kg .kg-concierge-card { padding: clamp(26px, 2.3vw, 44px); }
+  #kg .kg-contact-btn { padding: clamp(16px, 1.35vw, 26px) clamp(16px, 1.35vw, 26px); }
+  #kg .kg-contact-btn-label { font-size: clamp(16px, 1.1vw, 20px); }
+}
 </style>
 
 <div id="kg" lang="ru">
@@ -889,7 +903,7 @@ body.kg-on .floating-button.-top { display: none !important; }
               <span>Контакты · Москва · Дубай</span>
             </div>
             <h1 class="kg-hero-title kg-anim-reveal kg-anim-delay-1">
-              Обсудим ваш <span class="kg-accent-word">бренд</span> и точку роста.
+              Обсудим ваш <span class="kg-accent-word">бренд</span> и&nbsp;точку роста.
             </h1>
             <p class="kg-hero-bio kg-anim-reveal kg-anim-delay-2">
               Выберите удобный способ связи — я лично отвечу в течение рабочего дня.

@@ -717,6 +717,15 @@ body.kg-on .floating-button.-top { display: none !important; }
   #kg .kg-cs-end { grid-template-columns: 1fr; gap: 12px; padding: 72px 0; }
   #kg .kg-cs-card { min-height: 210px; padding: 24px; }
 }
+/* ===== Ширина контента: растёт вместе с экраном ===== */
+@media (min-width: 769px) {
+  #kg { --kg-gutter: clamp(40px, 4.2vw, 88px); --kg-wide: 1680px; }
+  #kg .kg-container, #kg .kg-header-inner { max-width: calc(var(--kg-wide) + 2 * var(--kg-gutter)); padding-left: var(--kg-gutter); padding-right: var(--kg-gutter); }
+  #kg .kg-menu-trigger { right: max(var(--kg-gutter), calc((100vw - var(--kg-wide)) / 2)); }
+}
+@media (min-width: 1025px) {
+  #kg .kg-cs-media--wide { max-height: max(560px, 88svh); width: 100%; }
+}
 </style>
 
 <div id="kg" lang="ru">

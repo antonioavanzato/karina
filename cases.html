@@ -945,6 +945,12 @@ body.kg-on .floating-button.-top { display: none !important; }
   }
 }
 #kg .kg-cx-row > .kg-case-hit, #kg .kg-dossier-card > .kg-case-hit { position: absolute; inset: 0; z-index: 2; border-radius: inherit; }
+/* ===== Ширина контента: растёт вместе с экраном ===== */
+@media (min-width: 769px) {
+  #kg { --kg-gutter: clamp(40px, 4.2vw, 88px); --kg-wide: 1680px; }
+  #kg .kg-container, #kg .kg-header-inner { max-width: calc(var(--kg-wide) + 2 * var(--kg-gutter)); padding-left: var(--kg-gutter); padding-right: var(--kg-gutter); }
+  #kg .kg-menu-trigger { right: max(var(--kg-gutter), calc((100vw - var(--kg-wide)) / 2)); }
+}
 </style>
 
 <div id="kg" lang="ru">
