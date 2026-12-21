@@ -140,22 +140,6 @@ body.kg-on .floating-button.-top { display: none !important; }
   display: block;
   flex-shrink: 0;
 }
-#kg .kg-brand-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 9999px;
-  background-color: var(--color-bordeaux);
-  box-shadow: 0 0 12px rgba(169, 184, 192, 0.7);
-  display: inline-block;
-}
-#kg .kg-status-pulse {
-  width: 6px;
-  height: 6px;
-  border-radius: 9999px;
-  background-color: var(--color-bordeaux);
-  animation: kg-pulseDot 2.4s ease-in-out infinite;
-  flex-shrink: 0;
-}
 #kg .kg-menu-trigger {
   position: fixed;
   top: 16px;
@@ -372,63 +356,6 @@ body.kg-on .floating-button.-top { display: none !important; }
   #kg .kg-drawer-label { font-size: 26px; }
   #kg .kg-drawer-chip { gap: 8px; padding: 12px; }
 }
-#kg .kg-hero-section {
-  padding: 96px 0 96px;
-  background: radial-gradient(circle at 76% 24%, rgba(61, 75, 87, 0.08), transparent 42%), radial-gradient(circle at 18% 78%, rgba(29, 29, 31, 0.05), transparent 46%), var(--color-bg);
-}
-#kg .kg-hero-grid {
-  display: grid;
-  grid-template-columns: 1.12fr 0.88fr;
-  gap: 56px;
-  align-items: center;
-}
-#kg .kg-hero-content {
-  display: flex;
-  flex-direction: column;
-}
-#kg .kg-eyebrow-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 14px;
-  border-radius: 9999px;
-  background: rgba(61, 75, 87, 0.08);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(61, 75, 87, 0.16);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  color: var(--color-bordeaux);
-  margin-bottom: 24px;
-  width: fit-content;
-}
-#kg .kg-hero-title {
-  font-family: var(--font-display);
-  font-size: 56px;
-  font-weight: 600;
-  line-height: 1.06;
-  letter-spacing: -0.035em;
-  color: var(--color-ink);
-  margin-bottom: 22px;
-}
-#kg .kg-hero-title .kg-accent-word {
-  color: var(--color-bordeaux);
-}
-#kg .kg-hero-bio {
-  font-size: 18px;
-  line-height: 1.58;
-  letter-spacing: -0.012em;
-  color: var(--color-ink-muted);
-  max-width: 50ch;
-  margin-bottom: 32px;
-}
-#kg .kg-hero-actions {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 44px;
-}
 #kg .kg-btn-primary {
   position: relative;
   overflow: hidden;
@@ -464,82 +391,6 @@ body.kg-on .floating-button.-top { display: none !important; }
   box-shadow: 0 12px 28px rgba(61, 75, 87, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.25);
   filter: brightness(1.06);
 }
-#kg .kg-btn-secondary {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 14px 26px;
-  background: rgba(245, 245, 247, 0.72);
-  backdrop-filter: saturate(180%) blur(16px);
-  -webkit-backdrop-filter: saturate(180%) blur(16px);
-  color: var(--color-ink);
-  border: 1px solid rgba(0, 0, 0, 0.08);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
-  border-radius: 9999px;
-  font-size: 15px;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-  transition: background-color 0.25s var(--ease-smooth), border-color 0.25s var(--ease-smooth), transform 0.3s var(--ease-apple);
-}
-#kg .kg-btn-secondary:hover {
-  background: rgba(235, 235, 240, 0.88);
-  border-color: var(--color-ink);
-  transform: translateY(-2px);
-}
-#kg .kg-hero-metrics {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-}
-#kg .kg-metric-tile {
-  padding: 18px 20px;
-  border-radius: 18px;
-  background: rgba(245, 245, 247, 0.68);
-  backdrop-filter: saturate(180%) blur(18px);
-  -webkit-backdrop-filter: saturate(180%) blur(18px);
-  border: 1px solid rgba(255, 255, 255, 0.9);
-  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.04), inset 0 1px 0 rgba(255, 255, 255, 0.95);
-  transition: transform 0.3s var(--ease-apple), border-color 0.25s var(--ease-smooth), box-shadow 0.3s var(--ease-apple);
-}
-#kg .kg-metric-tile:hover {
-  transform: translateY(-3px);
-  border-color: rgba(61, 75, 87, 0.28);
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 1);
-}
-#kg .kg-metric-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 8px;
-}
-#kg .kg-metric-icon {
-  width: 28px;
-  height: 28px;
-  border-radius: 8px;
-  background: rgba(61, 75, 87, 0.08);
-  color: var(--color-bordeaux);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-#kg .kg-metric-val {
-  font-family: var(--font-display);
-  font-size: 30px;
-  font-weight: 600;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
-  color: var(--color-ink);
-  font-variant-numeric: tabular-nums;
-}
-#kg .kg-metric-val span {
-  color: var(--color-bordeaux);
-}
-#kg .kg-metric-label {
-  font-size: 12.5px;
-  line-height: 1.35;
-  color: var(--color-ink-muted);
-}
 #kg .kg-portrait-card {
   position: relative;
   aspect-ratio: 3 / 4;
@@ -569,235 +420,10 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-portrait-card:hover img {
   transform: scale(1.03);
 }
-#kg .kg-portrait-top-glass {
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  z-index: 2;
-  padding: 8px 14px;
-  border-radius: 9999px;
-  background: rgba(20, 20, 22, 0.62);
-  backdrop-filter: saturate(180%) blur(18px);
-  -webkit-backdrop-filter: saturate(180%) blur(18px);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
-  font-size: 12px;
-  font-weight: 500;
-  color: #FFFFFF;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-#kg .kg-portrait-glass-badge {
-  position: absolute;
-  left: 16px;
-  right: 16px;
-  bottom: 16px;
-  z-index: 2;
-  padding: 16px 20px;
-  border-radius: 18px;
-  background: rgba(20, 20, 22, 0.7);
-  backdrop-filter: saturate(180%) blur(24px);
-  -webkit-backdrop-filter: saturate(180%) blur(24px);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.14);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  color: #FFFFFF;
-}
-#kg .kg-portrait-name {
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: -0.015em;
-}
-#kg .kg-portrait-loc {
-  font-size: 12px;
-  color: rgba(255, 255, 255, 0.75);
-  margin-top: 2px;
-}
-#kg .kg-portrait-tag {
-  padding: 6px 12px;
-  border-radius: 9999px;
-  background: rgba(61, 75, 87, 0.82);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(201, 211, 216, 0.3);
-  font-size: 11px;
-  font-weight: 600;
-  color: #FFFFFF;
-  white-space: nowrap;
-}
-#kg .kg-cases-section {
-  padding: 104px 0;
-  background: radial-gradient(circle at 16% 24%, rgba(61, 75, 87, 0.06), transparent 44%), radial-gradient(circle at 86% 78%, rgba(29, 29, 31, 0.05), transparent 46%), #F0F0F4;
-}
-#kg .kg-section-header {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 32px;
-  margin-bottom: 48px;
-}
-#kg .kg-section-title {
-  font-family: var(--font-display);
-  font-size: 44px;
-  font-weight: 600;
-  line-height: 1.08;
-  letter-spacing: -0.03em;
-  color: var(--color-ink);
-}
-#kg .kg-section-subtitle {
-  max-width: 42ch;
-  font-size: 16px;
-  line-height: 1.5;
-  letter-spacing: -0.01em;
-  color: var(--color-ink-muted);
-}
-#kg .kg-cases-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-  align-items: stretch;
-}
-#kg .kg-dossier-card {
-  background: rgba(255, 255, 255, 0.74);
-  backdrop-filter: saturate(180%) blur(22px);
-  -webkit-backdrop-filter: saturate(180%) blur(22px);
-  border: 1px solid rgba(255, 255, 255, 0.9);
-  border-radius: 22px;
-  padding: 28px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.95);
-  transition: transform 0.4s var(--ease-apple), box-shadow 0.4s var(--ease-apple), border-color 0.3s var(--ease-smooth), background 0.3s var(--ease-smooth);
-}
-#kg .kg-dossier-card:hover {
-  transform: translateY(-6px);
-  background: rgba(255, 255, 255, 0.88);
-  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.09), inset 0 1px 0 rgba(255, 255, 255, 1);
-  border-color: rgba(61, 75, 87, 0.32);
-}
-#kg .kg-dossier-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 20px;
-}
-#kg .kg-dossier-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 12px;
-  border-radius: 9999px;
-  background: rgba(61, 75, 87, 0.09);
-  color: var(--color-bordeaux);
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-}
-#kg .kg-dossier-year {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  color: var(--color-ink-muted);
-}
-#kg .kg-dossier-industry {
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--color-ink-muted);
-  margin-bottom: 6px;
-}
-#kg .kg-dossier-name {
-  font-family: var(--font-display);
-  font-size: 26px;
-  font-weight: 600;
-  letter-spacing: -0.025em;
-  line-height: 1.15;
-  color: var(--color-ink);
-  margin-bottom: 14px;
-}
-#kg .kg-dossier-chart-box {
-  padding: 16px 18px;
-  border-radius: 14px;
-  background: rgba(245, 245, 247, 0.7);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(0, 0, 0, 0.05);
-  margin-bottom: 18px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-}
-#kg .kg-dossier-result-num {
-  font-family: var(--font-display);
-  font-size: 32px;
-  font-weight: 600;
-  letter-spacing: -0.03em;
-  line-height: 1;
-  color: var(--color-bordeaux);
-  font-variant-numeric: tabular-nums;
-  margin-bottom: 4px;
-}
-#kg .kg-dossier-result-label {
-  font-size: 12px;
-  color: var(--color-ink-muted);
-}
-#kg .kg-dossier-desc {
-  font-size: 14.5px;
-  line-height: 1.55;
-  color: var(--color-ink-muted);
-  margin-bottom: 22px;
-}
-#kg .kg-dossier-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-bottom: 22px;
-}
-#kg .kg-dossier-tag {
-  padding: 4px 10px;
-  border-radius: 9999px;
-  background: rgba(245, 245, 247, 0.85);
-  border: 1px solid rgba(0, 0, 0, 0.05);
-  font-size: 11.5px;
-  font-weight: 500;
-  color: var(--color-ink);
-}
-#kg .kg-dossier-cta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 12px 16px;
-  border-radius: 12px;
-  background: rgba(245, 245, 247, 0.85);
-  font-size: 13.5px;
-  font-weight: 600;
-  color: var(--color-ink);
-  transition: background-color 0.25s var(--ease-smooth), color 0.25s var(--ease-smooth);
-}
-#kg .kg-dossier-card:hover .kg-dossier-cta {
-  background: var(--color-bordeaux);
-  color: #FFFFFF;
-}
 #kg .kg-offer-section {
   padding: 104px 0;
   background: radial-gradient(circle at 50% 0%, rgba(61, 75, 87, 0.24), transparent 52%), radial-gradient(circle at 86% 84%, rgba(61, 75, 87, 0.16), transparent 44%), #0C1014;
   color: var(--color-dark-ink);
-}
-#kg .kg-offer-section .kg-eyebrow-pill {
-  background: rgba(169, 184, 192, 0.14);
-  border-color: rgba(169, 184, 192, 0.26);
-  color: #A9B8C0;
-}
-#kg .kg-offer-section .kg-section-title {
-  color: #FFFFFF;
-}
-#kg .kg-offer-section .kg-section-subtitle {
-  color: var(--color-dark-muted);
 }
 #kg .kg-faq-section {
   padding: 104px 0;
@@ -808,9 +434,6 @@ body.kg-on .floating-button.-top { display: none !important; }
   grid-template-columns: 0.78fr 1.22fr;
   gap: 56px;
   align-items: start;
-}
-#kg .kg-faq-title {
-  margin-bottom: 18px;
 }
 #kg .kg-faq-list {
   display: flex;
@@ -933,11 +556,6 @@ body.kg-on .floating-button.-top { display: none !important; }
   font-size: 12.5px;
   color: var(--color-dark-muted);
 }
-#kg .kg-inline-icon {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
 @keyframes kg-headerDrop { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes kg-heroReveal { from { opacity: 0; transform: translateY(28px) scale(0.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
 @keyframes kg-portraitSettle { from { opacity: 0; transform: translateY(24px) scale(1.035); } to { opacity: 1; transform: translateY(0) scale(1); } }
@@ -951,12 +569,6 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-portrait-card.kg-anim-reveal {
   animation: kg-portraitSettle 1.05s var(--ease-apple) both;
 }
-#kg .kg-portrait-top-glass {
-  animation: kg-glassSlideUp 0.75s var(--ease-apple) 0.36s both;
-}
-#kg .kg-portrait-glass-badge {
-  animation: kg-glassSlideUp 0.8s var(--ease-apple) 0.48s both;
-}
 #kg .kg-anim-delay-1 {
   animation-delay: 0.09s;
 }
@@ -966,35 +578,16 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-anim-delay-3 {
   animation-delay: 0.27s;
 }
-#kg .kg-anim-delay-4 {
-  animation-delay: 0.36s;
-}
 @media (max-width: 1024px) {
-  #kg .kg-hero-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-  #kg .kg-hero-content {
-    display: contents;
-  }
-  #kg .kg-hero-head {
-    order: 1;
-  }
   #kg .kg-portrait-card {
     order: 2;
     max-width: 460px;
     margin: 0 auto;
     box-shadow: 0 24px 56px rgba(61, 75, 87, 0.16), 0 8px 24px rgba(0, 0, 0, 0.12);
   }
-  #kg .kg-hero-body {
-    order: 3;
-  }
   #kg .kg-faq-grid {
     grid-template-columns: 1fr;
     gap: 36px;
-  }
-  #kg .kg-cases-grid{
-    grid-template-columns: 1fr;
   }
 }
 @media (max-width: 768px) {
@@ -1021,139 +614,20 @@ body.kg-on .floating-button.-top { display: none !important; }
     width: 26px;
     height: 26px;
   }
-  #kg .kg-hero-head .kg-eyebrow-pill {
-    display: none;
-  }
-  #kg .kg-hero-section {
-    padding: 64px 0 60px;
-    background: radial-gradient(circle at 50% 32%, rgba(61, 75, 87, 0.1), transparent 54%), var(--color-bg);
-  }
-  #kg .kg-hero-grid {
-    gap: 14px;
-  }
-  #kg .kg-hero-title {
-    font-size: clamp(29px, 8vw, 37px);
-    line-height: 1.07;
-    margin-bottom: 0;
-  }
   #kg .kg-portrait-card {
     max-width: 100%;
     aspect-ratio: 4 / 5;
     max-height: 60svh;
     border-radius: 22px;
   }
-  #kg .kg-portrait-top-glass {
-    top: 12px;
-    right: 12px;
-    padding: 6px 11px;
-    font-size: 11px;
-    gap: 6px;
-  }
-  #kg .kg-portrait-glass-badge {
-    left: 12px;
-    right: 12px;
-    bottom: 12px;
-    padding: 12px 14px;
-    border-radius: 16px;
-  }
-  #kg .kg-portrait-name {
-    font-size: 14.5px;
-  }
-  #kg .kg-portrait-loc {
-    font-size: 11.5px;
-  }
-  #kg .kg-portrait-tag {
-    padding: 5px 10px;
-    font-size: 10.5px;
-  }
-  #kg .kg-hero-bio {
-    font-size: 15.5px;
-    line-height: 1.54;
-    margin-top: 2px;
-    margin-bottom: 20px;
-  }
-  #kg .kg-hero-actions {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 10px;
-    margin-bottom: 24px;
-  }
-  #kg .kg-btn-primary,
-  #kg .kg-btn-secondary {
+  #kg .kg-btn-primary{
     justify-content: center;
     padding: 14px 22px;
     font-size: 15px;
   }
-  #kg .kg-hero-metrics {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
-  }
-  #kg .kg-metric-tile {
-    padding: 14px 15px;
-    border-radius: 16px;
-  }
-  #kg .kg-metric-tile:last-child {
-    grid-column: 1 / -1;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 14px;
-  }
-  #kg .kg-metric-tile:last-child .kg-metric-head {
-    margin-bottom: 0;
-    gap: 10px;
-    flex-shrink: 0;
-  }
-  #kg .kg-metric-tile:last-child .kg-metric-label {
-    text-align: right;
-  }
-  #kg .kg-metric-val {
-    font-size: 24px;
-  }
-  #kg .kg-metric-icon {
-    width: 24px;
-    height: 24px;
-  }
-  #kg .kg-metric-label {
-    font-size: 12px;
-  }
-  #kg .kg-cases-section,
   #kg .kg-offer-section,
   #kg .kg-faq-section {
     padding: 68px 0;
-  }
-  #kg .kg-section-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
-    margin-bottom: 28px;
-  }
-  #kg .kg-eyebrow-pill {
-    margin-bottom: 12px;
-    padding: 5px 12px;
-    font-size: 11.5px;
-  }
-  #kg .kg-section-title {
-    font-size: 32px;
-  }
-  #kg .kg-section-subtitle {
-    font-size: 15px;
-  }
-  #kg .kg-cases-grid{
-    gap: 16px;
-  }
-  #kg .kg-dossier-card{
-    padding: 22px;
-    border-radius: 20px;
-  }
-  #kg .kg-dossier-name {
-    font-size: 23px;
-  }
-  #kg .kg-dossier-result-num {
-    font-size: 28px;
-  }
-  #kg .kg-faq-title {
-    margin-bottom: 12px;
   }
   #kg .kg-faq-grid {
     gap: 28px;
@@ -1194,16 +668,6 @@ body.kg-on .floating-button.-top { display: none !important; }
     flex-direction: column;
     align-items: flex-start;
     gap: 14px;
-  }
-}
-@media (max-width: 374px) {
-  #kg .kg-metric-tile:last-child {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 6px;
-  }
-  #kg .kg-metric-tile:last-child .kg-metric-label {
-    text-align: left;
   }
 }
 /* Заставка: монограмма прорисовывается одной линией, затем матовая завеса тает, а знак уходит в шапку */
@@ -1293,27 +757,6 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
     scroll-behavior: auto !important;
   }
 }
-#kg .kg-all-cases-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 16px;
-  padding: 10px 18px;
-  border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.8);
-  border: 1px solid var(--color-outline-variant);
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--color-ink);
-  transition: background-color 0.25s var(--ease-smooth), color 0.25s var(--ease-smooth), border-color 0.25s var(--ease-smooth);
-}
-#kg .kg-all-cases-link:hover {
-  background: var(--color-bordeaux);
-  border-color: var(--color-bordeaux);
-  color: #FFFFFF;
-}
-#kg .kg-cx-row > .kg-case-hit, #kg .kg-dossier-card > .kg-case-hit { position: absolute; inset: 0; z-index: 2; border-radius: inherit; }
-#kg .kg-dossier-card { position: relative; }
 #kg .kg-pk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 #kg .kg-pk-card { --pk-soft: var(--color-ink-muted); display: flex; flex-direction: column; min-height: 380px; padding: 32px; border-radius: 32px; background: #FFFFFF; color: var(--color-ink); transition: transform 0.45s var(--ease-apple); }
 #kg .kg-pk-card--steel { --pk-soft: rgba(255, 255, 255, 0.82); background: linear-gradient(160deg, #56687A 0%, #3D4B57 100%); color: #FFFFFF; }
@@ -1336,6 +779,111 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
   #kg .kg-pk-grid { grid-template-columns: 1fr; gap: 12px; }
   #kg .kg-pk-card { min-height: 0; padding: 26px 24px 24px; border-radius: 28px; }
   #kg .kg-pk-price { font-size: 28px; }
+}
+/* ===== Главная: воздух, крупный шрифт, минимум рамок ===== */
+#kg { --hm-air: clamp(120px, 13vw, 192px); }
+#kg .kg-hm-hero { padding: 116px 0 var(--hm-air); background: var(--color-bg); }
+#kg .kg-hm-top { display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 72px; }
+#kg .kg-hm-photo { grid-column: 2; grid-row: 1 / 3; align-self: start; border: 0; border-radius: 36px; box-shadow: none; }
+#kg .kg-hm-photo::after { display: none; }
+#kg .kg-hm-role { display: flex; justify-content: space-between; gap: 24px; margin-bottom: 36px; font-size: 16px; font-weight: 500; color: var(--color-ink); }
+#kg .kg-hm-role span { color: var(--color-ink-muted); }
+#kg .kg-hm-title { font-family: var(--font-display); font-size: clamp(46px, 5.7vw, 80px); font-weight: 600; line-height: 1; letter-spacing: -0.05em; color: var(--color-ink); text-wrap: balance; }
+#kg .kg-hm-title .kg-accent-word { color: var(--color-bordeaux-light); }
+#kg .kg-hm-body { align-self: end; padding-top: 48px; }
+#kg .kg-hm-bio { max-width: 34em; font-size: 19px; line-height: 1.55; letter-spacing: -0.012em; color: var(--color-ink-muted); text-wrap: pretty; }
+#kg .kg-hm-actions { display: flex; align-items: center; gap: 32px; margin-top: 36px; }
+#kg .kg-hm-link { display: inline-block; padding: 10px 0; font-size: 16px; font-weight: 600; color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 7px; text-decoration-color: rgba(120, 140, 152, 0.65); transition: text-decoration-color 0.3s var(--ease-smooth); }
+#kg .kg-hm-link:hover { text-decoration-color: currentColor; }
+#kg .kg-hm-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: clamp(88px, 9vw, 136px); }
+#kg .kg-hm-fact { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 18px; }
+#kg .kg-hm-fact dd { font-family: var(--font-display); font-size: clamp(56px, 7vw, 100px); font-weight: 600; line-height: 0.92; letter-spacing: -0.06em; white-space: nowrap; color: var(--color-ink); }
+#kg .kg-hm-fact dt { max-width: 22ch; font-size: 16px; font-weight: 400; line-height: 1.45; color: var(--color-ink-muted); }
+
+#kg .kg-hm-sec { display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); column-gap: 72px; align-items: end; margin-bottom: clamp(56px, 6.5vw, 96px); }
+#kg .kg-hm-h2 { font-family: var(--font-display); font-size: clamp(44px, 6.4vw, 92px); font-weight: 600; line-height: 0.98; letter-spacing: -0.055em; color: inherit; text-wrap: balance; }
+#kg .kg-hm-sub { max-width: 38ch; font-size: 17px; line-height: 1.55; color: var(--color-ink-muted); text-wrap: pretty; }
+#kg .kg-hm-sec .kg-hm-link { margin-top: 14px; }
+
+#kg .kg-hm-cases { padding: var(--hm-air) 0; background: #EEF1F3; color: var(--color-ink); }
+#kg .kg-hm-case { position: relative; display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); column-gap: 72px; padding: 64px 0; border-top: 1px solid rgba(20, 25, 30, 0.14); }
+#kg .kg-hm-case:last-child { padding-bottom: 0; }
+#kg .kg-hm-res strong { display: block; font-family: var(--font-display); font-size: clamp(76px, 10.5vw, 152px); font-weight: 600; line-height: 0.84; letter-spacing: -0.065em; white-space: nowrap; color: var(--color-bordeaux); transition: color 0.4s var(--ease-smooth); }
+#kg .kg-hm-res span { display: block; margin-top: 24px; font-size: 16px; color: var(--color-ink-muted); }
+#kg .kg-hm-info h3 { padding-right: 76px; font-family: var(--font-display); font-size: clamp(28px, 2.7vw, 38px); font-weight: 600; line-height: 1.05; letter-spacing: -0.04em; }
+#kg .kg-hm-meta { margin-top: 10px; font-size: 16px; font-weight: 500; color: var(--color-bordeaux); }
+#kg .kg-hm-desc { margin-top: 24px; font-size: 16.5px; line-height: 1.6; color: var(--color-ink-muted); text-wrap: pretty; }
+#kg .kg-hm-tags { margin-top: 18px; font-size: 15px; font-weight: 500; color: var(--color-ink); }
+#kg .kg-hm-go { position: absolute; top: 64px; right: 0; display: inline-flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 50%; background: #FFFFFF; color: var(--color-ink); transition: background-color 0.35s var(--ease-smooth), color 0.35s var(--ease-smooth), transform 0.5s var(--ease-apple); }
+#kg .kg-hm-case > .kg-case-hit { position: absolute; inset: 0; z-index: 2; }
+#kg :is(.kg-hm-link, .kg-hm-go):focus-visible { outline: 2px solid var(--color-bordeaux-light); outline-offset: 4px; border-radius: 4px; }
+#kg .kg-hm-go:focus-visible { border-radius: 50%; }
+@media (hover: hover) {
+  #kg .kg-hm-case:hover .kg-hm-res strong { color: var(--color-ink); }
+  #kg .kg-hm-case:hover .kg-hm-go { background: var(--color-bordeaux); color: #FFFFFF; transform: rotate(45deg); }
+}
+
+#kg .kg-offer-section { padding: var(--hm-air) 0; background: #0C1014; }
+#kg .kg-offer-section .kg-hm-sub { color: #B4BDC4; }
+#kg .kg-pk-card { min-height: 440px; padding: 36px; }
+
+#kg .kg-faq-section { padding: var(--hm-air) 0; background: var(--color-bg); color: var(--color-ink); }
+#kg .kg-faq-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.32fr); gap: 72px; }
+#kg .kg-faq-section .kg-hm-h2 { font-size: clamp(42px, 4.6vw, 64px); }
+#kg .kg-faq-section .kg-hm-sub { margin-top: 28px; }
+#kg .kg-faq-list { gap: 0; }
+#kg .kg-faq-item, #kg .kg-faq-item:hover, #kg .kg-faq-item[open] { padding: 0; border: 0; border-bottom: 1px solid rgba(20, 25, 30, 0.14); border-radius: 0; background: none; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
+#kg .kg-faq-item:first-child { border-top: 1px solid rgba(20, 25, 30, 0.14); }
+#kg .kg-faq-item summary { padding: 30px 0; font-size: 21px; line-height: 1.3; letter-spacing: -0.025em; }
+#kg .kg-faq-answer { max-width: 56ch; padding: 0 64px 34px 0; font-size: 17px; line-height: 1.6; }
+
+#kg .kg-site-footer { padding: var(--hm-air) 0 44px; background: #0C1014; border-top: 0; }
+#kg .kg-footer-top { padding-bottom: clamp(88px, 9vw, 136px); }
+#kg .kg-footer-cta-title { max-width: 9ch; font-size: clamp(52px, 8.4vw, 120px); line-height: 0.95; letter-spacing: -0.06em; }
+#kg .kg-footer-bottom { border-top: 0; }
+
+@media (max-width: 1024px) {
+  #kg .kg-hm-top, #kg .kg-hm-sec { grid-template-columns: 1fr; }
+  #kg .kg-hm-top { grid-template-rows: none; row-gap: 40px; }
+  #kg .kg-hm-title { font-size: clamp(46px, 8.8vw, 84px); }
+  #kg .kg-pk-grid { grid-template-columns: minmax(0, 1fr); }
+  #kg .kg-hm-photo { grid-column: 1; grid-row: 2; justify-self: stretch; max-width: none; margin: 0; aspect-ratio: 1 / 1; max-height: none; }
+  #kg .kg-hm-body { padding-top: 0; }
+  #kg .kg-hm-sec { row-gap: 28px; }
+  #kg .kg-hm-case { column-gap: 40px; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+  #kg .kg-pk-card { min-height: 0; }
+  #kg .kg-faq-grid { grid-template-columns: 1fr; gap: 56px; }
+}
+@media (max-width: 768px) {
+  #kg { --hm-air: 104px; }
+  #kg .kg-hm-hero { padding-top: 92px; }
+  #kg .kg-hm-top { row-gap: 30px; }
+  #kg .kg-hm-role { flex-direction: column; gap: 2px; margin-bottom: 20px; font-size: 15px; }
+  #kg .kg-hm-title { font-size: clamp(38px, 11.2vw, 50px); }
+  #kg .kg-hm-photo { aspect-ratio: 4 / 5; border-radius: 28px; }
+  #kg .kg-hm-bio { font-size: 17px; }
+  #kg .kg-hm-actions { flex-direction: column; align-items: stretch; gap: 14px; margin-top: 28px; text-align: center; }
+  #kg .kg-hm-actions .kg-btn-primary { justify-content: center; min-height: 56px; }
+  #kg .kg-hm-actions .kg-hm-link { align-self: center; }
+  #kg .kg-hm-facts { grid-template-columns: 1fr; gap: 44px; margin-top: 80px; }
+  #kg .kg-hm-fact { gap: 10px; }
+  #kg .kg-hm-fact dt { max-width: none; }
+  #kg .kg-hm-fact dd { font-size: 72px; }
+  #kg .kg-hm-case { display: block; padding: 48px 0; }
+  #kg .kg-hm-res strong { font-size: clamp(64px, 22.5vw, 112px); }
+  #kg .kg-hm-res span { margin-top: 16px; }
+  #kg .kg-hm-info { margin: 36px 0 0; padding: 0; }
+  #kg .kg-hm-info h3 { padding-right: 0; font-size: 32px; }
+  #kg .kg-hm-desc { margin-top: 18px; }
+  #kg .kg-hm-go { top: 48px; width: 48px; height: 48px; }
+  #kg .kg-pk-card { padding: 28px 26px 26px; }
+  #kg .kg-faq-item summary { padding: 24px 0; font-size: 18.5px; }
+  #kg .kg-faq-answer { padding: 0 0 28px; font-size: 16px; }
+  #kg .kg-footer-top { gap: 44px; }
+}
+@media (max-width: 359px) {
+  #kg .kg-pk-card { padding: 24px 20px; }
+  #kg .kg-pk-price { font-size: 23px; }
 }
 </style>
 
@@ -1463,224 +1011,72 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
 
   <main>
     <!-- Block 1: About Me + Karina's Photo (Author-First on Mobile) -->
-    <section class="kg-hero-section" id="about">
+    <section class="kg-hm-hero" id="about">
       <div class="kg-container">
-        <div class="kg-hero-grid">
-          <div class="kg-hero-content">
-            <div class="kg-hero-head">
-              <div class="kg-eyebrow-pill kg-anim-reveal">
-                <span class="kg-status-pulse" aria-hidden="true"></span>
-                <span>Маркетолог · Бренд-стратег</span>
-              </div>
-              <h1 class="kg-hero-title kg-anim-reveal kg-anim-delay-1">
-                Карина Гришай.<br>
-                <span class="kg-accent-word">Стратегия</span> и рост сильных брендов.
-              </h1>
-            </div>
-
-            <div class="kg-hero-body">
-              <p class="kg-hero-bio kg-anim-reveal kg-anim-delay-2">
-                Помогаю основателям премиальных продуктов и сервисов выстраивать системный маркетинг: от точного позиционирования до омниканальных воронок, которые приносят предсказуемую выручку.
-              </p>
-              <div class="kg-hero-actions kg-anim-reveal kg-anim-delay-3">
-                <a href="contacts.html" class="kg-btn-primary">
-                  <span>Обсудить проект</span>
-                  <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                    <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
-                </a>
-                <a href="#cases" class="kg-btn-secondary">Смотреть дела</a>
-              </div>
-              <div class="kg-hero-metrics kg-anim-reveal kg-anim-delay-4">
-                <div class="kg-metric-tile">
-                  <div class="kg-metric-head">
-                    <div class="kg-metric-val">3<span>+</span> года</div>
-                    <span class="kg-metric-icon" aria-hidden="true">
-                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
-                        <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"></circle>
-                        <path d="M12 7V12L15 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
-                      </svg>
-                    </span>
-                  </div>
-                  <div class="kg-metric-label">в бренд-маркетинге и управлении ростом</div>
-                </div>
-                <div class="kg-metric-tile">
-                  <div class="kg-metric-head">
-                    <div class="kg-metric-val">42</div>
-                    <span class="kg-metric-icon" aria-hidden="true">
-                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
-                        <rect x="3" y="7" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.8"></rect>
-                        <path d="M8 7V5C8 3.89543 8.89543 3 10 3H14C15.1046 3 16 3.89543 16 5V7" stroke="currentColor" stroke-width="1.8"></path>
-                      </svg>
-                    </span>
-                  </div>
-                  <div class="kg-metric-label">запущенных и переупакованных бренда</div>
-                </div>
-                <div class="kg-metric-tile">
-                  <div class="kg-metric-head">
-                    <div class="kg-metric-val"><span>×</span>3.4</div>
-                    <span class="kg-metric-icon" aria-hidden="true">
-                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
-                        <path d="M3 17L9 11L13 15L21 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-                        <path d="M15 7H21V13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-                      </svg>
-                    </span>
-                  </div>
-                  <div class="kg-metric-label">средний рост ROMI за 6 месяцев</div>
-                </div>
-              </div>
+        <div class="kg-hm-top">
+          <div class="kg-hm-head">
+            <p class="kg-hm-role kg-anim-reveal">Маркетолог и бренд-стратег<span>Москва · Дубай</span></p>
+            <h1 class="kg-hm-title kg-anim-reveal kg-anim-delay-1">Карина Гришай. <span class="kg-accent-word">Стратегия</span> и&nbsp;рост сильных брендов.</h1>
+          </div>
+          <div class="kg-hm-body">
+            <p class="kg-hm-bio kg-anim-reveal kg-anim-delay-2">Помогаю основателям премиальных продуктов и&nbsp;сервисов выстраивать системный маркетинг: от точного позиционирования до омниканальных воронок, которые приносят предсказуемую выручку.</p>
+            <div class="kg-hm-actions kg-anim-reveal kg-anim-delay-3">
+              <a href="contacts.html" class="kg-btn-primary"><span>Обсудить проект</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+              <a href="#cases" class="kg-hm-link">Смотреть кейсы</a>
             </div>
           </div>
-
-          <div class="kg-portrait-card kg-anim-reveal kg-anim-delay-2">
-            <picture><source srcset="images/karina-1100.webp 1100w, images/karina.webp 1702w" sizes="(max-width: 1024px) min(92vw, 540px), 480px" type="image/webp"><img src="images/karina.jpg" width="1702" height="2269" alt="Карина Гришай — маркетолог и бренд-стратег" decoding="async"></picture>
-            <div class="kg-portrait-top-glass">
-              <span class="kg-status-pulse" aria-hidden="true"></span>
-              <span>×3.4 средний ROMI</span>
-            </div>
-            <div class="kg-portrait-glass-badge">
-              <div>
-                <div class="kg-portrait-name">Карина Гришай</div>
-                <div class="kg-portrait-loc kg-inline-icon">
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path d="M12 21C15.5 17.4 19 14.1764 19 10.2C19 6.22355 15.866 3 12 3C8.13401 3 5 6.22355 5 10.2C5 14.1764 8.5 17.4 12 21Z" stroke="currentColor" stroke-width="1.8"></path>
-                    <circle cx="12" cy="10" r="2.2" fill="currentColor"></circle>
-                  </svg>
-                  <span>Москва · Дубай</span>
-                </div>
-              </div>
-              <span class="kg-portrait-tag">CMO &amp; Стратегия</span>
-            </div>
-          </div>
+          <div class="kg-portrait-card kg-hm-photo kg-anim-reveal kg-anim-delay-2"><picture><source srcset="images/karina-1100.webp 1100w, images/karina.webp 1702w" sizes="(max-width: 1024px) 92vw, 480px" type="image/webp"><img src="images/karina.jpg" width="1702" height="2269" alt="Карина Гришай — маркетолог и бренд-стратег" decoding="async"></picture></div>
         </div>
+        <dl class="kg-hm-facts">
+          <div class="kg-hm-fact"><dt>в бренд-маркетинге и&nbsp;управлении ростом</dt><dd>3+ года</dd></div>
+          <div class="kg-hm-fact"><dt>запущенных и&nbsp;переупакованных бренда</dt><dd>42</dd></div>
+          <div class="kg-hm-fact"><dt>средний рост ROMI за&nbsp;6&nbsp;месяцев</dt><dd>×3.4</dd></div>
+        </dl>
       </div>
     </section>
 
     <!-- Block 2: Three Cases as Dossiers -->
-    <section class="kg-cases-section" id="cases">
+    <section class="kg-hm-cases" id="cases">
       <div class="kg-container">
-        <div class="kg-section-header">
+        <div class="kg-hm-sec">
+          <h2 class="kg-hm-h2">Кейсы</h2>
           <div>
-            <div class="kg-eyebrow-pill">Избранные дела</div>
-            <h2 class="kg-section-title">Кейсы</h2>
-            <a href="cases.html" class="kg-all-cases-link">
-              <span>Все кейсы</span>
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-            </a>
+            <p class="kg-hm-sub">Каждый проект — это расследование точек роста, точная архитектура воронки и&nbsp;измеримый финансовый результат.</p>
+            <a href="cases.html" class="kg-hm-link">Все кейсы</a>
           </div>
-          <p class="kg-section-subtitle">
-            Каждый проект — это расследование точек роста, точная архитектура воронки и измеримый финансовый результат.
-          </p>
         </div>
-
-        <div class="kg-cases-grid">
-          <!-- Case 1 -->
-          <article class="kg-dossier-card">
-            <div>
-              <div class="kg-dossier-top">
-                <span class="kg-dossier-pill">ДЕЛО № 01</span>
-                <span class="kg-dossier-year">2025</span>
-              </div>
-              <div class="kg-dossier-industry">Нишевая парфюмерия</div>
-              <h3 class="kg-dossier-name">Maison Noir</h3>
-              <div class="kg-dossier-chart-box">
-                <div>
-                  <div class="kg-dossier-result-num">+240%</div>
-                  <div class="kg-dossier-result-label">к выручке за 6 мес.</div>
-                </div>
-                <svg width="76" height="36" viewBox="0 0 76 36" fill="none" aria-hidden="true">
-                  <path d="M2 32C14 30 22 24 34 22C46 20 56 10 74 4" stroke="#3D4B57" stroke-width="2.4" stroke-linecap="round"></path>
-                  <circle cx="74" cy="4" r="3" fill="#3D4B57"></circle>
-                </svg>
-              </div>
-              <p class="kg-dossier-desc">
-                Вывод селективного бренда на рынок и создание закрытого клуба лояльных покупателей. Пересобрали визуальный код и запустили омниканальную воронку.
-              </p>
-              <div class="kg-dossier-tags">
-                <span class="kg-dossier-tag">Позиционирование</span>
-                <span class="kg-dossier-tag">CRM-маркетинг</span>
-              </div>
+        <div class="kg-hm-list">
+          <article class="kg-hm-case">
+            <div class="kg-hm-res"><strong>+240%</strong><span>к выручке за 6 месяцев</span></div>
+            <div class="kg-hm-info">
+              <h3>Maison Noir</h3>
+              <p class="kg-hm-meta">Нишевая парфюмерия, 2025</p>
+              <p class="kg-hm-desc">Вывод селективного бренда на рынок и создание закрытого клуба лояльных покупателей. Пересобрали визуальный код и запустили омниканальную воронку.</p>
+              <p class="kg-hm-tags">Позиционирование, CRM-маркетинг</p>
             </div>
-            <a href="case-01.html" class="kg-dossier-cta" aria-label="Смотреть кейс Maison Noir">
-              <span>Смотреть кейс</span>
-              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-            </a>
+            <a href="case-01.html" class="kg-hm-go" aria-label="Смотреть кейс Maison Noir"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
             <a href="case-01.html" class="kg-case-hit" tabindex="-1" aria-hidden="true"></a>
           </article>
-
-          <!-- Case 2 -->
-          <article class="kg-dossier-card">
-            <div>
-              <div class="kg-dossier-top">
-                <span class="kg-dossier-pill">ДЕЛО № 02</span>
-                <span class="kg-dossier-year">2024</span>
-              </div>
-              <div class="kg-dossier-industry">Эстетическая медицина</div>
-              <h3 class="kg-dossier-name">Vespera Clinic</h3>
-              <div class="kg-dossier-chart-box">
-                <div>
-                  <div class="kg-dossier-result-num">−38%</div>
-                  <div class="kg-dossier-result-label">стоимость привлечения</div>
-                </div>
-                <svg width="76" height="36" viewBox="0 0 76 36" fill="none" aria-hidden="true">
-                  <path d="M2 6C16 8 28 14 40 20C52 26 62 29 74 31" stroke="#3D4B57" stroke-width="2.4" stroke-linecap="round"></path>
-                  <circle cx="74" cy="31" r="3" fill="#3D4B57"></circle>
-                </svg>
-              </div>
-              <p class="kg-dossier-desc">
-                Ребрендинг позиционирования и перестройка performance-маркетинга для клиники премиум-класса. Сместили фокус со скидок на экспертность врачей.
-              </p>
-              <div class="kg-dossier-tags">
-                <span class="kg-dossier-tag">Performance</span>
-                <span class="kg-dossier-tag">Ребрендинг</span>
-              </div>
+          <article class="kg-hm-case">
+            <div class="kg-hm-res"><strong>−38%</strong><span>к стоимости привлечения</span></div>
+            <div class="kg-hm-info">
+              <h3>Vespera Clinic</h3>
+              <p class="kg-hm-meta">Эстетическая медицина, 2024</p>
+              <p class="kg-hm-desc">Ребрендинг позиционирования и перестройка performance-маркетинга для клиники премиум-класса. Сместили фокус со скидок на экспертность врачей.</p>
+              <p class="kg-hm-tags">Performance, ребрендинг</p>
             </div>
-            <a href="case-02.html" class="kg-dossier-cta" aria-label="Смотреть кейс Vespera Clinic">
-              <span>Смотреть кейс</span>
-              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-            </a>
+            <a href="case-02.html" class="kg-hm-go" aria-label="Смотреть кейс Vespera Clinic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
             <a href="case-02.html" class="kg-case-hit" tabindex="-1" aria-hidden="true"></a>
           </article>
-
-          <!-- Case 3 -->
-          <article class="kg-dossier-card">
-            <div>
-              <div class="kg-dossier-top">
-                <span class="kg-dossier-pill">ДЕЛО № 03</span>
-                <span class="kg-dossier-year">2024</span>
-              </div>
-              <div class="kg-dossier-industry">Архитектурное бюро</div>
-              <h3 class="kg-dossier-name">Aura Architecture</h3>
-              <div class="kg-dossier-chart-box">
-                <div>
-                  <div class="kg-dossier-result-num">14</div>
-                  <div class="kg-dossier-result-label">контрактов за год</div>
-                </div>
-                <svg width="76" height="36" viewBox="0 0 76 36" fill="none" aria-hidden="true">
-                  <rect x="4" y="24" width="10" height="10" rx="2" fill="#D2D2D7"></rect>
-                  <rect x="20" y="18" width="10" height="16" rx="2" fill="#D2D2D7"></rect>
-                  <rect x="36" y="12" width="10" height="22" rx="2" fill="#536470"></rect>
-                  <rect x="52" y="4" width="10" height="30" rx="2" fill="#3D4B57"></rect>
-                </svg>
-              </div>
-              <p class="kg-dossier-desc">
-                Контент-система и деловой PR для привлечения крупных коммерческих девелоперов. Выстроили воронку доверия через публикации и закрытые презентации.
-              </p>
-              <div class="kg-dossier-tags">
-                <span class="kg-dossier-tag">B2B PR</span>
-                <span class="kg-dossier-tag">Контент-система</span>
-              </div>
+          <article class="kg-hm-case">
+            <div class="kg-hm-res"><strong>14</strong><span>крупных контрактов за год</span></div>
+            <div class="kg-hm-info">
+              <h3>Aura Architecture</h3>
+              <p class="kg-hm-meta">Архитектурное бюро, 2024</p>
+              <p class="kg-hm-desc">Контент-система и деловой PR для привлечения крупных коммерческих девелоперов. Выстроили воронку доверия через публикации и закрытые презентации.</p>
+              <p class="kg-hm-tags">B2B PR, контент-система</p>
             </div>
-            <a href="case-03.html" class="kg-dossier-cta" aria-label="Смотреть кейс Aura Architecture">
-              <span>Смотреть кейс</span>
-              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-            </a>
+            <a href="case-03.html" class="kg-hm-go" aria-label="Смотреть кейс Aura Architecture"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
             <a href="case-03.html" class="kg-case-hit" tabindex="-1" aria-hidden="true"></a>
           </article>
         </div>
@@ -1690,20 +1086,13 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
     <!-- Block 3: What I Offer -->
     <section class="kg-offer-section" id="offer">
       <div class="kg-container">
-        <div class="kg-section-header">
+        <div class="kg-hm-sec">
+          <h2 class="kg-hm-h2">Что я предлагаю</h2>
           <div>
-            <div class="kg-eyebrow-pill">Форматы работы</div>
-            <h2 class="kg-section-title">Что я предлагаю</h2>
-            <a href="price.html" class="kg-all-cases-link">
-              <span>Подробный прайс</span>
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-            </a>
+            <p class="kg-hm-sub">Чёткие рамки, прозрачные этапы и&nbsp;фокус на прибыли бизнеса: от точечного аудита до полного управления маркетингом.</p>
+            <a href="price.html" class="kg-hm-link">Подробный прайс</a>
           </div>
-          <p class="kg-section-subtitle">
-            Чёткие рамки, прозрачные этапы и фокус на прибыли бизнеса — от точечного аудита до полного управления маркетингом.
-          </p>
         </div>
-
         <div class="kg-pk-grid">
           <a href="price.html" class="kg-pk-card">
             <h3 class="kg-pk-name">Фокус</h3>
@@ -1741,11 +1130,8 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
       <div class="kg-container">
         <div class="kg-faq-grid">
           <div>
-            <div class="kg-eyebrow-pill">Вопросы и ответы</div>
-            <h2 class="kg-section-title kg-faq-title">FAQ</h2>
-            <p class="kg-section-subtitle">
-              Собрала ответы на ключевые вопросы о форматах сотрудничества, сроках и бюджетах. Если вашей задачи нет в списке — напишите мне напрямую.
-            </p>
+            <h2 class="kg-hm-h2">Вопросы и&nbsp;ответы</h2>
+            <p class="kg-hm-sub">О форматах сотрудничества, сроках и&nbsp;бюджетах. Если вашей задачи нет в&nbsp;списке, напишите мне напрямую.</p>
           </div>
 
           <div class="kg-faq-list">
@@ -1759,7 +1145,7 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
                 </span>
               </summary>
               <div class="kg-faq-answer">
-                Специализируюсь на премиальных и экспертных сегментах: эстетическая медицина, нишевый ритейл, архитектура, дизайн и B2B-сервисы. Оптимальный маркетинговый бюджет для системного роста — от 300 000 ₽ в месяц.
+                Специализируюсь на премиальных и экспертных сегментах: эстетическая медицина, нишевый ритейл, архитектура, дизайн и B2B-сервисы. Оптимальный маркетинговый бюджет для системного роста — от 300&nbsp;000&nbsp;₽ в&nbsp;месяц.
               </div>
             </details>
 
@@ -1829,7 +1215,6 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
     <div class="kg-container">
       <div class="kg-footer-top">
         <div>
-          <div class="kg-eyebrow-pill" style="background: rgba(169, 184, 192, 0.12); border-color: rgba(169, 184, 192, 0.24); color: #A9B8C0;">Контакты</div>
           <h2 class="kg-footer-cta-title">Обсудим <span>ваш</span> бренд?</h2>
         </div>
         <div class="kg-footer-contacts">
@@ -1918,7 +1303,7 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
       if (!('IntersectionObserver' in window) ||
           window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-      var items = document.querySelectorAll('#kg .kg-section-header, #kg .kg-dossier-card, #kg .kg-pk-card, #kg .kg-faq-item');
+      var items = document.querySelectorAll('#kg .kg-hm-fact, #kg .kg-hm-sec, #kg .kg-hm-case, #kg .kg-pk-card, #kg .kg-faq-item');
 
       var io = new IntersectionObserver(function (entries) {
         var k = 0;
