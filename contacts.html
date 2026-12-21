@@ -220,209 +220,163 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-menu-trigger:hover .kg-menu-lines span:last-child {
   width: 100%;
 }
-#kg .kg-drawer-brand .kg-brand-dot {
-  background-color: rgba(255, 255, 255, 0.7);
-  box-shadow: none;
-}
+/* Меню-шторка: светлое матовое стекло */
 #kg .kg-drawer-backdrop {
   position: fixed;
   inset: 0;
   z-index: 1020;
-  background: rgba(10, 10, 14, 0.42);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  background: rgba(20, 25, 30, 0.3);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
   opacity: 0;
   pointer-events: none;
-  transition: opacity 0.42s var(--ease-smooth);
+  transition: opacity 0.45s var(--ease-smooth);
 }
-#kg .kg-drawer-backdrop.kg-is-open {
-  opacity: 1;
-  pointer-events: auto;
-}
+#kg .kg-drawer-backdrop.kg-is-open { opacity: 1; pointer-events: auto; }
 #kg .kg-glass-drawer {
   position: fixed;
   top: 14px;
   right: 14px;
   bottom: 14px;
-  width: min(420px, calc(100vw - 28px));
+  width: min(440px, calc(100vw - 28px));
   z-index: 1030;
-  border-radius: 28px;
-  background: linear-gradient(160deg, rgba(255, 255, 255, 0.10), rgba(255, 255, 255, 0.02) 60%), rgba(58, 58, 62, 0.62);
-  backdrop-filter: saturate(0%) blur(40px);
-  -webkit-backdrop-filter: saturate(0%) blur(40px);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  box-shadow: -24px 16px 64px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.18), inset 1px 0 0 rgba(255, 255, 255, 0.08);
-  color: var(--color-dark-ink);
+  border-radius: 32px;
+  background: linear-gradient(165deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.14) 42%, rgba(196, 209, 217, 0.3) 100%), rgba(240, 244, 246, 0.78);
+  backdrop-filter: saturate(150%) blur(44px);
+  -webkit-backdrop-filter: saturate(150%) blur(44px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 32px 80px rgba(20, 25, 30, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.95), inset 0 0 32px rgba(255, 255, 255, 0.3);
+  color: var(--color-dark-surface);
   overflow: hidden;
-  transform: translateX(calc(100% + 28px)) scale(0.97);
+  visibility: hidden;
   opacity: 0;
   pointer-events: none;
-  transition: transform 0.56s var(--ease-apple), opacity 0.38s var(--ease-smooth);
+  transform: translateX(calc(100% + 28px));
+  transition: transform 0.6s var(--ease-apple), opacity 0.35s var(--ease-smooth), visibility 0s linear 0.6s;
 }
 #kg .kg-glass-drawer.kg-is-open {
-  transform: translateX(0) scale(1);
+  visibility: visible;
   opacity: 1;
   pointer-events: auto;
+  transform: none;
+  transition: transform 0.6s var(--ease-apple), opacity 0.35s var(--ease-smooth), visibility 0s;
 }
 #kg .kg-drawer-inner {
   height: 100%;
   overflow-y: auto;
   overscroll-behavior: contain;
-  scrollbar-width: thin;
-  scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
+  scrollbar-width: none;
   display: flex;
   flex-direction: column;
-  padding: 22px 26px 26px;
+  padding: 24px;
 }
-#kg .kg-drawer-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-bottom: 18px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-}
-#kg .kg-drawer-brand {
-  font-family: var(--font-display);
-  font-size: 17px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: #FFFFFF;
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-}
+#kg .kg-drawer-inner::-webkit-scrollbar { display: none; }
+#kg .kg-drawer-top { display: flex; align-items: center; justify-content: space-between; padding: 0 0 0 12px; }
+#kg .kg-drawer-brand { display: inline-flex; align-items: center; }
+#kg .kg-drawer-brand img { display: block; width: auto; height: 38px; }
 #kg .kg-drawer-close {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 38px;
-  height: 38px;
+  width: 44px;
+  height: 44px;
   border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
-  color: #FFFFFF;
-  transition: background 0.25s var(--ease-smooth), border-color 0.25s var(--ease-smooth), transform 0.35s var(--ease-apple);
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 4px 14px rgba(20, 25, 30, 0.08);
+  color: var(--color-dark-surface);
+  transition: background-color 0.25s var(--ease-smooth), color 0.25s var(--ease-smooth), transform 0.45s var(--ease-apple);
 }
-#kg .kg-drawer-close:hover {
-  background: rgba(255, 255, 255, 0.2);
-  border-color: rgba(255, 255, 255, 0.3);
-  transform: rotate(90deg);
-}
-#kg .kg-drawer-nav {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  padding: 22px 0;
-  flex: 1;
-}
+#kg .kg-drawer-nav { display: flex; flex-direction: column; flex: 1; padding: 36px 0 28px; }
 #kg .kg-drawer-link {
-  display: flex;
+  position: relative;
+  display: grid;
+  grid-template-columns: 30px 1fr 40px;
   align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  padding: 13px 16px;
-  border-radius: 18px;
-  background: rgba(255, 255, 255, 0.055);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
-  transition: background-color 0.3s var(--ease-smooth), border-color 0.3s var(--ease-smooth), transform 0.4s var(--ease-apple), opacity 0.35s var(--ease-apple), box-shadow 0.3s var(--ease-smooth);
+  gap: 8px;
+  padding: 15px 12px;
+  border-radius: 22px;
+  color: var(--color-dark-surface);
+  opacity: 0;
+  transform: translateX(28px);
+  transition: background-color 0.3s var(--ease-smooth), opacity 0.5s var(--ease-smooth), transform 0.7s var(--ease-apple);
 }
-#kg .kg-drawer-link:hover,
-#kg .kg-drawer-link.kg-is-active {
-  background: rgba(255, 255, 255, 0.12);
-  border-color: rgba(255, 255, 255, 0.2);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+#kg .kg-drawer-link + .kg-drawer-link::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50px;
+  right: 12px;
+  height: 1px;
+  background: rgba(61, 75, 87, 0.16);
 }
-#kg .kg-drawer-link:hover {
-  transform: translateX(-4px);
+#kg .kg-is-open .kg-drawer-link { opacity: 1; transform: none; }
+#kg .kg-is-open .kg-drawer-link:nth-child(1) { transition-delay: 0s, 0.12s, 0.12s; }
+#kg .kg-is-open .kg-drawer-link:nth-child(2) { transition-delay: 0s, 0.17s, 0.17s; }
+#kg .kg-is-open .kg-drawer-link:nth-child(3) { transition-delay: 0s, 0.22s, 0.22s; }
+#kg .kg-is-open .kg-drawer-link:nth-child(4) { transition-delay: 0s, 0.27s, 0.27s; }
+#kg .kg-drawer-num { font-family: var(--font-body); font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--color-bordeaux); }
+#kg .kg-drawer-label {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+  transition: transform 0.45s var(--ease-apple);
 }
-#kg .kg-drawer-link-main {
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
-}
-#kg .kg-drawer-icon-badge {
-  width: 38px;
-  height: 38px;
-  border-radius: 12px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+#kg .kg-drawer-go {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: rgba(255, 255, 255, 0.78);
-  flex-shrink: 0;
-  transition: background-color 0.25s var(--ease-smooth), border-color 0.25s var(--ease-smooth), color 0.25s var(--ease-smooth);
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  color: var(--color-bordeaux);
+  transition: background-color 0.3s var(--ease-smooth), color 0.3s var(--ease-smooth);
 }
-#kg .kg-drawer-link:hover .kg-drawer-icon-badge,
-#kg .kg-drawer-link.kg-is-active .kg-drawer-icon-badge {
-  background: rgba(255, 255, 255, 0.16);
-  border-color: rgba(255, 255, 255, 0.24);
-  color: #FFFFFF;
-}
-#kg .kg-drawer-label {
-  font-family: var(--font-display);
-  font-size: 18px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: #FFFFFF;
-}
-#kg .kg-drawer-link-meta {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-}
-#kg .kg-drawer-num {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  color: rgba(255, 255, 255, 0.5);
-}
-#kg .kg-drawer-arrow {
-  color: rgba(255, 255, 255, 0.42);
-  transition: transform 0.3s var(--ease-apple), color 0.25s var(--ease-smooth);
-}
-#kg .kg-drawer-link:hover .kg-drawer-arrow,
-#kg .kg-drawer-link.kg-is-active .kg-drawer-arrow {
-  color: #FFFFFF;
-  transform: translate(2px, -2px);
-}
+#kg .kg-drawer-link.kg-is-active .kg-drawer-go { background: var(--color-bordeaux); color: #FFFFFF; }
 #kg .kg-drawer-footer {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 12px;
-  padding: 16px;
-  border-radius: 20px;
-  background: rgba(255, 255, 255, 0.045);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  font-size: 12.5px;
-  color: var(--color-dark-muted);
+  gap: 14px;
+  font-size: 13px;
+  color: var(--color-bordeaux);
 }
-#kg .kg-drawer-footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  width: 100%;
-}
+#kg .kg-drawer-footer > span { padding: 0 12px; text-wrap: balance; }
+#kg .kg-drawer-footer-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 #kg .kg-drawer-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 7px 12px;
-  border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.07);
-  border: 1px solid rgba(255, 255, 255, 0.11);
-  font-size: 12.5px;
-  font-weight: 500;
-  color: #F5F5F7;
-  transition: background-color 0.25s var(--ease-smooth), border-color 0.25s var(--ease-smooth), color 0.25s var(--ease-smooth);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 14px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.46);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--color-dark-surface);
+  transition: background-color 0.3s var(--ease-smooth), color 0.3s var(--ease-smooth);
 }
-#kg .kg-drawer-chip:hover {
-  background: rgba(255, 255, 255, 0.16);
-  border-color: rgba(255, 255, 255, 0.26);
-  color: #FFFFFF;
+#kg :is(.kg-drawer-brand, .kg-drawer-close, .kg-drawer-link, .kg-drawer-chip):focus-visible { outline: 2px solid var(--color-bordeaux); outline-offset: 2px; }
+@media (hover: hover) {
+  #kg .kg-drawer-close:hover { background: var(--color-bordeaux); color: #FFFFFF; transform: rotate(90deg); }
+  #kg .kg-drawer-link:hover { background: rgba(255, 255, 255, 0.5); }
+  #kg .kg-drawer-link:hover .kg-drawer-label { transform: translateX(6px); }
+  #kg .kg-drawer-link:hover .kg-drawer-go { background: var(--color-bordeaux); color: #FFFFFF; }
+  #kg .kg-drawer-chip:hover { background: var(--color-bordeaux); color: #FFFFFF; }
+}
+@media (max-width: 768px) {
+  #kg .kg-glass-drawer { top: 10px; right: 10px; bottom: 10px; width: calc(100vw - 20px); border-radius: 28px; }
+  #kg .kg-drawer-inner { padding: 18px; }
+  #kg .kg-drawer-nav { padding: 28px 0 24px; }
+}
+@media (max-height: 620px) {
+  #kg .kg-drawer-nav { padding: 14px 0; }
+  #kg .kg-drawer-link { padding: 8px 12px; }
+  #kg .kg-drawer-label { font-size: 26px; }
+  #kg .kg-drawer-chip { gap: 8px; padding: 12px; }
 }
 #kg .kg-hero-section {
   padding: 96px 0 96px;
@@ -596,29 +550,6 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-anim-delay-2 {
   animation-delay: 0.18s;
 }
-#kg .kg-glass-drawer .kg-drawer-link {
-  opacity: 0;
-  transform: translateX(22px);
-}
-#kg .kg-glass-drawer.kg-is-open .kg-drawer-link {
-  opacity: 1;
-  transform: translateX(0);
-}
-#kg .kg-glass-drawer.kg-is-open .kg-drawer-link:nth-child(1) {
-  transition-delay: 0.07s;
-}
-#kg .kg-glass-drawer.kg-is-open .kg-drawer-link:nth-child(2) {
-  transition-delay: 0.11s;
-}
-#kg .kg-glass-drawer.kg-is-open .kg-drawer-link:nth-child(3) {
-  transition-delay: 0.15s;
-}
-#kg .kg-glass-drawer.kg-is-open .kg-drawer-link:nth-child(4) {
-  transition-delay: 0.19s;
-}
-#kg .kg-glass-drawer.kg-is-open .kg-drawer-link:nth-child(5) {
-  transition-delay: 0.23s;
-}
 @media (max-width: 1024px) {
   #kg .kg-hero-grid {
     grid-template-columns: 1fr;
@@ -653,36 +584,6 @@ body.kg-on .floating-button.-top { display: none !important; }
   #kg .kg-menu-lines {
     width: 26px;
     height: 26px;
-  }
-  #kg .kg-glass-drawer {
-    top: 10px;
-    right: 10px;
-    bottom: 10px;
-    width: min(390px, calc(100vw - 20px));
-    border-radius: 26px;
-  }
-  #kg .kg-drawer-inner {
-    padding: 18px 18px 20px;
-  }
-  #kg .kg-drawer-nav {
-    padding: 16px 0;
-    gap: 8px;
-  }
-  #kg .kg-drawer-link {
-    padding: 11px 14px;
-    border-radius: 16px;
-  }
-  #kg .kg-drawer-icon-badge {
-    width: 34px;
-    height: 34px;
-    border-radius: 10px;
-  }
-  #kg .kg-drawer-label {
-    font-size: 17px;
-  }
-  #kg .kg-drawer-footer {
-    padding: 14px;
-    border-radius: 18px;
   }
   #kg .kg-hero-section {
     padding: 72px 0 60px;
@@ -941,9 +842,8 @@ body.kg-on .floating-button.-top { display: none !important; }
   <aside class="kg-glass-drawer" id="glassDrawer" aria-label="Навигация сайта" aria-hidden="true">
     <div class="kg-drawer-inner">
       <div class="kg-drawer-top">
-        <a href="index.html" class="kg-drawer-brand" data-drawer-link>
-          <span>KARINA GRISHAY</span>
-          <span class="kg-brand-dot" aria-hidden="true"></span>
+        <a href="index.html" class="kg-drawer-brand" aria-label="Карина Гришай — на главную" data-drawer-link>
+          <img src="images/logo-mark.svg" alt="">
         </a>
         <button type="button" class="kg-drawer-close" id="menuCloseBtn" aria-label="Закрыть меню">
           <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
@@ -954,73 +854,24 @@ body.kg-on .floating-button.-top { display: none !important; }
 
       <nav class="kg-drawer-nav" aria-label="Основные разделы">
         <a href="index.html" class="kg-drawer-link" data-drawer-link>
-          <span class="kg-drawer-link-main">
-            <span class="kg-drawer-icon-badge" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
-                <path d="M3 10.5L12 3L21 10.5V20C21 20.5523 20.5523 21 20 21H15V14H9V21H4C3.44772 21 3 20.5523 3 20V10.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
-              </svg>
-            </span>
-            <span class="kg-drawer-label">Главная</span>
-          </span>
-          <span class="kg-drawer-link-meta">
-            <span class="kg-drawer-num">01</span>
-            <svg class="kg-drawer-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-            </svg>
-          </span>
+          <span class="kg-drawer-num">01</span>
+          <span class="kg-drawer-label">Главная</span>
+          <span class="kg-drawer-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
         </a>
-
         <a href="cases.html" class="kg-drawer-link" data-drawer-link>
-          <span class="kg-drawer-link-main">
-            <span class="kg-drawer-icon-badge" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
-                <path d="M3 7C3 5.89543 3.89543 5 5 5H9.5L11.5 7.5H19C20.1046 7.5 21 8.39543 21 9.5V18C21 19.1046 20.1046 20 19 20H5C3.89543 20 3 19.1046 3 18V7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
-              </svg>
-            </span>
-            <span class="kg-drawer-label">Кейсы</span>
-          </span>
-          <span class="kg-drawer-link-meta">
-            <span class="kg-drawer-num">02</span>
-            <svg class="kg-drawer-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-            </svg>
-          </span>
+          <span class="kg-drawer-num">02</span>
+          <span class="kg-drawer-label">Кейсы</span>
+          <span class="kg-drawer-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
         </a>
-
         <a href="index.html#offer" class="kg-drawer-link" data-drawer-link>
-          <span class="kg-drawer-link-main">
-            <span class="kg-drawer-icon-badge" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
-                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
-                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-            </span>
-            <span class="kg-drawer-label">Прайс</span>
-          </span>
-          <span class="kg-drawer-link-meta">
-            <span class="kg-drawer-num">03</span>
-            <svg class="kg-drawer-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-            </svg>
-          </span>
+          <span class="kg-drawer-num">03</span>
+          <span class="kg-drawer-label">Прайс</span>
+          <span class="kg-drawer-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
         </a>
-
         <a href="#top" class="kg-drawer-link kg-is-active" aria-current="page" data-drawer-link>
-          <span class="kg-drawer-link-main">
-            <span class="kg-drawer-icon-badge" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
-                <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-            </span>
-            <span class="kg-drawer-label">Контакты</span>
-          </span>
-          <span class="kg-drawer-link-meta">
-            <span class="kg-drawer-num">05</span>
-            <svg class="kg-drawer-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-            </svg>
-          </span>
+          <span class="kg-drawer-num">04</span>
+          <span class="kg-drawer-label">Контакты</span>
+          <span class="kg-drawer-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
         </a>
       </nav>
 
@@ -1028,20 +879,20 @@ body.kg-on .floating-button.-top { display: none !important; }
         <span>Персональный маркетинг для премиальных брендов</span>
         <div class="kg-drawer-footer-links">
           <a href="mailto:karina@grishay-brand.ru" class="kg-drawer-chip">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"></rect>
               <path d="M3 7L12 13L21 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
             </svg>
             <span>Почта</span>
           </a>
           <a href="https://t.me/itskarinashay" target="_blank" rel="noopener noreferrer" class="kg-drawer-chip" data-drawer-link>
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
             <span>Telegram</span>
           </a>
           <a href="https://www.instagram.com/karissshay/" target="_blank" rel="noopener noreferrer" class="kg-drawer-chip" data-drawer-link>
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"></rect>
               <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"></circle>
               <circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle>
