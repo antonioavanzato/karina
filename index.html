@@ -763,12 +763,9 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
 #kg .kg-pk-card--steel { --pk-soft: rgba(255, 255, 255, 0.82); background: linear-gradient(160deg, #56687A 0%, #3D4B57 100%); color: #FFFFFF; }
 #kg .kg-pk-card--dark { --pk-soft: rgba(255, 255, 255, 0.74); background: radial-gradient(ellipse at 90% 0%, rgba(83, 100, 112, 0.6), transparent 60%), #161C22; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); color: #FFFFFF; }
 #kg .kg-pk-name { font-family: var(--font-display); font-size: clamp(38px, 3.7vw, 50px); font-weight: 400; line-height: 1; letter-spacing: -0.05em; }
-#kg .kg-pk-kind { margin-top: 12px; font-size: 15px; font-weight: 600; }
-#kg .kg-pk-desc { margin-top: 12px; font-size: 15px; line-height: 1.55; color: var(--pk-soft); text-wrap: pretty; }
 #kg .kg-pk-bottom { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 40px; }
 #kg .kg-pk-price { font-family: var(--font-display); font-size: clamp(22px, 2.2vw, 30px); font-weight: 400; line-height: 1.1; letter-spacing: -0.035em; white-space: nowrap; }
 #kg .kg-pk-price small { font-size: 0.55em; font-weight: 500; letter-spacing: -0.01em; }
-#kg .kg-pk-term { margin-top: 8px; font-size: 14px; color: var(--pk-soft); }
 #kg .kg-pk-bottom svg { flex-shrink: 0; width: 44px; height: 44px; padding: 12px; border-radius: 50%; background: var(--color-bordeaux); color: #FFFFFF; transition: transform 0.4s var(--ease-apple); }
 #kg :is(.kg-pk-card--steel, .kg-pk-card--dark) .kg-pk-bottom svg { background: #FFFFFF; color: var(--color-dark-surface); }
 #kg .kg-pk-card:focus-visible { outline: 2px solid #A9B8C0; outline-offset: 3px; }
@@ -964,6 +961,12 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
   #kg .kg-hm-lg { max-width: none; }
   #kg .kg-hm-meta { padding-right: 60px; }
   #kg .kg-hm-go { top: calc(48px + (100vw - 36px) * 0.625 + 22px); }
+}
+#kg .kg-pk-card { min-height: 300px; }
+#kg .kg-pk-name { max-width: 11em; font-size: clamp(25px, 2.1vw, 34px); line-height: 1.12; letter-spacing: -0.035em; }
+#kg .kg-pk-bottom { align-items: center; }
+@media (max-width: 1024px) {
+  #kg .kg-pk-card { min-height: 200px; }
 }
 </style>
 
@@ -1193,35 +1196,29 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
         <div class="kg-hm-sec">
           <h2 class="kg-hm-h2">Что я предлагаю</h2>
           <div>
-            <p class="kg-hm-sub">Чёткие рамки, прозрачные этапы и&nbsp;фокус на прибыли бизнеса: от точечного аудита до полного управления маркетингом.</p>
+            <p class="kg-hm-sub">Мы создаем предсказуемый рост, основанный на данных</p>
             <a href="price.html" class="kg-hm-link">Подробный прайс</a>
           </div>
         </div>
         <div class="kg-pk-grid">
           <a href="price.html" class="kg-pk-card">
-            <h3 class="kg-pk-name">Фокус</h3>
-            <p class="kg-pk-kind">Стратегический аудит</p>
-            <p class="kg-pk-desc">Разберёмся, где теряется бюджет, и составим план роста на 90 дней.</p>
+            <h3 class="kg-pk-name">Разработка маркетинговой стратегии</h3>
             <div class="kg-pk-bottom">
-              <div><p class="kg-pk-price">95 000 ₽</p><p class="kg-pk-term">10 рабочих дней</p></div>
+              <p class="kg-pk-price">150&nbsp;000&nbsp;₽</p>
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             </div>
           </a>
           <a href="price.html" class="kg-pk-card kg-pk-card--steel">
-            <h3 class="kg-pk-name">Основа</h3>
-            <p class="kg-pk-kind">Бренд-стратегия и позиционирование</p>
-            <p class="kg-pk-desc">Исследуем рынок и аудиторию, соберём платформу бренда.</p>
+            <h3 class="kg-pk-name">Комплексная стратегия</h3>
             <div class="kg-pk-bottom">
-              <div><p class="kg-pk-price">от 280 000 ₽</p><p class="kg-pk-term">от 4 недель</p></div>
+              <p class="kg-pk-price">300&nbsp;000&nbsp;₽</p>
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             </div>
           </a>
           <a href="price.html" class="kg-pk-card kg-pk-card--dark">
-            <h3 class="kg-pk-name">Рост</h3>
-            <p class="kg-pk-kind">CMO на аутсорсе</p>
-            <p class="kg-pk-desc">Возьму на себя весь маркетинг: цели, подрядчиков, бюджет и отчётность.</p>
+            <h3 class="kg-pk-name">Реализация и сопровождение</h3>
             <div class="kg-pk-bottom">
-              <div><p class="kg-pk-price">от 350 000 ₽<small>/мес</small></p><p class="kg-pk-term">от 3 месяцев</p></div>
+              <p class="kg-pk-price">200&nbsp;000&nbsp;₽<small>/месяц</small></p>
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             </div>
           </a>
@@ -1302,9 +1299,7 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
                   </svg>
                 </span>
               </summary>
-              <div class="kg-faq-answer">
-                Начинаем с 40-минутной установочной встречи, где разбираем текущие показатели и цели бизнеса. После этого я готовлю коммерческое предложение с конкретным планом, сроками и стоимостью.
-              </div>
+              <div class="kg-faq-answer">Этапы работы: 1) подписание документов, 2) брифинг и подготовка исследовательской части стратегии, 3) защита исследовательской части, 4) подготовка и защита креативной части, 5) корректировка стратегии, 6) начало реализации и сопровождения.</div>
             </details>
           </div>
         </div>
