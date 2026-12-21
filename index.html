@@ -799,131 +799,6 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-offer-section .kg-section-subtitle {
   color: var(--color-dark-muted);
 }
-#kg .kg-offer-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
-#kg .kg-offer-card {
-  background: rgba(30, 30, 35, 0.58);
-  backdrop-filter: saturate(180%) blur(24px);
-  -webkit-backdrop-filter: saturate(180%) blur(24px);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.12);
-  border-radius: 22px;
-  padding: 32px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 24px;
-  transition: transform 0.35s var(--ease-apple), border-color 0.3s var(--ease-smooth), background 0.3s var(--ease-smooth);
-}
-#kg .kg-offer-card:hover {
-  transform: translateY(-4px);
-  background: rgba(38, 38, 44, 0.72);
-  border-color: rgba(169, 184, 192, 0.38);
-}
-#kg .kg-offer-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 16px;
-}
-#kg .kg-offer-badge {
-  padding: 5px 12px;
-  border-radius: 9999px;
-  background: rgba(61, 75, 87, 0.55);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(201, 211, 216, 0.25);
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 600;
-  color: #DDE4E8;
-}
-#kg .kg-offer-duration {
-  font-size: 12.5px;
-  color: var(--color-dark-muted);
-  white-space: nowrap;
-}
-#kg .kg-offer-title {
-  font-family: var(--font-display);
-  font-size: 25px;
-  font-weight: 600;
-  letter-spacing: -0.025em;
-  line-height: 1.2;
-  color: #FFFFFF;
-  margin-bottom: 10px;
-}
-#kg .kg-offer-desc {
-  font-size: 15px;
-  line-height: 1.55;
-  color: var(--color-dark-muted);
-  margin-bottom: 20px;
-}
-#kg .kg-offer-features {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-#kg .kg-offer-feature-chip {
-  padding: 6px 12px;
-  border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.07);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  font-size: 12px;
-  color: #E5E5EA;
-}
-#kg .kg-offer-bottom {
-  padding-top: 20px;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-#kg .kg-offer-price {
-  font-family: var(--font-display);
-  font-size: 22px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: #FFFFFF;
-}
-#kg .kg-offer-icon-box {
-  width: 38px;
-  height: 38px;
-  border-radius: 11px;
-  background: rgba(61, 75, 87, 0.45);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(201, 211, 216, 0.24);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: #DDE4E8;
-  flex-shrink: 0;
-}
-#kg .kg-offer-icon-btn {
-  width: 38px;
-  height: 38px;
-  border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: #FFFFFF;
-  transition: background-color 0.25s var(--ease-smooth), border-color 0.25s var(--ease-smooth), transform 0.3s var(--ease-apple);
-}
-#kg .kg-offer-card:hover .kg-offer-icon-btn {
-  background: var(--color-bordeaux);
-  border-color: var(--color-bordeaux);
-  transform: translate(2px, -2px);
-}
 #kg .kg-faq-section {
   padding: 104px 0;
   background: radial-gradient(circle at 80% 30%, rgba(61, 75, 87, 0.05), transparent 45%), var(--color-bg);
@@ -1118,8 +993,7 @@ body.kg-on .floating-button.-top { display: none !important; }
     grid-template-columns: 1fr;
     gap: 36px;
   }
-  #kg .kg-cases-grid,
-  #kg .kg-offer-grid {
+  #kg .kg-cases-grid{
     grid-template-columns: 1fr;
   }
 }
@@ -1265,12 +1139,10 @@ body.kg-on .floating-button.-top { display: none !important; }
   #kg .kg-section-subtitle {
     font-size: 15px;
   }
-  #kg .kg-cases-grid,
-  #kg .kg-offer-grid {
+  #kg .kg-cases-grid{
     gap: 16px;
   }
-  #kg .kg-dossier-card,
-  #kg .kg-offer-card {
+  #kg .kg-dossier-card{
     padding: 22px;
     border-radius: 20px;
   }
@@ -1279,15 +1151,6 @@ body.kg-on .floating-button.-top { display: none !important; }
   }
   #kg .kg-dossier-result-num {
     font-size: 28px;
-  }
-  #kg .kg-offer-title {
-    font-size: 21px;
-  }
-  #kg .kg-offer-desc {
-    font-size: 14.5px;
-  }
-  #kg .kg-offer-price {
-    font-size: 19px;
   }
   #kg .kg-faq-title {
     margin-bottom: 12px;
@@ -1451,6 +1314,29 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
 }
 #kg .kg-cx-row > .kg-case-hit, #kg .kg-dossier-card > .kg-case-hit { position: absolute; inset: 0; z-index: 2; border-radius: inherit; }
 #kg .kg-dossier-card { position: relative; }
+#kg .kg-pk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+#kg .kg-pk-card { --pk-soft: var(--color-ink-muted); display: flex; flex-direction: column; min-height: 380px; padding: 32px; border-radius: 32px; background: #FFFFFF; color: var(--color-ink); transition: transform 0.45s var(--ease-apple); }
+#kg .kg-pk-card--steel { --pk-soft: rgba(255, 255, 255, 0.82); background: linear-gradient(160deg, #56687A 0%, #3D4B57 100%); color: #FFFFFF; }
+#kg .kg-pk-card--dark { --pk-soft: rgba(255, 255, 255, 0.74); background: radial-gradient(ellipse at 90% 0%, rgba(83, 100, 112, 0.6), transparent 60%), #161C22; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); color: #FFFFFF; }
+#kg .kg-pk-name { font-family: var(--font-display); font-size: clamp(38px, 3.7vw, 50px); font-weight: 600; line-height: 1; letter-spacing: -0.05em; }
+#kg .kg-pk-kind { margin-top: 12px; font-size: 15px; font-weight: 600; }
+#kg .kg-pk-desc { margin-top: 12px; font-size: 15px; line-height: 1.55; color: var(--pk-soft); text-wrap: pretty; }
+#kg .kg-pk-bottom { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 40px; }
+#kg .kg-pk-price { font-family: var(--font-display); font-size: clamp(22px, 2.2vw, 30px); font-weight: 600; line-height: 1.1; letter-spacing: -0.035em; white-space: nowrap; }
+#kg .kg-pk-price small { font-size: 0.55em; font-weight: 500; letter-spacing: -0.01em; }
+#kg .kg-pk-term { margin-top: 8px; font-size: 14px; color: var(--pk-soft); }
+#kg .kg-pk-bottom svg { flex-shrink: 0; width: 44px; height: 44px; padding: 12px; border-radius: 50%; background: var(--color-bordeaux); color: #FFFFFF; transition: transform 0.4s var(--ease-apple); }
+#kg :is(.kg-pk-card--steel, .kg-pk-card--dark) .kg-pk-bottom svg { background: #FFFFFF; color: var(--color-dark-surface); }
+#kg .kg-pk-card:focus-visible { outline: 2px solid #A9B8C0; outline-offset: 3px; }
+@media (hover: hover) {
+  #kg .kg-pk-card:hover { transform: translateY(-6px); }
+  #kg .kg-pk-card:hover .kg-pk-bottom svg { transform: rotate(45deg); }
+}
+@media (max-width: 1024px) {
+  #kg .kg-pk-grid { grid-template-columns: 1fr; gap: 12px; }
+  #kg .kg-pk-card { min-height: 0; padding: 26px 24px 24px; border-radius: 28px; }
+  #kg .kg-pk-price { font-size: 28px; }
+}
 </style>
 
 <div id="kg" lang="ru">
@@ -1818,142 +1704,34 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
           </p>
         </div>
 
-        <div class="kg-offer-grid">
-          <div class="kg-offer-card">
-            <div>
-              <div class="kg-offer-top">
-                <div class="kg-inline-icon" style="gap: 12px;">
-                  <span class="kg-offer-icon-box" aria-hidden="true">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"></circle>
-                      <path d="M16.24 7.76L14.12 14.12L7.76 16.24L9.88 9.88L16.24 7.76Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
-                    </svg>
-                  </span>
-                  <span class="kg-offer-badge">01 · СТРАТЕГИЯ</span>
-                </div>
-                <span class="kg-offer-duration">от 4 недель</span>
-              </div>
-              <h3 class="kg-offer-title">Бренд-стратегия и позиционирование</h3>
-              <p class="kg-offer-desc">
-                Глубокое исследование аудитории и конкурентов, архитектура бренда, ценностное предложение и коммуникационная платформа.
-              </p>
-              <div class="kg-offer-features">
-                <span class="kg-offer-feature-chip">Анализ рынка</span>
-                <span class="kg-offer-feature-chip">Платформа бренда</span>
-                <span class="kg-offer-feature-chip">Tone of Voice</span>
-              </div>
+        <div class="kg-pk-grid">
+          <a href="price.html" class="kg-pk-card">
+            <h3 class="kg-pk-name">Фокус</h3>
+            <p class="kg-pk-kind">Стратегический аудит</p>
+            <p class="kg-pk-desc">Разберёмся, где теряется бюджет, и составим план роста на 90 дней.</p>
+            <div class="kg-pk-bottom">
+              <div><p class="kg-pk-price">95 000 ₽</p><p class="kg-pk-term">10 рабочих дней</p></div>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             </div>
-            <div class="kg-offer-bottom">
-              <span class="kg-offer-price">от 280 000 ₽</span>
-              <a href="contacts.html" class="kg-offer-icon-btn" aria-label="Запросить бренд-стратегию">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
-              </a>
+          </a>
+          <a href="price.html" class="kg-pk-card kg-pk-card--steel">
+            <h3 class="kg-pk-name">Основа</h3>
+            <p class="kg-pk-kind">Бренд-стратегия и позиционирование</p>
+            <p class="kg-pk-desc">Исследуем рынок и аудиторию, соберём платформу бренда.</p>
+            <div class="kg-pk-bottom">
+              <div><p class="kg-pk-price">от 280 000 ₽</p><p class="kg-pk-term">от 4 недель</p></div>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             </div>
-          </div>
-
-          <div class="kg-offer-card">
-            <div>
-              <div class="kg-offer-top">
-                <div class="kg-inline-icon" style="gap: 12px;">
-                  <span class="kg-offer-icon-box" aria-hidden="true">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                      <rect x="3" y="7" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.6"></rect>
-                      <path d="M8 7V5C8 3.89543 8.89543 3 10 3H14C15.1046 3 16 3.89543 16 5V7" stroke="currentColor" stroke-width="1.6"></path>
-                    </svg>
-                  </span>
-                  <span class="kg-offer-badge">02 · УПРАВЛЕНИЕ</span>
-                </div>
-                <span class="kg-offer-duration">от 3 месяцев</span>
-              </div>
-              <h3 class="kg-offer-title">CMO на аутсорсе</h3>
-              <p class="kg-offer-desc">
-                Полное ведение функции маркетинга: постановка KPI, подбор и контроль подрядчиков, управление бюджетом и еженедельная отчётность.
-              </p>
-              <div class="kg-offer-features">
-                <span class="kg-offer-feature-chip">Команда и KPI</span>
-                <span class="kg-offer-feature-chip">Медиаплан</span>
-                <span class="kg-offer-feature-chip">Еженедельные спринты</span>
-              </div>
+          </a>
+          <a href="price.html" class="kg-pk-card kg-pk-card--dark">
+            <h3 class="kg-pk-name">Рост</h3>
+            <p class="kg-pk-kind">CMO на аутсорсе</p>
+            <p class="kg-pk-desc">Возьму на себя весь маркетинг: цели, подрядчиков, бюджет и отчётность.</p>
+            <div class="kg-pk-bottom">
+              <div><p class="kg-pk-price">от 350 000 ₽<small>/мес</small></p><p class="kg-pk-term">от 3 месяцев</p></div>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             </div>
-            <div class="kg-offer-bottom">
-              <span class="kg-offer-price">от 350 000 ₽/мес</span>
-              <a href="contacts.html" class="kg-offer-icon-btn" aria-label="Запросить CMO на аутсорсе">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
-              </a>
-            </div>
-          </div>
-
-          <div class="kg-offer-card">
-            <div>
-              <div class="kg-offer-top">
-                <div class="kg-inline-icon" style="gap: 12px;">
-                  <span class="kg-offer-icon-box" aria-hidden="true">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                      <path d="M3 17L9 11L13 15L21 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-                      <path d="M15 7H21V13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-                    </svg>
-                  </span>
-                  <span class="kg-offer-badge">03 · ТРАФИК</span>
-                </div>
-                <span class="kg-offer-duration">от 3 недель</span>
-              </div>
-              <h3 class="kg-offer-title">Performance и воронки продаж</h3>
-              <p class="kg-offer-desc">
-                Проектирование омниканальных воронок, настройка сквозной аналитики, медиапланирование и масштабирование окупаемых каналов.
-              </p>
-              <div class="kg-offer-features">
-                <span class="kg-offer-feature-chip">Сквозная аналитика</span>
-                <span class="kg-offer-feature-chip">Воронки</span>
-                <span class="kg-offer-feature-chip">Масштабирование</span>
-              </div>
-            </div>
-            <div class="kg-offer-bottom">
-              <span class="kg-offer-price">от 220 000 ₽</span>
-              <a href="contacts.html" class="kg-offer-icon-btn" aria-label="Запросить Performance и воронки продаж">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
-              </a>
-            </div>
-          </div>
-
-          <div class="kg-offer-card">
-            <div>
-              <div class="kg-offer-top">
-                <div class="kg-inline-icon" style="gap: 12px;">
-                  <span class="kg-offer-icon-box" aria-hidden="true">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                      <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.6"></circle>
-                      <path d="M20 20L16.5 16.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
-                    </svg>
-                  </span>
-                  <span class="kg-offer-badge">04 · ДИАГНОСТИКА</span>
-                </div>
-                <span class="kg-offer-duration">10 рабочих дней</span>
-              </div>
-              <h3 class="kg-offer-title">Стратегический аудит</h3>
-              <p class="kg-offer-desc">
-                Детальный разбор текущей воронки, поиск точек утечки бюджета и готовая дорожная карта роста на ближайшие 90 дней.
-              </p>
-              <div class="kg-offer-features">
-                <span class="kg-offer-feature-chip">Разбор воронки</span>
-                <span class="kg-offer-feature-chip">Аудит рекламы</span>
-                <span class="kg-offer-feature-chip">План на 90 дней</span>
-              </div>
-            </div>
-            <div class="kg-offer-bottom">
-              <span class="kg-offer-price">95 000 ₽</span>
-              <a href="contacts.html" class="kg-offer-icon-btn" aria-label="Запросить стратегический аудит">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
-              </a>
-            </div>
-          </div>
+          </a>
         </div>
       </div>
     </section>
@@ -2140,7 +1918,7 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
       if (!('IntersectionObserver' in window) ||
           window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-      var items = document.querySelectorAll('#kg .kg-section-header, #kg .kg-dossier-card, #kg .kg-offer-card, #kg .kg-faq-item');
+      var items = document.querySelectorAll('#kg .kg-section-header, #kg .kg-dossier-card, #kg .kg-pk-card, #kg .kg-faq-item');
 
       var io = new IntersectionObserver(function (entries) {
         var k = 0;
