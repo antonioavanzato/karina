@@ -681,6 +681,51 @@ body.kg-on .floating-button.-top { display: none !important; }
   #kg .kg-pr-extra > div:first-child { grid-column: 1 / -1; }
   #kg .kg-pr-start { padding: 76px 0; }
 }
+/* ===== Окно заявки ===== */
+#kg .kg-or { width: min(960px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px); margin: auto; padding: 0; border: 1px solid rgba(255, 255, 255, 0.7); border-radius: 32px; overflow: hidden; color: var(--color-dark-surface); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E"), linear-gradient(160deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0.12) 38%, rgba(255, 255, 255, 0.06) 62%, rgba(255, 255, 255, 0.3) 100%), rgba(226, 234, 239, 0.34); box-shadow: 0 40px 100px rgba(13, 17, 21, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.95); backdrop-filter: blur(30px) saturate(190%) contrast(0.62) brightness(1.3); -webkit-backdrop-filter: blur(30px) saturate(190%) contrast(0.62) brightness(1.3); }
+#kg .kg-or::backdrop { background: rgba(20, 25, 30, 0.42); }
+#kg .kg-or[open] { animation: kg-orIn 0.5s var(--ease-apple) both; }
+@keyframes kg-orIn { from { opacity: 0; transform: translateY(28px) scale(0.985); } to { opacity: 1; transform: none; } }
+#kg .kg-or-in { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; max-height: calc(100dvh - 34px); padding: 32px; overflow-y: auto; overscroll-behavior: contain; }
+#kg .kg-or-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; grid-column: 1 / -1; }
+#kg .kg-or-head h2 { font-family: var(--font-display); font-size: 36px; font-weight: 600; line-height: 1.05; letter-spacing: -0.045em; }
+#kg .kg-or-x { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.5); border: 1px solid rgba(255, 255, 255, 0.7); color: var(--color-dark-surface); }
+#kg .kg-or-form { display: flex; flex-direction: column; gap: 20px; }
+#kg .kg-or-set { min-width: 0; border: 0; }
+#kg .kg-or-set legend, #kg .kg-or-field > span { display: block; float: none; width: auto; margin-bottom: 8px; font-size: 14px; font-weight: 600; color: var(--color-dark-surface); }
+#kg .kg-or-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+#kg .kg-or-opt { position: relative; display: block; cursor: pointer; }
+#kg .kg-or-opt input, #kg .kg-or-add input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+#kg .kg-or-opt span { display: block; padding: 13px 16px; border-radius: 16px; background: rgba(255, 255, 255, 0.42); border: 1px solid rgba(255, 255, 255, 0.65); font-size: 15px; font-weight: 600; transition: background-color 0.25s var(--ease-smooth), color 0.25s var(--ease-smooth); }
+#kg .kg-or-opt input:checked + span { background: var(--color-bordeaux); border-color: var(--color-bordeaux); color: #FFFFFF; }
+#kg .kg-or-add { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 16px; cursor: pointer; font-size: 15px; line-height: 1.4; }
+#kg .kg-or-add[hidden] { display: none; }
+#kg .kg-or-add i { position: relative; flex-shrink: 0; width: 50px; height: 30px; border-radius: 15px; background: rgba(61, 75, 87, 0.3); transition: background-color 0.25s var(--ease-smooth); }
+#kg .kg-or-add i::after { content: ""; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: #FFFFFF; transition: transform 0.3s var(--ease-apple); }
+#kg .kg-or-add input:checked + i { background: var(--color-bordeaux); }
+#kg .kg-or-add input:checked + i::after { transform: translateX(20px); }
+#kg .kg-or-field { display: block; }
+#kg .kg-or-field :is(input, textarea) { display: block; width: 100%; padding: 13px 16px; border-radius: 16px; background: rgba(255, 255, 255, 0.62); border: 1px solid rgba(61, 75, 87, 0.28); box-shadow: none; font: 400 16px/1.45 var(--font-body); color: var(--color-dark-surface); appearance: none; }
+#kg .kg-or-field textarea { min-height: 96px; resize: vertical; }
+#kg .kg-or-field ::placeholder { color: #56626C; opacity: 1; }
+#kg .kg-or-side { display: flex; flex-direction: column; gap: 10px; }
+#kg .kg-or-side > h3 { margin-bottom: 0; font-size: 14px; font-weight: 600; }
+#kg .kg-or-msg { flex: 1; min-height: 220px; margin-bottom: 6px; padding: 20px; border-radius: 22px 22px 6px 22px; background: #FFFFFF; font-size: 15px; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere; color: var(--color-ink); }
+#kg .kg-or-send { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 20px; border-radius: 9999px; font-size: 15px; font-weight: 600; background: rgba(255, 255, 255, 0.55); border: 1px solid rgba(255, 255, 255, 0.75); color: var(--color-dark-surface); transition: background-color 0.25s var(--ease-smooth); }
+#kg .kg-or-send--main { background: var(--color-bordeaux); border-color: var(--color-bordeaux); color: #FFFFFF; }
+#kg .kg-or-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+#kg .kg-or-note { font-size: 13px; line-height: 1.45; color: #26313A; }
+#kg .kg-or :is(a, button):focus-visible, #kg .kg-or input:focus-visible + :is(span, i), #kg .kg-or-field :is(input, textarea):focus-visible { outline: 2px solid var(--color-bordeaux); outline-offset: 2px; }
+@media (hover: hover) {
+  #kg .kg-or-send:hover, #kg .kg-or-x:hover { background: #FFFFFF; }
+  #kg .kg-or-send--main:hover { background: var(--color-bordeaux-deep); }
+}
+@media (max-width: 768px) {
+  #kg .kg-or { width: calc(100vw - 20px); max-height: calc(100dvh - 20px); margin: auto auto 10px; border-radius: 28px; }
+  #kg .kg-or-in { grid-template-columns: 1fr; gap: 22px; max-height: calc(100dvh - 22px); padding: 20px; }
+  #kg .kg-or-head h2 { font-size: 30px; }
+  #kg .kg-or-msg { min-height: 0; }
+}
 </style>
 
 <div id="kg" lang="ru">
@@ -800,7 +845,7 @@ body.kg-on .floating-button.-top { display: none !important; }
               <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Поиск утечек бюджета</span></li>
               <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>План на 90 дней</span></li>
             </ul>
-            <a href="contacts.html" class="kg-pr-btn" aria-label="Выбрать пакет «Фокус»"><span>Выбрать «Фокус»</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+            <a href="contacts.html" data-pick="0" class="kg-pr-btn" aria-label="Выбрать пакет «Фокус»"><span>Выбрать «Фокус»</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
           </article>
           <article class="kg-pr-card kg-pr-card--steel kg-cx-reveal">
             <h2 class="kg-pr-name">Основа</h2>
@@ -814,7 +859,7 @@ body.kg-on .floating-button.-top { display: none !important; }
               <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Ценностное предложение</span></li>
               <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Tone of Voice</span></li>
             </ul>
-            <a href="contacts.html" class="kg-pr-btn" aria-label="Выбрать пакет «Основа»"><span>Выбрать «Основа»</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+            <a href="contacts.html" data-pick="1" class="kg-pr-btn" aria-label="Выбрать пакет «Основа»"><span>Выбрать «Основа»</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
           </article>
           <article class="kg-pr-card kg-pr-card--dark kg-cx-reveal">
             <h2 class="kg-pr-name">Рост</h2>
@@ -828,10 +873,10 @@ body.kg-on .floating-button.-top { display: none !important; }
               <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Контроль подрядчиков</span></li>
               <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Еженедельные спринты</span></li>
             </ul>
-            <a href="contacts.html" class="kg-pr-btn" aria-label="Выбрать пакет «Рост»"><span>Выбрать «Рост»</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+            <a href="contacts.html" data-pick="2" class="kg-pr-btn" aria-label="Выбрать пакет «Рост»"><span>Выбрать «Рост»</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
           </article>
         </div>
-        <a href="contacts.html" class="kg-pr-extra kg-cx-reveal">
+        <a href="contacts.html" data-pick="3" class="kg-pr-extra kg-cx-reveal">
           <div>
             <h2>Отдельно: Performance и воронки продаж</h2>
             <p>Омниканальные воронки, сквозная аналитика, медиапланирование и масштабирование окупаемых каналов.</p>
@@ -877,6 +922,36 @@ body.kg-on .floating-button.-top { display: none !important; }
       </div>
     </div>
   </footer>
+
+  <!-- Окно заявки: пакеты, цены и сроки скрипт берёт из карточек выше -->
+  <dialog class="kg-or" id="orderBox" aria-labelledby="orderTitle">
+    <div class="kg-or-in">
+      <div class="kg-or-head">
+        <h2 id="orderTitle">Ваша заявка</h2>
+        <button type="button" class="kg-or-x" data-or-close aria-label="Закрыть"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 1L13 13M13 1L1 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+      </div>
+      <form class="kg-or-form" id="orderForm" autocomplete="on">
+        <fieldset class="kg-or-set">
+          <legend>Пакет</legend>
+          <div class="kg-or-opts" id="orderOpts"></div>
+        </fieldset>
+        <label class="kg-or-add" id="orderAddRow"><span id="orderAddText"></span><input type="checkbox" id="orderAdd"><i aria-hidden="true"></i></label>
+        <label class="kg-or-field"><span>Как вас зовут</span><input type="text" id="orderName" name="name" autocomplete="name" maxlength="80"></label>
+        <label class="kg-or-field"><span>О проекте</span><textarea id="orderAbout" maxlength="700" placeholder="Ниша, сайт или соцсети, какая задача"></textarea></label>
+      </form>
+      <div class="kg-or-side">
+        <h3>Карина получит такое сообщение</h3>
+        <div class="kg-or-msg" id="orderMsg"></div>
+        <a href="https://t.me/itskarinashay" target="_blank" rel="noopener noreferrer" class="kg-or-send kg-or-send--main" id="orderTg"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Отправить в Telegram</span></a>
+        <div class="kg-or-row">
+          <a href="mailto:karina@grishay-brand.ru" class="kg-or-send" id="orderMail">На почту</a>
+          <button type="button" class="kg-or-send" id="orderCopy" aria-live="polite">Скопировать</button>
+        </div>
+        <p class="kg-or-note">Откроется ваш Telegram или почта с готовым текстом, останется нажать «Отправить». Сайт ничего не сохраняет.</p>
+      </div>
+    </div>
+  </dialog>
+
 
   <script>
     (function () {
@@ -999,6 +1074,80 @@ body.kg-on .floating-button.-top { display: none !important; }
         }, { passive: true });
         update();
       }
+    })();
+  </script>
+
+  <script>
+    /* Заявка из прайса: собирает текст и подставляет его в ссылки Telegram и почты */
+    (function () {
+      var $ = function (id) { return document.getElementById(id); };
+      var box = $('orderBox');
+      if (!box || !box.showModal) return; // старый браузер: кнопки ведут на контакты
+      var txt = function (el, s) { var e = el.querySelector(s); return e ? e.textContent.replace(/\s+/g, ' ').trim() : ''; };
+      var packs = [].map.call(document.querySelectorAll('#kg .kg-pr-card'), function (c) {
+        return {
+          name: 'пакет «' + txt(c, '.kg-pr-name') + '»', label: txt(c, '.kg-pr-name'), kind: txt(c, '.kg-pr-kind'),
+          price: txt(c, '.kg-pr-price'), term: txt(c, '.kg-pr-term'),
+          list: [].map.call(c.querySelectorAll('.kg-pr-list li'), function (l) { return l.textContent.trim(); })
+        };
+      });
+      var ex = document.querySelector('#kg .kg-pr-extra');
+      var extra = { kind: txt(ex, 'h2').replace(/^Отдельно:\s*/, ''), price: txt(ex, 'b'), term: txt(ex, '.kg-pr-extra-price span'), list: [], label: 'Performance' };
+      extra.name = 'услугу «' + extra.kind + '»';
+      packs.push(extra);
+      packs.forEach(function (p) { p.price = p.price.replace(/ /g, '\u00a0'); }); // цена не рвётся на две строки
+      var tgBase = $('orderTg').getAttribute('href'), mailBase = $('orderMail').getAttribute('href');
+      var cur = 0;
+
+      $('orderAddText').textContent = 'Добавить ' + extra.kind + ', ' + extra.price;
+      packs.forEach(function (p, i) {
+        var l = document.createElement('label'), r = document.createElement('input'), t = document.createElement('span');
+        l.className = 'kg-or-opt'; r.type = 'radio'; r.name = 'pack'; r.value = i; t.textContent = p.label;
+        r.addEventListener('change', function () { cur = i; build(); });
+        l.appendChild(r); l.appendChild(t); $('orderOpts').appendChild(l);
+      });
+
+      function message() {
+        var p = packs[cur], name = $('orderName').value.trim(), about = $('orderAbout').value.trim(), o = [];
+        o.push('Здравствуйте, Карина!' + (name ? ' Меня зовут ' + name + '.' : ''));
+        o.push('Хочу обсудить ' + p.name + '.', '');
+        if (p !== extra) o.push(p.kind);
+        o.push('Стоимость: ' + p.price, 'Срок: ' + p.term);
+        if (p.list.length) o.push('Входит: ' + p.list.join(', '));
+        if (p !== extra && $('orderAdd').checked) o.push('', 'Дополнительно: ' + extra.kind + ', ' + extra.price);
+        if (about) o.push('', 'О проекте: ' + about);
+        return o.join('\n');
+      }
+      function build() {
+        var m = message(), p = packs[cur];
+        $('orderAddRow').hidden = p === extra;
+        $('orderMsg').textContent = m;
+        $('orderTg').href = tgBase + '?text=' + encodeURIComponent(m);
+        $('orderMail').href = mailBase + '?subject=' + encodeURIComponent('Заявка с сайта: ' + (p === extra ? p.kind : p.name)) + '&body=' + encodeURIComponent(m.replace(/\n/g, '\r\n'));
+      }
+      function close() { box.close(); }
+
+      document.querySelectorAll('#kg [data-pick]').forEach(function (b) {
+        b.addEventListener('click', function (e) {
+          e.preventDefault();
+          cur = +b.getAttribute('data-pick');
+          box.querySelectorAll('input[name="pack"]')[cur].checked = true;
+          build();
+          document.documentElement.style.overflow = 'hidden';
+          box.showModal();
+          box.querySelector('.kg-or-in').scrollTop = 0;
+        });
+      });
+      box.addEventListener('close', function () { document.documentElement.style.overflow = ''; });
+      box.addEventListener('click', function (e) { if (e.target === box) close(); });
+      box.querySelector('[data-or-close]').addEventListener('click', close);
+      $('orderForm').addEventListener('input', build);
+      $('orderForm').addEventListener('submit', function (e) { e.preventDefault(); });
+      $('orderCopy').addEventListener('click', function () {
+        var b = this, done = function (ok) { b.textContent = ok ? 'Скопировано' : 'Не получилось'; setTimeout(function () { b.textContent = 'Скопировать'; }, 2000); };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(message()).then(function () { done(true); }, function () { done(false); });
+        else done(false);
+      });
     })();
   </script>
 </div>
