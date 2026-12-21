@@ -313,7 +313,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-drawer-label {
   font-family: var(--font-display);
   font-size: 32px;
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.2;
   letter-spacing: -0.035em;
   transition: transform 0.45s var(--ease-apple);
@@ -516,8 +516,8 @@ body.kg-on .floating-button.-top { display: none !important; }
 }
 #kg .kg-cx-title {
   font-family: var(--font-display);
-  font-size: clamp(88px, 17vw, 248px);
-  font-weight: 600;
+  font-size: clamp(64px, 9.5vw, 148px);
+  font-weight: 400;
   letter-spacing: -0.06em;
   line-height: 0.86;
   margin: 48px 0 40px -0.04em;
@@ -564,7 +564,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-cx-stats strong {
   font-family: var(--font-display);
   font-size: 40px;
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: -0.04em;
   line-height: 1;
 }
@@ -586,7 +586,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-cx-list-title {
   font-family: var(--font-display);
   font-size: clamp(32px, 4vw, 48px);
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: -0.04em;
   color: var(--color-ink);
 }
@@ -653,7 +653,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-cx-index {
   font-family: var(--font-display);
   font-size: 88px;
-  font-weight: 600;
+  font-weight: 400;
   line-height: 0.8;
   letter-spacing: -0.06em;
   color: transparent;
@@ -684,7 +684,7 @@ body.kg-on .floating-button.-top { display: none !important; }
   margin: 14px 0 16px;
   font-family: var(--font-display);
   font-size: clamp(36px, 4.6vw, 64px);
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: -0.045em;
   line-height: 1;
   color: var(--color-ink);
@@ -718,7 +718,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-cx-num {
   font-family: var(--font-display);
   font-size: clamp(56px, 7vw, 104px);
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: -0.06em;
   line-height: 0.9;
   color: var(--color-bordeaux);
@@ -777,7 +777,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-cx-cta-title {
   font-family: var(--font-display);
   font-size: clamp(44px, 7vw, 104px);
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: -0.055em;
   line-height: 0.95;
 }
@@ -951,6 +951,19 @@ body.kg-on .floating-button.-top { display: none !important; }
   #kg .kg-container, #kg .kg-header-inner { max-width: calc(var(--kg-wide) + 2 * var(--kg-gutter)); padding-left: var(--kg-gutter); padding-right: var(--kg-gutter); }
   #kg .kg-menu-trigger { right: max(var(--kg-gutter), calc((100vw - var(--kg-wide)) / 2)); }
 }
+/* Спокойные детали: без сетки на обложке, моноширинных надписей и контурных цифр */
+#kg .kg-cx-cover { box-shadow: none; }
+#kg .kg-cx-cover::after { display: none; }
+#kg .kg-cx-title sup { font-family: var(--font-body); font-size: max(14px, 0.13em); }
+#kg .kg-cx-kicker, #kg .kg-cx-meta, #kg .kg-cx-cta-kicker { font-family: var(--font-body); font-size: 15px; letter-spacing: -0.005em; text-transform: none; }
+#kg .kg-cx-kicker .kg-status-pulse { display: none; }
+#kg .kg-cx-kicker--muted { color: rgba(255, 255, 255, 0.66); }
+#kg .kg-cx-index, #kg .kg-cx-row:hover .kg-cx-index { font-family: var(--font-body); font-size: 15px; font-weight: 500; line-height: 1.5; letter-spacing: 0; color: var(--color-ink-muted); -webkit-text-stroke: 0; }
+#kg .kg-cx-list { border-top-color: rgba(29, 29, 31, 0.14); }
+#kg .kg-cx-num { font-size: clamp(44px, 4.6vw, 72px); }
+#kg .kg-cx-name { font-size: clamp(30px, 2.9vw, 44px); }
+#kg .kg-cx-cta-title { font-size: clamp(38px, 4.6vw, 72px); line-height: 1.02; }
+#kg .kg-cx-cta { box-shadow: none; }
 </style>
 
 <div id="kg" lang="ru">

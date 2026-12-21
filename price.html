@@ -313,7 +313,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-drawer-label {
   font-family: var(--font-display);
   font-size: 32px;
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.2;
   letter-spacing: -0.035em;
   transition: transform 0.45s var(--ease-apple);
@@ -500,8 +500,8 @@ body.kg-on .floating-button.-top { display: none !important; }
 }
 #kg .kg-cx-title {
   font-family: var(--font-display);
-  font-size: clamp(88px, 17vw, 248px);
-  font-weight: 600;
+  font-size: clamp(64px, 9.5vw, 148px);
+  font-weight: 400;
   letter-spacing: -0.06em;
   line-height: 0.86;
   margin: 48px 0 40px -0.04em;
@@ -548,7 +548,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-cx-stats strong {
   font-family: var(--font-display);
   font-size: 40px;
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: -0.04em;
   line-height: 1;
 }
@@ -559,7 +559,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-cx-num {
   font-family: var(--font-display);
   font-size: clamp(56px, 7vw, 104px);
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: -0.06em;
   line-height: 0.9;
   color: var(--color-bordeaux);
@@ -631,16 +631,16 @@ body.kg-on .floating-button.-top { display: none !important; }
  #kg .kg-dossier-card > .kg-case-hit { position: absolute; inset: 0; z-index: 2; border-radius: inherit; }
 /* ===== Прайс ===== */
 #kg .kg-pr-top { display: grid; grid-template-columns: 7fr 5fr; gap: 40px; align-items: end; padding: 132px 0 52px; }
-#kg .kg-pr-title { font-family: var(--font-display); font-size: clamp(60px, 11vw, 152px); font-weight: 600; line-height: 0.9; letter-spacing: -0.06em; color: var(--color-ink); margin-left: -0.04em; animation: kg-heroReveal 0.95s var(--ease-apple) both; }
+#kg .kg-pr-title { font-family: var(--font-display); font-size: clamp(48px, 6.4vw, 96px); font-weight: 400; line-height: 0.9; letter-spacing: -0.06em; color: var(--color-ink); margin-left: -0.04em; animation: kg-heroReveal 0.95s var(--ease-apple) both; }
 #kg .kg-pr-lead { max-width: 40ch; font-size: 18px; line-height: 1.55; color: var(--color-ink-muted); text-wrap: pretty; animation: kg-heroReveal 0.95s var(--ease-apple) 0.12s both; }
 #kg .kg-pr-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 #kg .kg-pr-card { --pr-line: rgba(29, 29, 31, 0.12); --pr-soft: var(--color-ink-muted); display: flex; flex-direction: column; padding: 32px; border-radius: 32px; background: #FFFFFF; color: var(--color-ink); box-shadow: 0 24px 60px rgba(20, 25, 30, 0.07); }
 #kg .kg-pr-card--steel { --pr-line: rgba(255, 255, 255, 0.2); --pr-soft: rgba(255, 255, 255, 0.82); background: linear-gradient(160deg, #56687A 0%, #3D4B57 100%); color: #FFFFFF; }
 #kg .kg-pr-card--dark { --pr-line: rgba(255, 255, 255, 0.16); --pr-soft: rgba(255, 255, 255, 0.74); background: radial-gradient(ellipse at 90% 0%, rgba(83, 100, 112, 0.7), transparent 58%), #0D1115; color: #FFFFFF; }
-#kg .kg-pr-name { font-family: var(--font-display); font-size: clamp(38px, 3.7vw, 50px); font-weight: 600; line-height: 1; letter-spacing: -0.05em; }
+#kg .kg-pr-name { font-family: var(--font-display); font-size: clamp(38px, 3.7vw, 50px); font-weight: 400; line-height: 1; letter-spacing: -0.05em; }
 #kg .kg-pr-kind { margin-top: 12px; font-size: 15px; font-weight: 600; }
 #kg .kg-pr-desc { margin-top: 12px; font-size: 15px; line-height: 1.55; color: var(--pr-soft); }
-#kg .kg-pr-price { margin-top: auto; padding-top: 36px; font-family: var(--font-display); font-size: clamp(27px, 2.5vw, 34px); font-weight: 600; line-height: 1.1; letter-spacing: -0.035em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+#kg .kg-pr-price { margin-top: auto; padding-top: 36px; font-family: var(--font-display); font-size: clamp(27px, 2.5vw, 34px); font-weight: 400; line-height: 1.1; letter-spacing: -0.035em; white-space: nowrap; font-variant-numeric: tabular-nums; }
 #kg .kg-pr-price small { font-size: 0.55em; font-weight: 500; letter-spacing: -0.01em; }
 #kg .kg-pr-term { margin-top: 8px; font-size: 14px; color: var(--pr-soft); }
 #kg .kg-pr-list { list-style: none; margin-top: 24px; border-top: 1px solid var(--pr-line); }
@@ -651,13 +651,13 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg :is(.kg-pr-card--steel, .kg-pr-card--dark) .kg-pr-btn { background: #FFFFFF; color: var(--color-dark-surface); }
 #kg :is(.kg-pr-card--steel, .kg-pr-card--dark) .kg-pr-btn svg { background: rgba(61, 75, 87, 0.12); }
 #kg .kg-pr-extra { display: grid; grid-template-columns: 1fr auto auto; gap: 40px; align-items: center; margin-top: 20px; padding: 28px 32px; border-radius: 28px; border: 1px solid rgba(29, 29, 31, 0.14); color: var(--color-ink); transition: background-color 0.3s var(--ease-smooth); }
-#kg .kg-pr-extra h2 { font-family: var(--font-display); font-size: 24px; font-weight: 600; line-height: 1.15; letter-spacing: -0.03em; }
+#kg .kg-pr-extra h2 { font-family: var(--font-display); font-size: 24px; font-weight: 500; line-height: 1.15; letter-spacing: -0.03em; }
 #kg .kg-pr-extra p { margin-top: 8px; max-width: 58ch; font-size: 15px; line-height: 1.55; color: var(--color-ink-muted); }
 #kg .kg-pr-extra-price b { display: block; font-size: 22px; font-weight: 600; letter-spacing: -0.03em; white-space: nowrap; }
 #kg .kg-pr-extra-price span { font-size: 14px; color: var(--color-ink-muted); }
 #kg .kg-pr-extra > svg { width: 48px; height: 48px; padding: 13px; border-radius: 50%; background: var(--color-bordeaux); color: #FFFFFF; transition: transform 0.4s var(--ease-apple); }
 #kg .kg-pr-start { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; padding: 112px 0; }
-#kg .kg-pr-start h2 { font-family: var(--font-display); font-size: clamp(32px, 4vw, 52px); font-weight: 600; line-height: 1.05; letter-spacing: -0.04em; color: var(--color-ink); text-wrap: balance; }
+#kg .kg-pr-start h2 { font-family: var(--font-display); font-size: clamp(32px, 4vw, 52px); font-weight: 400; line-height: 1.05; letter-spacing: -0.04em; color: var(--color-ink); text-wrap: balance; }
 #kg .kg-pr-start p { max-width: 36ch; font-size: clamp(20px, 2.2vw, 26px); line-height: 1.42; letter-spacing: -0.02em; color: var(--color-ink); text-wrap: pretty; }
 #kg .kg-pr-start p + p { margin-top: 20px; }
 #kg .kg-pr-start .kg-pr-btn { display: inline-flex; margin-top: 36px; }
@@ -688,7 +688,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 @keyframes kg-orIn { from { opacity: 0; transform: translateY(28px) scale(0.985); } to { opacity: 1; transform: none; } }
 #kg .kg-or-in { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; max-height: calc(100dvh - 34px); padding: 32px; overflow-y: auto; overscroll-behavior: contain; }
 #kg .kg-or-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; grid-column: 1 / -1; }
-#kg .kg-or-head h2 { font-family: var(--font-display); font-size: 36px; font-weight: 600; line-height: 1.05; letter-spacing: -0.045em; }
+#kg .kg-or-head h2 { font-family: var(--font-display); font-size: 36px; font-weight: 400; line-height: 1.05; letter-spacing: -0.045em; }
 #kg .kg-or-x { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.5); border: 1px solid rgba(255, 255, 255, 0.7); color: var(--color-dark-surface); }
 #kg .kg-or-form { display: flex; flex-direction: column; gap: 20px; }
 #kg .kg-or-set { min-width: 0; border: 0; }
