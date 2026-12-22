@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ginterio: кейс Карины Гришай</title>
-  <meta name="description" content="Комплексная маркетинговая стратегия. Расширила дилерскую базу в B2B-сегменте с привлечением новых партнеров и масштабированием компании">
+  <meta name="description" content="Комплексная маркетинговая стратегия. Увеличила розничные продажи на 15%, расширила дилерскую базу на 10% и вывела компанию на 2 новые площадки">
   <link rel="preload" href="fonts/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:title" content="Ginterio: кейс Карины Гришай">
-  <meta property="og:description" content="Комплексная маркетинговая стратегия. Расширила дилерскую базу в B2B-сегменте с привлечением новых партнеров и масштабированием компании">
+  <meta property="og:description" content="Комплексная маркетинговая стратегия. Увеличила розничные продажи на 15%, расширила дилерскую базу на 10% и вывела компанию на 2 новые площадки">
   <meta property="og:url" content="https://antonioavanzato.github.io/karina/ginterio.html">
   <meta property="og:image" content="https://antonioavanzato.github.io/karina/images/og-1200x630.jpg">
   <meta property="og:image:width" content="1200">
@@ -244,6 +244,9 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-in-back { display: inline-flex; align-items: center; gap: 10px; padding: 10px 0; margin-bottom: 14px; font-size: 16px; font-weight: 500; color: #C3CDD4; transition: color 0.3s var(--ease-smooth); }
 #kg .kg-in-back svg { transition: transform 0.4s var(--ease-apple); }
 #kg .kg-in-back:focus-visible { outline: 2px solid #A9BCC8; outline-offset: 4px; border-radius: 4px; }
+#kg .kg-in-stat dd { font-family: var(--font-display); font-size: clamp(34px, 3.2vw, 50px); line-height: 1; letter-spacing: -0.045em; color: #FFFFFF; }
+#kg .kg-in-stat dt { margin-top: 8px; font-size: 15px; color: #AEBBC4; }
+#kg .kg-in-stat > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
 /* Полосы */
 #kg .kg-in-band { padding: var(--hm-air) 0; background: var(--color-bg); color: var(--color-ink); }
 #kg .kg-in-band--steel { background: #EEF1F3; }
@@ -297,6 +300,19 @@ body.kg-on .floating-button.-top { display: none !important; }
 /* Телефон: лёгкое затемнение под логотипом */
 @media (max-width: 1024px) {
   #kg .kg-in-hero:not(.kg-in-hero--work)::after { content: ""; position: absolute; inset: 0 0 auto; z-index: 1; height: 150px; pointer-events: none; background: linear-gradient(180deg, rgba(13, 17, 21, 0.62), transparent); }
+}
+/* Кейс: главная цифра, старт и задача, цифры результата */
+#kg .kg-in-stat { margin-top: 36px; }
+#kg .kg-in-stat > div, #kg .kg-in-nums > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+#kg .kg-in-stat dd, #kg .kg-in-nums dd { font-family: var(--font-display); font-size: clamp(34px, 3.2vw, 50px); line-height: 1; letter-spacing: -0.045em; white-space: nowrap; color: #FFFFFF; }
+#kg .kg-in-stat dt, #kg .kg-in-nums dt { margin-top: 10px; font-size: 15px; line-height: 1.4; color: #AEBBC4; }
+#kg .kg-in-two + .kg-in-two { margin-top: clamp(56px, 5.5vw, 88px); }
+#kg .kg-in-nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 36px 32px; margin-bottom: clamp(40px, 4vw, 64px); }
+#kg .kg-in-nums:has(> :nth-child(4)) { grid-template-columns: 1fr 1fr; }
+#kg .kg-nw { white-space: nowrap; }
+@media (max-width: 768px) {
+  #kg .kg-in-nums { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
+  #kg .kg-in-nums dd { font-size: 32px; }
 }
 </style>
 
@@ -407,6 +423,7 @@ body.kg-on .floating-button.-top { display: none !important; }
             <h1 class="kg-hm-title kg-anim-reveal kg-anim-delay-1">Ginterio</h1>
             <div class="kg-hm-body">
               <p class="kg-hm-bio kg-anim-reveal kg-anim-delay-2">Комплексная маркетинговая стратегия</p>
+              <dl class="kg-in-stat kg-anim-reveal kg-anim-delay-3"><div><dt>рост розничных продаж</dt><dd>+15%</dd></div></dl>
             </div>
           </div>
         </div>
@@ -415,13 +432,14 @@ body.kg-on .floating-button.-top { display: none !important; }
 
     <section class="kg-in-band">
       <div class="kg-container">
-        <div class="kg-in-two"><div class="kg-lg kg-in-logo" style="background:#1C1C1C"><img src="images/cases/ginterio-logo.webp" alt="Логотип Ginterio" width="875" height="190" decoding="async"></div><dl class="kg-in-lines kg-in-facts"><div><dt>Клиент</dt><dd>Ginterio</dd></div><div><dt>О клиенте</dt><dd>Производство интерьерных перегородок</dd></div><div><dt>Моя работа</dt><dd>Комплексная маркетинговая стратегия</dd></div></dl></div>
+        <div class="kg-in-two"><div class="kg-lg kg-in-logo" style="background:#1C1C1C"><img src="images/cases/ginterio-logo.webp" alt="Логотип Ginterio" width="875" height="190" decoding="async"></div><dl class="kg-in-lines kg-in-facts"><div><dt>Клиент</dt><dd>Ginterio</dd></div><div><dt>О клиенте</dt><dd>Производство интерьерных перегородок</dd></div><div><dt>Моя работа</dt><dd>Комплексная маркетинговая стратегия</dd></div><div><dt>Период</dt><dd>Май – июнь 2026, разовый проект</dd></div></dl></div>
       </div>
     </section>
 
     <section class="kg-in-band kg-in-band--steel">
       <div class="kg-container">
-        <div class="kg-in-two"><h2 class="kg-hm-h2">Какая задача стояла передо мной?</h2><p class="kg-in-text">Разработать комплексную маркетинговую стратегию на основе анализа рынка, целевой аудитории и конкурентов, определить позиционирование бренда, выстроить систему контентного продвижения и удержания клиентов, а также сформировать бюджет на маркетинговые инструменты для достижения бизнес-целей</p></div>
+        <div class="kg-in-two"><h2 class="kg-hm-h2">Что было на&nbsp;старте</h2><p class="kg-in-text">Бренд существует около 20 лет. Раньше продажи приносили дизайнеры и&nbsp;партнёрства, самостоятельной отстройки на&nbsp;рынке не&nbsp;было</p></div>
+        <div class="kg-in-two"><h2 class="kg-hm-h2">Какая задача стояла передо мной?</h2><p class="kg-in-text">Разработать позиционирование и&nbsp;УТП, увеличить розничные продажи, расширить дилерскую сеть в&nbsp;<span class="kg-nw">B2B-сегменте</span> и&nbsp;подготовить компанию к&nbsp;выходу на&nbsp;новые площадки</p></div>
       </div>
     </section>
 
@@ -439,7 +457,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 
     <section class="kg-in-band kg-in-band--dark">
       <div class="kg-container">
-        <div class="kg-in-two"><h2 class="kg-hm-h2">Результаты стратегии</h2><div><ul class="kg-in-lines"><li>Разработала позиционирование и УТП для формирования конкурентных преимуществ</li><li>Увеличила розничные продажи через внедрение стратегии</li><li>Расширила дилерскую базу в B2B-сегменте с привлечением новых партнеров и масштабированием компании</li><li>Вывела компанию на новые площадки</li></ul></div></div>
+        <div class="kg-in-two"><h2 class="kg-hm-h2">Результат</h2><div><dl class="kg-in-nums"><div><dt>розничные продажи</dt><dd>+15%</dd></div><div><dt>дилерская база в&nbsp;<span class="kg-nw">B2B-сегменте</span></dt><dd>+10%</dd></div><div><dt>новые площадки</dt><dd>2</dd></div></dl><ul class="kg-in-lines"><li>Провела анализ рынка, аудитории и&nbsp;конкурентов</li><li>Разработала позиционирование и&nbsp;УТП</li><li>Расширила дилерскую базу за&nbsp;счёт новых партнёров</li><li>Подготовила визуальную концепцию</li></ul></div></div>
       </div>
     </section>
 

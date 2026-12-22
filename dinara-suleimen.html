@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Динара Сулейменова: кейс Карины Гришай</title>
-  <meta name="description" content="Комплексная маркетинговая стратегия для личного бренда @dinara_suleimen_. Развить узнаваемый личный бренд предпринимателя и специалиста по инвестициям на рынках России и Казахстана.">
+  <meta name="description" content="Комплексная маркетинговая стратегия на рынок Казахстана и России. Разработала стратегию развития личного бренда с потенциалом роста охватов на 30–40%">
   <link rel="preload" href="fonts/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:title" content="Динара Сулейменова: кейс Карины Гришай">
-  <meta property="og:description" content="Комплексная маркетинговая стратегия для личного бренда @dinara_suleimen_. Развить узнаваемый личный бренд предпринимателя и специалиста по инвестициям на рынках России и Казахстана.">
+  <meta property="og:description" content="Комплексная маркетинговая стратегия на рынок Казахстана и России. Разработала стратегию развития личного бренда с потенциалом роста охватов на 30–40%">
   <meta property="og:url" content="https://antonioavanzato.github.io/karina/dinara-suleimen.html">
   <meta property="og:image" content="https://antonioavanzato.github.io/karina/images/og-1200x630.jpg">
   <meta property="og:image:width" content="1200">
@@ -239,9 +239,11 @@ body.kg-on .floating-button.-top { display: none !important; }
 /* Полосы */
 #kg .kg-in-band { padding: var(--hm-air) 0; background: var(--color-bg); color: var(--color-ink); }
 #kg .kg-in-band--steel { background: #EEF1F3; }
+#kg .kg-in-band--dark { background: #0C1014; color: #FFFFFF; }
 #kg .kg-in-two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.32fr); gap: 72px; }
 #kg .kg-in-lines { list-style: none; }
 #kg .kg-in-lines > * { border-top: 1px solid rgba(20, 25, 30, 0.14); }
+#kg .kg-in-band--dark .kg-in-lines > * { border-top-color: rgba(255, 255, 255, 0.16); }
 #kg .kg-in-text { max-width: 46ch; font-size: clamp(18px, 1.5vw, 22px); line-height: 1.5; letter-spacing: -0.015em; text-wrap: pretty; }
 #kg .kg-in-lines > li { padding: 20px 0; font-size: clamp(16px, 1.2vw, 18px); line-height: 1.45; }
 #kg .kg-in-text + .kg-in-lines { margin-top: 36px; }
@@ -289,6 +291,17 @@ body.kg-on .floating-button.-top { display: none !important; }
 /* Телефон: лёгкое затемнение под логотипом */
 @media (max-width: 1024px) {
   #kg .kg-in-hero:not(.kg-in-hero--work)::after { content: ""; position: absolute; inset: 0 0 auto; z-index: 1; height: 150px; pointer-events: none; background: linear-gradient(180deg, rgba(13, 17, 21, 0.62), transparent); }
+}
+/* Кейс: главная цифра, старт и задача, цифры результата */
+#kg .kg-in-nums > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+#kg .kg-in-nums dd { font-family: var(--font-display); font-size: clamp(34px, 3.2vw, 50px); line-height: 1; letter-spacing: -0.045em; white-space: nowrap; color: #FFFFFF; }
+#kg .kg-in-nums dt { margin-top: 10px; font-size: 15px; line-height: 1.4; color: #AEBBC4; }
+#kg .kg-in-two + .kg-in-two { margin-top: clamp(56px, 5.5vw, 88px); }
+#kg .kg-in-nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 36px 32px; margin-bottom: clamp(40px, 4vw, 64px); }
+#kg .kg-in-nums:has(> :nth-child(4)) { grid-template-columns: 1fr 1fr; }
+@media (max-width: 768px) {
+  #kg .kg-in-nums { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
+  #kg .kg-in-nums dd { font-size: 32px; }
 }
 </style>
 
@@ -397,7 +410,7 @@ body.kg-on .floating-button.-top { display: none !important; }
             <a href="cases.html" class="kg-in-back kg-anim-reveal"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13 8H3M3 8L7 4M3 8L7 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Все кейсы</span></a>
             <h1 class="kg-hm-title kg-anim-reveal kg-anim-delay-1">Динара Сулейменова</h1>
             <div class="kg-hm-body">
-              <p class="kg-hm-bio kg-anim-reveal kg-anim-delay-2">Комплексная маркетинговая стратегия для личного бренда @dinara_suleimen_</p>
+              <p class="kg-hm-bio kg-anim-reveal kg-anim-delay-2">Комплексная маркетинговая стратегия на&nbsp;рынок Казахстана и&nbsp;России</p>
             </div>
           </div>
           <div class="kg-in-work kg-in-work--wide kg-anim-reveal kg-anim-delay-2"><img src="images/cases/dinara-cover.webp" width="1000" height="612" alt="Динара: вторая опора, контент-стратегия" decoding="async"></div>
@@ -407,13 +420,14 @@ body.kg-on .floating-button.-top { display: none !important; }
 
     <section class="kg-in-band">
       <div class="kg-container">
-        <div class="kg-in-two"><div class="kg-lg kg-in-logo kg-lg--fill"><img src="images/cases/dinara-logo.webp" alt="Логотип Динара Сулейменова" width="1000" height="602" decoding="async" loading="lazy"></div><dl class="kg-in-lines kg-in-facts"><div><dt>Клиент</dt><dd>Динара Сулейменова</dd></div><div><dt>О клиенте</dt><dd>Личный бренд Динары про финансы</dd></div><div><dt>Моя работа</dt><dd>Комплексная маркетинговая стратегия для личного бренда @dinara_suleimen_</dd></div></dl></div>
+        <div class="kg-in-two"><div class="kg-lg kg-in-logo kg-lg--fill"><img src="images/cases/dinara-logo.webp" alt="Логотип Динара Сулейменова" width="1000" height="602" decoding="async" loading="lazy"></div><dl class="kg-in-lines kg-in-facts"><div><dt>Клиент</dt><dd>Динара Сулейменова</dd></div><div><dt>О клиенте</dt><dd>Личный бренд предпринимателя и&nbsp;специалиста по&nbsp;инвестициям, @dinara_suleimen_</dd></div><div><dt>Моя работа</dt><dd>Комплексная маркетинговая стратегия на&nbsp;рынок Казахстана и&nbsp;России</dd></div><div><dt>Период</dt><dd>Октябрь – ноябрь 2026, разовый проект</dd></div></dl></div>
       </div>
     </section>
 
     <section class="kg-in-band kg-in-band--steel">
       <div class="kg-container">
-        <div class="kg-in-two"><h2 class="kg-hm-h2">Какая задача стояла передо мной?</h2><p class="kg-in-text">Развить узнаваемый личный бренд предпринимателя и специалиста по инвестициям на рынках России и Казахстана. Привлечь платежеспособную аудиторию, сформировать доверие к экспертности Динары и выстроить систему привлечения клиентов и монетизации через контент-маркетинг, автоворонки и продуктовую экосистему</p></div>
+        <div class="kg-in-two"><h2 class="kg-hm-h2">Что было на&nbsp;старте</h2><p class="kg-in-text">Личный бренд нуждался в&nbsp;системном развитии и&nbsp;устойчивом привлечении клиентов</p></div>
+        <div class="kg-in-two"><h2 class="kg-hm-h2">Какая задача стояла передо мной?</h2><p class="kg-in-text">Развить узнаваемый личный бренд предпринимателя и&nbsp;специалиста по&nbsp;инвестициям в&nbsp;России и&nbsp;Казахстане, привлечь платежеспособную аудиторию, сформировать доверие к&nbsp;экспертности и&nbsp;выстроить систему привлечения клиентов и&nbsp;монетизации через контент-маркетинг, автоворонки и&nbsp;продуктовую экосистему</p></div>
       </div>
     </section>
 
@@ -429,7 +443,13 @@ body.kg-on .floating-button.-top { display: none !important; }
       </div>
     </section>
 
-    <section class="kg-in-band kg-in-band--steel">
+    <section class="kg-in-band kg-in-band--dark">
+      <div class="kg-container">
+        <div class="kg-in-two"><h2 class="kg-hm-h2">Результаты и потенциал стратегии</h2><div><dl class="kg-in-nums"><div><dt>потенциальный рост охватов</dt><dd>+30–40%</dd></div><div><dt>потенциальный рост входящих обращений</dt><dd>+15–20%</dd></div></dl><ul class="kg-in-lines"><li>Разработала стратегию развития личного бренда</li><li>Сформировала систему привлечения и&nbsp;прогрева аудитории через контент-маркетинг, автоворонки и&nbsp;продуктовую экосистему</li></ul></div></div>
+      </div>
+    </section>
+
+    <section class="kg-in-band">
       <div class="kg-container">
         <a href="natura.html" class="kg-in-next"><span><small>Следующий кейс</small><span class="kg-hm-h2">Natura</span></span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
       </div>
