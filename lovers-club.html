@@ -29,7 +29,7 @@
 @font-face { font-family: "KG Inter"; font-style: normal; font-display: swap; font-weight: 100 900; src: url("fonts/inter-latin-wght-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD, U+20BD; }
 /* Защита от темы wfolio: шрифты, цвета и отступы темы внутрь блока не попадают */
 html:has(#kg) { scroll-behavior: smooth; }
-html:has(#kg), body:has(#kg) { background: #161C22 !important; }
+html:has(#kg), body:has(#kg) { background: #412C1F !important; }
 /* Штатные шапка, меню и подвал wfolio скрыты; cookie-окно лежит вне .page-wrapper и остаётся */
 body:has(#kg) :is(.page-header, .menu.js-menu, .page-footer), body.kg-on .page-wrapper { display: none !important; }
 body.kg-on { min-width: 0 !important; margin: 0 !important; padding: 0 !important; }
@@ -141,6 +141,17 @@ body.kg-on .floating-button.-top { display: none !important; }
 @media (max-width: 768px) {
   #kg .kg-lg { border-radius: 22px; }
 }
+#kg .kg-cs-sheets { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; align-items: start; margin-top: 44px; }
+#kg .kg-cs-sheets img { display: block; width: 100%; height: auto; border-radius: clamp(20px, 2vw, 30px); }
+#kg .kg-cs-credit { margin-top: 18px; font-size: 14px; color: var(--color-ink-muted); }
+@media (max-width: 1024px) {
+  #kg .kg-cs-sheets { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  #kg .kg-cs-sheets { display: flex; gap: 12px; margin: 28px -18px 0; padding: 0 18px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 18px; scrollbar-width: none; }
+  #kg .kg-cs-sheets::-webkit-scrollbar { display: none; }
+  #kg .kg-cs-sheets img { flex: 0 0 78%; width: 78%; scroll-snap-align: start; }
+}
 #kg .kg-btn-primary { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 10px; padding: 14px 28px; background: linear-gradient(180deg, #46565F 0%, #3D4B57 100%); color: #FFFFFF; border-radius: 9999px; font-size: 15px; font-weight: 500; letter-spacing: -0.01em; box-shadow: 0 8px 24px rgba(61, 75, 87, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.2); transition: transform 0.3s var(--ease-apple), box-shadow 0.3s var(--ease-smooth), filter 0.25s var(--ease-smooth); }
 #kg .kg-btn-primary::after { content: ""; position: absolute; top: 0; left: -120%; width: 60%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent); transform: skewX(-20deg); transition: left 0.65s var(--ease-apple); }
 #kg .kg-btn-primary:hover::after { left: 140%; }
@@ -161,25 +172,31 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg { --hm-air: clamp(112px, 10.5vw, 168px); }
 #kg .kg-hm-hero { padding: 116px 0 var(--hm-air); background: var(--color-bg); }
 #kg .kg-hm-top { display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 72px; }
+#kg .kg-hm-photo { grid-column: 2; grid-row: 1 / 3; align-self: start; border: 0; border-radius: 36px; box-shadow: none; }
+#kg .kg-hm-photo::after { display: none; }
 #kg .kg-hm-title { font-family: var(--font-display); font-size: clamp(40px, 4.2vw, 68px); font-weight: 400; line-height: 1; letter-spacing: -0.05em; color: var(--color-ink); text-wrap: balance; }
 #kg .kg-hm-body { align-self: end; padding-top: 48px; }
 #kg .kg-hm-bio { max-width: 34em; font-size: 17.5px; line-height: 1.55; letter-spacing: -0.012em; color: var(--color-ink-muted); text-wrap: pretty; }
+#kg .kg-hm-sec { display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); column-gap: 72px; align-items: end; margin-bottom: clamp(56px, 6.5vw, 96px); }
 #kg .kg-hm-h2 { font-family: var(--font-display); font-size: clamp(34px, 3.5vw, 54px); font-weight: 400; line-height: 0.98; letter-spacing: -0.055em; color: inherit; text-wrap: balance; }
 #kg .kg-site-footer { padding: var(--hm-air) 0 44px; background: #0C1014; border-top: 0; }
 #kg .kg-footer-top { padding-bottom: clamp(88px, 9vw, 136px); }
 #kg .kg-footer-cta-title { max-width: 9ch; font-size: clamp(40px, 4.6vw, 72px); line-height: 0.95; letter-spacing: -0.06em; }
 #kg .kg-footer-bottom { border-top: 0; }
 @media (max-width: 1024px) {
-  #kg .kg-hm-top { grid-template-columns: 1fr; }
+  #kg .kg-hm-top, #kg .kg-hm-sec { grid-template-columns: 1fr; }
   #kg .kg-hm-top { grid-template-rows: none; row-gap: 40px; }
   #kg .kg-hm-title { font-size: clamp(40px, 6.4vw, 58px); }
+  #kg .kg-hm-photo { grid-column: 1; grid-row: 2; justify-self: stretch; max-width: none; margin: 0; aspect-ratio: 1 / 1; max-height: none; }
   #kg .kg-hm-body { padding-top: 0; }
+  #kg .kg-hm-sec { row-gap: 28px; }
 }
 @media (max-width: 768px) {
   #kg { --hm-air: 92px; }
   #kg .kg-hm-hero { padding-top: 92px; }
   #kg .kg-hm-top { row-gap: 30px; }
   #kg .kg-hm-title { font-size: clamp(31px, 9vw, 40px); }
+  #kg .kg-hm-photo { aspect-ratio: 4 / 5; border-radius: 28px; }
   #kg .kg-hm-bio { font-size: 17px; }
   #kg .kg-footer-cta-title { font-size: 36px; }
   #kg .kg-footer-top { gap: 44px; }
@@ -190,6 +207,9 @@ body.kg-on .floating-button.-top { display: none !important; }
   #kg .kg-container, #kg .kg-header-inner { max-width: calc(var(--kg-wide) + 2 * var(--kg-gutter)); padding-left: var(--kg-gutter); padding-right: var(--kg-gutter); }
   #kg .kg-menu-trigger { right: max(var(--kg-gutter), calc((100vw - var(--kg-wide)) / 2)); }
 }
+@media (min-width: 1025px) {
+  #kg .kg-hm-photo { max-height: max(560px, calc(100svh - 148px)); }
+}
 /* Кнопки без градиента и тяжёлой тени */
 #kg .kg-btn-primary { background: var(--color-bordeaux-deep); box-shadow: none; font-weight: 500; }
 #kg .kg-btn-primary::after { display: none; }
@@ -199,6 +219,11 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-hm-hero::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0.35; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E"); mix-blend-mode: soft-light; }
 #kg .kg-hm-hero > .kg-container { position: relative; z-index: 2; }
 #kg .kg-hm-top { display: block; }
+#kg .kg-hm-photo { position: absolute; top: 0; right: 0; bottom: 0; z-index: 0; width: 66%; height: 100%; max-width: none; max-height: none; margin: 0; aspect-ratio: auto; border-radius: 0; background: none; -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.08) 9%, rgba(0, 0, 0, 0.35) 20%, rgba(0, 0, 0, 0.78) 33%, #000 46%); mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.08) 9%, rgba(0, 0, 0, 0.35) 20%, rgba(0, 0, 0, 0.78) 33%, #000 46%); }
+#kg .kg-hm-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; filter: none; }
+#kg .kg-hm-photo:hover img { transform: none; }
+#kg .kg-hm-photo.kg-anim-reveal { animation: kg-heroPhoto 2.2s var(--ease-apple) both; }
+@keyframes kg-heroPhoto { from { opacity: 0; transform: scale(1.045); } to { opacity: 1; transform: none; } }
 #kg .kg-hm-title { max-width: 11em; color: #FFFFFF; line-height: 1.06; letter-spacing: -0.042em; }
 #kg .kg-hm-body { padding-top: 32px; }
 #kg .kg-hm-bio { max-width: 31em; color: #C3CDD4; }
@@ -208,11 +233,14 @@ body.kg-on .floating-button.-top { display: none !important; }
 @media (max-width: 1024px) {
   #kg .kg-hm-hero { display: block; min-height: 0; padding: 0 0 64px; }
   #kg .kg-hm-hero > .kg-container { padding-top: min(108vw, 58svh); }
+  #kg .kg-hm-photo { left: 0; bottom: auto; width: 100%; height: min(128vw, 70svh); -webkit-mask-image: linear-gradient(180deg, #000 58%, rgba(0, 0, 0, 0.55) 76%, rgba(0, 0, 0, 0.14) 91%, transparent 100%); mask-image: linear-gradient(180deg, #000 58%, rgba(0, 0, 0, 0.55) 76%, rgba(0, 0, 0, 0.14) 91%, transparent 100%); }
+  #kg .kg-hm-photo img { object-position: 50% 12%; }
   #kg .kg-hm-body { padding-top: 22px; }
   #kg .kg-hm-bio { font-size: 16px; }
 }
 /* ===== Внутренние страницы: тот же язык, что на главной ===== */
 #kg .kg-hm-hero.kg-in-hero { min-height: max(600px, 84svh); }
+#kg .kg-in-hero .kg-hm-photo img { object-position: var(--pos, 50% 20%); }
 #kg .kg-in-hero .kg-container { width: 100%; }
 #kg .kg-in-hero .kg-hm-title { max-width: 12em; }
 #kg .kg-in-hero .kg-hm-body { padding-top: 26px; }
@@ -222,11 +250,6 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-in-stat dd { font-family: var(--font-display); font-size: clamp(34px, 3.2vw, 50px); line-height: 1; letter-spacing: -0.045em; color: #FFFFFF; }
 #kg .kg-in-stat dt { margin-top: 8px; font-size: 15px; color: #AEBBC4; }
 #kg .kg-in-stat > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
-/* Первый экран с работой клиента справа */
-#kg .kg-in-hero--work { background: radial-gradient(ellipse 70% 90% at 82% 30%, #33434E, transparent 72%), #0D1115; }
-#kg .kg-in-hero--work .kg-hm-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: none; gap: 72px; align-items: end; }
-#kg .kg-in-work { justify-self: end; width: 100%; max-width: min(100%, 66svh); }
-#kg .kg-in-work img { display: block; width: 100%; height: auto; border-radius: 32px; }
 /* Полосы */
 #kg .kg-in-band { padding: var(--hm-air) 0; background: var(--color-bg); color: var(--color-ink); }
 #kg .kg-in-band--steel { background: #EEF1F3; }
@@ -243,7 +266,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-in-facts dt { font-size: 15px; line-height: 1.6; color: var(--color-ink-muted); }
 #kg .kg-in-facts dd { font-family: var(--font-display); font-size: clamp(19px, 1.55vw, 24px); line-height: 1.3; letter-spacing: -0.025em; overflow-wrap: anywhere; }
 #kg .kg-in-logo { align-self: start; aspect-ratio: 16 / 10; border-radius: 32px; }
-#kg .kg-in-logo--line { box-shadow: inset 0 0 0 1px rgba(20, 25, 30, 0.12); }
+#kg .kg-cs-sheets { margin-top: 0; }
 /* Следующий кейс */
 #kg .kg-in-next { display: flex; align-items: center; justify-content: space-between; gap: 32px; color: var(--color-ink); }
 #kg .kg-in-next small { display: block; margin-bottom: 12px; font-size: 16px; color: var(--color-ink-muted); }
@@ -265,14 +288,13 @@ body.kg-on .floating-button.-top { display: none !important; }
 @media (max-width: 1024px) {
   #kg .kg-hm-hero.kg-in-hero { min-height: 0; }
   #kg .kg-in-hero > .kg-container { padding-top: min(96vw, 52svh); }
-  #kg .kg-in-hero--work > .kg-container { padding-top: 104px; }
-  #kg .kg-in-hero--work .kg-hm-top { grid-template-columns: 1fr; gap: 40px; }
-  #kg .kg-in-work { justify-self: start; max-width: 560px; }
+  #kg .kg-in-hero .kg-hm-photo { height: min(112vw, 62svh); }
+  #kg .kg-in-hero .kg-hm-photo img { object-position: var(--pos-m, 50% 12%); }
   #kg .kg-in-two { grid-template-columns: 1fr; gap: 40px; }
   #kg .kg-in-logo { width: 100%; max-width: 460px; }
 }
 @media (max-width: 768px) {
-  #kg .kg-in-work img, #kg .kg-in-logo { border-radius: 28px; }
+  #kg .kg-in-logo { border-radius: 28px; }
   #kg .kg-in-facts > div { grid-template-columns: 1fr; gap: 4px; padding: 18px 0; }
   #kg .kg-in-next svg { width: 48px; height: 48px; padding: 14px; }
   #kg .kg-footer-top { flex-direction: column; align-items: flex-start; }
@@ -290,10 +312,16 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-in-two + .kg-in-two { margin-top: clamp(56px, 5.5vw, 88px); }
 #kg .kg-in-nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 36px 32px; margin-bottom: clamp(40px, 4vw, 64px); }
 #kg .kg-in-nums:has(> :nth-child(4)) { grid-template-columns: 1fr 1fr; }
-#kg .kg-nw { white-space: nowrap; }
 @media (max-width: 768px) {
   #kg .kg-in-nums { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
   #kg .kg-in-nums dd { font-size: 32px; }
+}
+/* Лента соцсетей */
+#kg .kg-in-feed { display: block; width: 100%; max-width: 640px; height: auto; border-radius: 32px; }
+#kg .kg-in-logo--line { box-shadow: inset 0 0 0 1px rgba(20, 25, 30, 0.12); }
+#kg .kg-nw { white-space: nowrap; }
+@media (max-width: 768px) {
+  #kg .kg-in-feed { border-radius: 28px; }
 }
 </style>
 
@@ -395,7 +423,8 @@ body.kg-on .floating-button.-top { display: none !important; }
   </aside>
 
       <main>
-    <section class="kg-hm-hero kg-in-hero kg-in-hero--work">
+    <section class="kg-hm-hero kg-in-hero" style="--pos: 50% 12%; --pos-m: 50% 0%">
+      <div class="kg-portrait-card kg-hm-photo kg-anim-reveal kg-anim-delay-2"><img src="images/cases/lovers-hero.webp" width="1350" height="1800" alt="Рубашка и футболка Lovers Club" decoding="async"></div>
       <div class="kg-container">
         <div class="kg-hm-top">
           <div>
@@ -406,7 +435,6 @@ body.kg-on .floating-button.-top { display: none !important; }
               <dl class="kg-in-stat kg-anim-reveal kg-anim-delay-3"><div><dt>рост органических охватов</dt><dd>+30%</dd></div></dl>
             </div>
           </div>
-          <div class="kg-in-work kg-anim-reveal kg-anim-delay-2"><img src="images/cases/lovers-grid.webp" width="1100" height="1095" alt="Лента Lovers Club в соцсетях" decoding="async"></div>
         </div>
       </div>
     </section>
@@ -421,6 +449,24 @@ body.kg-on .floating-button.-top { display: none !important; }
       <div class="kg-container">
         <div class="kg-in-two"><h2 class="kg-hm-h2">Что было на&nbsp;старте</h2><p class="kg-in-text">После ухода партнёра бренду потребовалось выйти на&nbsp;новый уровень позиционирования и&nbsp;рассказать о&nbsp;производстве <span class="kg-nw">B2B-аудитории</span></p></div>
         <div class="kg-in-two"><h2 class="kg-hm-h2">Какая задача стояла передо мной?</h2><p class="kg-in-text">Усилить коммуникацию направления производства одежды не&nbsp;только для розничных покупателей, но и&nbsp;для <span class="kg-nw">B2B-сегмента</span></p></div>
+      </div>
+    </section>
+
+    <section class="kg-in-band">
+      <div class="kg-container">
+        <div class="kg-hm-sec"><h2 class="kg-hm-h2">Бренд в&nbsp;кадре</h2></div>
+        <div class="kg-cs-sheets">
+          <img src="images/cases/lovers-photo-1.webp" alt="Лонгслив Lovers с принтом на спине" width="900" height="1200" decoding="async" loading="lazy">
+          <img src="images/cases/lovers-photo-2.webp" alt="Пара в одежде Lovers на дороге в горах" width="900" height="1200" decoding="async" loading="lazy">
+          <img src="images/cases/lovers-photo-3.webp" alt="Футболка и свитшот Lovers Club" width="900" height="1200" decoding="async" loading="lazy">
+          <img src="images/cases/lovers-photo-4.webp" alt="Жилет и худи Lovers Club" width="900" height="1200" decoding="async" loading="lazy">
+        </div><p class="kg-cs-credit">Фото: loversbrand.ru</p>
+      </div>
+    </section>
+
+    <section class="kg-in-band kg-in-band--steel">
+      <div class="kg-container">
+        <div class="kg-in-two"><h2 class="kg-hm-h2">Лента в&nbsp;соцсетях</h2><img class="kg-in-feed" src="images/cases/lovers-grid.webp" width="1100" height="1095" alt="Лента Lovers Club в соцсетях" decoding="async" loading="lazy"></div>
       </div>
     </section>
 

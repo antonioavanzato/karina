@@ -29,7 +29,7 @@
 @font-face { font-family: "KG Inter"; font-style: normal; font-display: swap; font-weight: 100 900; src: url("fonts/inter-latin-wght-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD, U+20BD; }
 /* Защита от темы wfolio: шрифты, цвета и отступы темы внутрь блока не попадают */
 html:has(#kg) { scroll-behavior: smooth; }
-html:has(#kg), body:has(#kg) { background: #3C3F41 !important; }
+html:has(#kg), body:has(#kg) { background: #2F302F !important; }
 /* Штатные шапка, меню и подвал wfolio скрыты; cookie-окно лежит вне .page-wrapper и остаётся */
 body:has(#kg) :is(.page-header, .menu.js-menu, .page-footer), body.kg-on .page-wrapper { display: none !important; }
 body.kg-on { min-width: 0 !important; margin: 0 !important; padding: 0 !important; }
@@ -309,6 +309,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-in-two + .kg-in-two { margin-top: clamp(56px, 5.5vw, 88px); }
 #kg .kg-in-nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 36px 32px; margin-bottom: clamp(40px, 4vw, 64px); }
 #kg .kg-in-nums:has(> :nth-child(4)) { grid-template-columns: 1fr 1fr; }
+#kg .kg-cs-credit { margin-top: 18px; font-size: 14px; color: var(--color-ink-muted); }
 #kg .kg-nw { white-space: nowrap; }
 @media (max-width: 768px) {
   #kg .kg-in-nums { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
@@ -414,8 +415,8 @@ body.kg-on .floating-button.-top { display: none !important; }
   </aside>
 
       <main>
-    <section class="kg-hm-hero kg-in-hero" style="--pos: 50% 40%; --pos-m: 50% 40%">
-      <div class="kg-portrait-card kg-hm-photo kg-anim-reveal kg-anim-delay-2"><img src="images/cases/ginterio-photo.webp" width="1000" height="1232" alt="Производство Ginterio" decoding="async"></div>
+    <section class="kg-hm-hero kg-in-hero" style="--pos: 30% 50%; --pos-m: 12% 50%">
+      <div class="kg-portrait-card kg-hm-photo kg-anim-reveal kg-anim-delay-2"><img src="images/cases/ginterio-hero.webp" width="1500" height="1228" alt="Гостиная с чёрной арочной перегородкой Ginterio" decoding="async"></div>
       <div class="kg-container">
         <div class="kg-hm-top">
           <div>
@@ -444,6 +445,18 @@ body.kg-on .floating-button.-top { display: none !important; }
     </section>
 
     <section class="kg-in-band">
+      <div class="kg-container">
+        <div class="kg-hm-sec"><h2 class="kg-hm-h2">Бренд в&nbsp;кадре</h2></div>
+        <div class="kg-cs-sheets">
+          <img src="images/cases/ginterio-photo-1.webp" alt="Распашная перегородка Ginterio с рифлёным стеклом" width="900" height="1200" decoding="async" loading="lazy">
+          <img src="images/cases/ginterio-photo-2.webp" alt="Раздвижная перегородка Ginterio с матовым стеклом" width="900" height="1200" decoding="async" loading="lazy">
+          <img src="images/cases/ginterio-photo-3.webp" alt="Белая стеклянная перегородка Ginterio в спальне" width="900" height="1200" decoding="async" loading="lazy">
+          <img src="images/cases/ginterio-photo-4.webp" alt="Спальня с белой перегородкой Ginterio" width="900" height="1200" decoding="async" loading="lazy">
+        </div><p class="kg-cs-credit">Фото: ginterio.ru</p>
+      </div>
+    </section>
+
+    <section class="kg-in-band kg-in-band--steel">
       <div class="kg-container">
         <div class="kg-hm-sec"><h2 class="kg-hm-h2">Как выглядит моя стратегия</h2></div>
         <div class="kg-cs-sheets">
