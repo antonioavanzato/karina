@@ -321,7 +321,6 @@ body.kg-on .floating-button.-top { display: none !important; }
   font-size: 13px;
   color: var(--color-dark-surface);
 }
-#kg .kg-drawer-footer > span { padding: 0 12px; text-wrap: balance; }
 #kg .kg-drawer-footer-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 #kg .kg-drawer-chip {
   display: flex;
@@ -897,6 +896,11 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
 #kg .kg-hm-facts { margin-top: 0; }
 #kg .kg-hm-h2, #kg .kg-hm-fact dd, #kg .kg-footer-cta-title { letter-spacing: -0.045em; }
 #kg .kg-faq-item summary { font-weight: 500; }
+#kg .kg-faq-ask { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 32px; padding: 20px 20px 20px 28px; border-radius: 24px; background: #EEF1F3; font-size: 17px; line-height: 1.35; letter-spacing: -0.02em; color: var(--color-ink-muted); transition: background-color 0.3s var(--ease-smooth); }
+#kg .kg-faq-ask b { display: inline-block; font-weight: 500; color: var(--color-ink); }
+#kg .kg-faq-ask svg { flex-shrink: 0; width: 44px; height: 44px; padding: 12px; border-radius: 50%; background: var(--color-bordeaux); color: #FFFFFF; transition: transform 0.4s var(--ease-apple); }
+#kg .kg-faq-ask:focus-visible { outline: 2px solid #8FA5B3; outline-offset: 3px; }
+@media (hover: hover) { #kg .kg-faq-ask:hover { background: #E3E9ED; } #kg .kg-faq-ask:hover svg { transform: scale(1.1); } }
 @media (max-width: 1024px) {
   #kg .kg-hm-hero { display: block; min-height: 0; padding: 0 0 64px; }
   #kg .kg-hm-hero > .kg-container { padding-top: min(108vw, 58svh); }
@@ -914,10 +918,6 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
 #kg .kg-ab-photo img { display: block; width: 100%; height: auto; border-radius: 32px; }
 #kg .kg-ab-text p { max-width: 58ch; margin-top: 28px; font-size: 17px; line-height: 1.62; color: var(--color-ink-muted); text-wrap: pretty; }
 #kg .kg-ab-text p + p { margin-top: 18px; }
-#kg .kg-ab-nums { display: flex; flex-wrap: wrap; gap: 28px 64px; margin-top: 40px; }
-#kg .kg-ab-nums > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 8px; }
-#kg .kg-ab-nums dd { font-family: var(--font-display); font-size: clamp(32px, 2.8vw, 44px); font-weight: 400; line-height: 1; letter-spacing: -0.04em; }
-#kg .kg-ab-nums dt { max-width: 22ch; font-size: 15px; line-height: 1.4; color: var(--color-ink-muted); }
 #kg .kg-hm-facts { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 1024px) {
   #kg .kg-ab-top { grid-template-columns: 1fr; gap: 48px; }
@@ -1048,7 +1048,6 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
       </nav>
 
       <div class="kg-drawer-footer">
-        <span>Персональный маркетинг для премиальных брендов</span>
         <div class="kg-drawer-footer-links">
           <a href="mailto:karinagrishay147@gmail.com" class="kg-drawer-chip">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -1087,7 +1086,7 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
             <h1 class="kg-hm-title kg-anim-reveal kg-anim-delay-1">Карина Гришай.<br><span class="kg-accent-word">Стратегия</span> и&nbsp;рост сильных&nbsp;брендов</h1>
           </div>
           <div class="kg-hm-body">
-            <p class="kg-hm-bio kg-anim-reveal kg-anim-delay-2">Я маркетолог, эксперт в продажах и сервисе с опытом более 6 лет, совмещаю управление командами и бизнес-процессами</p>
+            <p class="kg-hm-bio kg-anim-reveal kg-anim-delay-2">Помогаю бизнесу находить точки роста, выстраивать эффективные стратегии и&nbsp;превращать маркетинг в&nbsp;инструмент развития и&nbsp;увеличения прибыли</p>
             <div class="kg-hm-actions kg-anim-reveal kg-anim-delay-3">
               <a href="contacts.html" class="kg-btn-primary"><span>Обсудить проект</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
               <a href="#directions" class="kg-hm-link">Направления</a>
@@ -1100,10 +1099,10 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
     <section class="kg-hm-proof" aria-label="Опыт в цифрах">
       <div class="kg-container">
         <dl class="kg-hm-facts">
-          <div class="kg-hm-fact"><dt>стабильный рост выручки от&nbsp;месяца к&nbsp;месяцу</dt><dd>+20%</dd></div>
-          <div class="kg-hm-fact"><dt>повышение удержания и&nbsp;повторных покупок</dt><dd>+15%</dd></div>
-          <div class="kg-hm-fact"><dt>оптимизация годового бюджета проекта</dt><dd>&gt;13&nbsp;млн</dd></div>
-          <div class="kg-hm-fact"><dt>увеличение плановых показателей</dt><dd>х2</dd></div>
+          <div class="kg-hm-fact"><dt>лет опыта</dt><dd>6+</dd></div>
+          <div class="kg-hm-fact"><dt>рост KPI</dt><dd>30%</dd></div>
+          <div class="kg-hm-fact"><dt>рост ключевых показателей</dt><dd>2×</dd></div>
+          <div class="kg-hm-fact"><dt>оптимизация маркетингового бюджета</dt><dd>13&nbsp;млн&nbsp;₽</dd></div>
         </dl>
       </div>
     </section>
@@ -1114,16 +1113,16 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
           <div class="kg-ab-photo"><img src="images/karina-about.webp" alt="Карина Гришай" width="900" height="1117" decoding="async" loading="lazy"></div>
           <div class="kg-ab-text">
             <h2 class="kg-hm-h2">Обо мне</h2>
-            <p>Меня зовут Гришай Карина, я маркетолог и&nbsp;эксперт в&nbsp;продажах с&nbsp;опытом более 6&nbsp;лет. Ключевые ниши, с&nbsp;которыми я взаимодействовала это Fashion retail, Beauty &amp; wellness, а&nbsp;также interior design в&nbsp;сегменте middle up / premium. Для меня в&nbsp;работе важно влиять на показательный результат и&nbsp;цели бизнеса с&nbsp;помощью качественного погружения. Кроме того, я умею руководить командой и&nbsp;организовывать работу: при входе в&nbsp;работу сотрудники увеличивали ключевые показатели в&nbsp;2&nbsp;раза</p>
-            <p>Связь моих навыков в маркетинге и продажах позволила мне увеличить выручку бизнесов с&nbsp;перевыполнением планов и&nbsp;оптимизацией расходов на маркетинговые инструменты</p>
-            <dl class="kg-ab-nums"><div><dt>рост показателей KPI</dt><dd>30%</dd></div></dl>
+            <p>Меня зовут Гришай Карина&nbsp;— я&nbsp;маркетолог и&nbsp;стратег по&nbsp;развитию бизнеса с&nbsp;опытом более 6&nbsp;лет. Работаю на&nbsp;стыке маркетинга и&nbsp;коммерции: анализирую текущие процессы, выявляю точки роста, разрабатываю стратегии и&nbsp;помогаю превращать их в&nbsp;конкретные бизнес-результаты</p>
+            <p>Мой опыт охватывает сферы fashion, beauty и&nbsp;wellness, интерьерный дизайн и&nbsp;другие. А&nbsp;также близко знакома с&nbsp;премиум сегментами, производственными направлениями и&nbsp;B2B-сектором</p>
+            <p>В&nbsp;работе я&nbsp;опираюсь на&nbsp;аналитику, системный подход и&nbsp;глубокое понимание бизнес-процессов. Умею выстраивать команды, управлять эффективностью и&nbsp;находить возможности для&nbsp;роста выручки при&nbsp;рациональном использовании ресурсов</p>
+            <p>Моя задача&nbsp;— не&nbsp;просто развивать маркетинг, а&nbsp;создавать условия для&nbsp;устойчивого роста бизнеса</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Block 2: Three Cases as Dossiers -->
-    <!-- Направления: пока из презентации MOSS AGENCY, заменить, когда Карина пришлет свои тексты -->
     <section class="kg-dr" id="directions">
       <div class="kg-container">
         <div class="kg-hm-sec">
@@ -1187,55 +1186,77 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
           <div class="kg-faq-list">
             <details class="kg-faq-item" open>
               <summary>
-                <span>С какими нишами вы работаете?</span>
+                <span>С&nbsp;какими нишами вы работаете?</span>
                 <span class="kg-faq-icon" aria-hidden="true">
                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
                     <path d="M6 1V11M1 6H11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
                   </svg>
                 </span>
               </summary>
-              <div class="kg-faq-answer">Ключевые ниши, с&nbsp;которыми я взаимодействовала это Fashion retail, Beauty &amp; wellness, а&nbsp;также interior design в&nbsp;сегменте middle up / premium</div>
+              <div class="kg-faq-answer">Работаю с&nbsp;бизнесом в&nbsp;сферах Fashion, Beauty &amp; Wellness, Interior Design, производстве и&nbsp;B2B. Имею опыт взаимодействия с&nbsp;компаниями middle up и&nbsp;премиального сегментов, а&nbsp;также с&nbsp;различными бизнес-моделями и&nbsp;рынками</div>
             </details>
 
             <details class="kg-faq-item">
               <summary>
-                <span>Через какое время видны первые измеримые результаты?</span>
+                <span>С&nbsp;какими задачами можно обратиться?</span>
                 <span class="kg-faq-icon" aria-hidden="true">
                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
                     <path d="M6 1V11M1 6H11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
                   </svg>
                 </span>
               </summary>
-              <div class="kg-faq-answer">
-                Первые сдвиги в стоимости лида и конверсии заметны уже через 3–4 недели после внедрения обновленных гипотез. Устойчивый рост выручки и окупаемости (ROMI) формируется на горизонте 2–3 месяцев
-              </div>
+              <div class="kg-faq-answer">Помогаю решать задачи стратегического развития бизнеса: от&nbsp;аудита и&nbsp;поиска точек роста до&nbsp;разработки маркетинговой стратегии, повышения эффективности продаж и&nbsp;управления маркетингом</div>
             </details>
 
             <details class="kg-faq-item">
               <summary>
-                <span>Можно ли заказать только стратегию без сопровождения?</span>
+                <span>Через какое время можно увидеть первые результаты?</span>
                 <span class="kg-faq-icon" aria-hidden="true">
                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
                     <path d="M6 1V11M1 6H11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
                   </svg>
                 </span>
               </summary>
-              <div class="kg-faq-answer">
-                Да, я передаю вам полноценный стратегический документ с медиапланом, позиционированием и пошаговым планом запуска, который вы сможете реализовать самостоятельно
-              </div>
+              <div class="kg-faq-answer">Сроки зависят от&nbsp;задачи и&nbsp;масштаба изменений. Первые аналитические результаты и&nbsp;рекомендации можно получить уже на&nbsp;этапе диагностики. Коммерческие показатели требуют времени на&nbsp;внедрение и&nbsp;оценку эффективности решений</div>
             </details>
 
             <details class="kg-faq-item">
               <summary>
-                <span>Как проходит старт работы над проектом?</span>
+                <span>Нужно ли иметь собственную команду маркетинга?</span>
                 <span class="kg-faq-icon" aria-hidden="true">
                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
                     <path d="M6 1V11M1 6H11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
                   </svg>
                 </span>
               </summary>
-              <div class="kg-faq-answer">Я работаю по этапам: 1) подписание документов, 2) брифинг и подготовка исследовательской части стратегии, 3) защита исследовательской части, 4) подготовка и защита креативной части, 5) корректировка стратегии, 6) начало реализации и сопровождения</div>
+              <div class="kg-faq-answer">Нет, наличие собственной команды не&nbsp;обязательно. В&nbsp;зависимости от&nbsp;задачи можно работать с&nbsp;текущими сотрудниками, внешними подрядчиками или сформировать необходимую команду</div>
             </details>
+
+            <details class="kg-faq-item">
+              <summary>
+                <span>От&nbsp;чего зависит стоимость услуг?</span>
+                <span class="kg-faq-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                    <path d="M6 1V11M1 6H11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+                  </svg>
+                </span>
+              </summary>
+              <div class="kg-faq-answer">Стоимость определяется масштабом бизнеса, сложностью задачи, объемом аналитической работы и&nbsp;необходимой глубиной погружения. После обсуждения проекта формируется индивидуальное предложение с&nbsp;этапами и&nbsp;сроками</div>
+            </details>
+
+            <details class="kg-faq-item">
+              <summary>
+                <span>С&nbsp;чего начинается сотрудничество?</span>
+                <span class="kg-faq-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                    <path d="M6 1V11M1 6H11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+                  </svg>
+                </span>
+              </summary>
+              <div class="kg-faq-answer">С&nbsp;первичного знакомства и&nbsp;обсуждения бизнес-задачи. Мы определяем текущую ситуацию, цели и&nbsp;ожидания, после чего выбираем подходящий формат работы и&nbsp;согласовываем план действий</div>
+            </details>
+
+            <a href="https://t.me/itskarinashay" target="_blank" rel="noopener noreferrer" class="kg-faq-ask"><span>Не&nbsp;нашли ответ? <b>Задать вопрос</b></span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
           </div>
         </div>
       </div>

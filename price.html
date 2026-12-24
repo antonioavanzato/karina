@@ -83,7 +83,6 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-drawer-go { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 9999px; color: var(--color-dark-surface); transition: background-color 0.3s var(--ease-smooth), color 0.3s var(--ease-smooth); }
 #kg .kg-drawer-link.kg-is-active .kg-drawer-go { background: var(--color-bordeaux); color: #FFFFFF; }
 #kg .kg-drawer-footer { display: flex; flex-direction: column; gap: 14px; font-size: 13px; color: var(--color-dark-surface); }
-#kg .kg-drawer-footer > span { padding: 0 12px; text-wrap: balance; }
 #kg .kg-drawer-footer-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 #kg .kg-drawer-chip { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; padding: 14px; border-radius: 20px; background: rgba(255, 255, 255, 0.3); border: 1px solid rgba(255, 255, 255, 0.55); font-size: 13px; font-weight: 600; letter-spacing: -0.01em; color: var(--color-dark-surface); transition: background-color 0.3s var(--ease-smooth), color 0.3s var(--ease-smooth); }
 #kg :is(.kg-drawer-brand, .kg-drawer-close, .kg-drawer-link, .kg-drawer-chip):focus-visible { outline: 2px solid var(--color-bordeaux); outline-offset: 2px; }
@@ -311,6 +310,8 @@ body.kg-on .floating-button.-top { display: none !important; }
 /* Прайс */
 #kg .kg-sv { border-top-color: rgba(20, 25, 30, 0.16); }
 #kg .kg-sv-row svg { background: #EEF1F3; }
+#kg .kg-hm-sec--stack { grid-template-columns: minmax(0, 1fr); row-gap: 28px; }
+#kg .kg-hm-sec--stack .kg-hm-sub { max-width: 58ch; }
 /* Переход с карточки главной: услуга встает под меню и мягко подсвечивается */
 #kg .kg-sv-row { position: relative; isolation: isolate; scroll-margin-top: 96px; }
 #kg .kg-sv-row:target::before { content: ""; position: absolute; inset: 8px -20px; z-index: -1; border-radius: 24px; background: #E3E9ED; animation: kg-svMark 3.2s 0.5s var(--ease-smooth) both; }
@@ -430,7 +431,6 @@ body.kg-on .floating-button.-top { display: none !important; }
       </nav>
 
       <div class="kg-drawer-footer">
-        <span>Персональный маркетинг для премиальных брендов</span>
         <div class="kg-drawer-footer-links">
           <a href="mailto:karinagrishay147@gmail.com" class="kg-drawer-chip">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -490,7 +490,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 
     <section class="kg-in-band kg-in-band--dark">
       <div class="kg-container">
-        <div class="kg-hm-sec"><h2 class="kg-hm-h2">Маркетинговая стратегия</h2><p class="kg-hm-sub">Маркетинговая стратегия помогает бизнесу определить место на рынке, сформировать устойчивое конкурентное преимущество и выстроить систему роста</p></div>
+        <div class="kg-hm-sec kg-hm-sec--stack"><h2 class="kg-hm-h2">Маркетинговая стратегия</h2><p class="kg-hm-sub">Маркетинговая стратегия помогает бизнесу определить место на рынке, сформировать устойчивое конкурентное преимущество и выстроить систему роста</p></div>
         <div class="kg-in-res"><div><h3>Результат</h3><ul class="kg-in-lines"><li>Четкое позиционирование бренда на рынке</li><li>Понимание целевой аудитории и ее потребностей</li><li>План маркетинговых активностей и каналов</li><li>Финансовая модель эффективности маркетинга</li><li>Система KPI для оценки результатов</li><li>Roadmap масштабирования бизнеса</li></ul></div><div><h3>Выгода</h3><ul class="kg-in-lines"><li>Систематизация маркетинговых решений</li><li>Оптимизация бюджета на маркетинг</li><li>Увеличение конверсии и продаж</li><li>Рост узнаваемости и доверия к бренду</li><li>Повышение удержания и лояльности клиентов</li><li>Возможность прогнозировать результаты и управлять ростом</li></ul></div></div>
       </div>
     </section>
