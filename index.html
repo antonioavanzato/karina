@@ -918,13 +918,9 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
 #kg .kg-ab-nums > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 8px; }
 #kg .kg-ab-nums dd { font-family: var(--font-display); font-size: clamp(32px, 2.8vw, 44px); font-weight: 400; line-height: 1; letter-spacing: -0.04em; }
 #kg .kg-ab-nums dt { max-width: 22ch; font-size: 15px; line-height: 1.4; color: var(--color-ink-muted); }
-#kg .kg-ab-skills { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.32fr); gap: 72px; margin-top: clamp(72px, 7vw, 112px); }
-#kg .kg-ab-skill h3 { margin-bottom: 20px; font-family: var(--font-display); font-size: clamp(24px, 1.9vw, 30px); font-weight: 400; letter-spacing: -0.035em; }
-#kg .kg-ab-skill ul { list-style: none; }
-#kg .kg-ab-skill li { padding: 14px 0; border-top: 1px solid rgba(20, 25, 30, 0.12); font-size: 16px; line-height: 1.4; }
 #kg .kg-hm-facts { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 1024px) {
-  #kg .kg-ab-top, #kg .kg-ab-skills { grid-template-columns: 1fr; gap: 48px; }
+  #kg .kg-ab-top { grid-template-columns: 1fr; gap: 48px; }
   #kg .kg-ab-photo { max-width: 460px; }
   #kg .kg-hm-facts { grid-template-columns: 1fr 1fr; }
 }
@@ -1121,10 +1117,6 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
             <p>Связь моих навыков в маркетинге и продажах позволила мне увеличить выручку бизнесов с&nbsp;перевыполнением планов и&nbsp;оптимизацией расходов на маркетинговые инструменты</p>
             <dl class="kg-ab-nums"><div><dt>рост показателей KPI</dt><dd>30%</dd></div></dl>
           </div>
-        </div>
-        <div class="kg-ab-skills">
-          <div class="kg-ab-skill"><h3>Hard skills</h3><ul><li>Разработка маркетинговой стратегии</li><li>Планирование маркетинговых кампаний</li><li>Оптимизация конверсии (CRO)</li><li>B2B и B2C направления</li><li>Анализ и оптимизация ROI</li><li>Управление командой</li><li>Go-to-market стратегия</li><li>Финансовая аналитика маркетинга</li></ul></div>
-          <div class="kg-ab-skill"><h3>Soft skills</h3><ul><li>Аналитическое и стратегическое мышление</li><li>Влияние на выручку бизнеса</li><li>Стремление к постоянному развитию</li><li>Организованность и управление временем</li><li>Навыки ведения переговоров</li><li>Построение долгосрочных отношений</li></ul></div>
         </div>
       </div>
     </section>
@@ -1345,7 +1337,7 @@ html.kg-splash-landed #kg .kg-top-logo-bar {
       if (!('IntersectionObserver' in window) ||
           window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-      var items = document.querySelectorAll('#kg .kg-hm-fact, #kg .kg-hm-sec, #kg .kg-ab-photo, #kg .kg-ab-text, #kg .kg-ab-skill, #kg .kg-dr-item, #kg .kg-pk-card, #kg .kg-faq-item');
+      var items = document.querySelectorAll('#kg .kg-hm-fact, #kg .kg-hm-sec, #kg .kg-ab-photo, #kg .kg-ab-text, #kg .kg-dr-item, #kg .kg-pk-card, #kg .kg-faq-item');
 
       var io = new IntersectionObserver(function (entries) {
         var k = 0;
