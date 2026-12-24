@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Кейсы — Карина Гришай, маркетолог и эксперт в продажах</title>
-  <meta name="description" content="Мои кейсы: Ginterio, Très, студия маникюра 8.26, Динара Сулейменова, Natura, Lovers Club, Chuba. Маркетинговые стратегии, go-to-market и SMM.">
+  <meta name="description" content="Мои кейсы: Ginterio, Très, студия маникюра 8.26, Динара Сулейменова, Natura, Lovers Club, Chuba. Маркетинговые стратегии, go-to-market и SMM">
   <link rel="preload" href="fonts/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:title" content="Кейсы — Карина Гришай, маркетолог и эксперт в продажах">
-  <meta property="og:description" content="Мои кейсы: Ginterio, Très, студия маникюра 8.26, Динара Сулейменова, Natura, Lovers Club, Chuba. Маркетинговые стратегии, go-to-market и SMM.">
+  <meta property="og:description" content="Мои кейсы: Ginterio, Très, студия маникюра 8.26, Динара Сулейменова, Natura, Lovers Club, Chuba. Маркетинговые стратегии, go-to-market и SMM">
   <meta property="og:url" content="https://antonioavanzato.github.io/karina/cases.html">
   <meta property="og:image" content="https://antonioavanzato.github.io/karina/images/og-1200x630.jpg">
   <meta property="og:image:width" content="1200">
@@ -30,7 +30,7 @@
 /* Защита от темы wfolio: шрифты, цвета и отступы темы внутрь блока не попадают */
 html:has(#kg) { scroll-behavior: smooth; }
 html:has(#kg), body:has(#kg) { background: #403E3E !important; }
-/* Штатные шапка, меню и подвал wfolio скрыты; cookie-окно лежит вне .page-wrapper и остаётся */
+/* Штатные шапка, меню и подвал wfolio скрыты; cookie-окно лежит вне .page-wrapper и остается */
 body:has(#kg) :is(.page-header, .menu.js-menu, .page-footer), body.kg-on .page-wrapper { display: none !important; }
 body.kg-on { min-width: 0 !important; margin: 0 !important; padding: 0 !important; }
 body.kg-on .floating-button.-top { display: none !important; }
@@ -178,7 +178,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 #kg .kg-cx-list { border-top-color: rgba(29, 29, 31, 0.14); }
 #kg .kg-cx-num { font-size: clamp(44px, 4.6vw, 72px); }
 #kg .kg-cx-name { font-size: clamp(30px, 2.9vw, 44px); }
-/* Логотип клиента на своём фоне */
+/* Логотип клиента на своем фоне */
 #kg .kg-lg { display: grid; place-items: center; overflow: hidden; border-radius: 28px; }
 #kg .kg-lg img { width: 62%; height: auto; }
 #kg .kg-lg--fill img { width: 100%; height: 100%; object-fit: cover; }
@@ -268,7 +268,7 @@ body.kg-on .floating-button.-top { display: none !important; }
   #kg .kg-footer-cta-title { font-size: 36px; }
   #kg .kg-footer-top { gap: 44px; }
 }
-/* ===== Ширина контента: растёт вместе с экраном ===== */
+/* ===== Ширина контента: растет вместе с экраном ===== */
 @media (min-width: 769px) {
   #kg { --kg-gutter: clamp(40px, 4.2vw, 88px); --kg-wide: 1680px; }
   #kg .kg-container, #kg .kg-header-inner { max-width: calc(var(--kg-wide) + 2 * var(--kg-gutter)); padding-left: var(--kg-gutter); padding-right: var(--kg-gutter); }
@@ -277,11 +277,11 @@ body.kg-on .floating-button.-top { display: none !important; }
 @media (min-width: 1025px) {
   #kg .kg-hm-photo { max-height: max(560px, calc(100svh - 148px)); }
 }
-/* Кнопки без градиента и тяжёлой тени */
+/* Кнопки без градиента и тяжелой тени */
 #kg .kg-btn-primary { background: var(--color-bordeaux-deep); box-shadow: none; font-weight: 500; }
 #kg .kg-btn-primary::after { display: none; }
 #kg .kg-btn-primary:hover { box-shadow: none; filter: none; transform: none; background: var(--color-bordeaux); }
-/* ===== Первый экран: портрет выходит из тёмной стали ===== */
+/* ===== Первый экран: портрет выходит из темной стали ===== */
 #kg .kg-hm-hero { position: relative; display: flex; align-items: flex-end; overflow: hidden; min-height: max(640px, 100svh); padding: 132px 0 clamp(48px, 5vw, 80px); background: #0D1115; color: #FFFFFF; }
 #kg .kg-hm-hero::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0.35; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E"); mix-blend-mode: soft-light; }
 #kg .kg-hm-hero > .kg-container { position: relative; z-index: 2; }
@@ -385,7 +385,7 @@ body.kg-on .floating-button.-top { display: none !important; }
   #kg .kg-in-hero .kg-hm-actions { align-items: flex-start; }
   #kg .kg-in-hero .kg-hm-actions .kg-hm-link { align-self: flex-start; }
 }
-/* Телефон: лёгкое затемнение под логотипом */
+/* Телефон: легкое затемнение под логотипом */
 @media (max-width: 1024px) {
   #kg .kg-in-hero:not(.kg-in-hero--work)::after { content: ""; position: absolute; inset: 0 0 auto; z-index: 1; height: 150px; pointer-events: none; background: linear-gradient(180deg, rgba(13, 17, 21, 0.62), transparent); }
 }
@@ -495,7 +495,7 @@ body.kg-on .floating-button.-top { display: none !important; }
       <div class="kg-container">
         <div class="kg-hm-top">
           <div>
-            <p class="kg-hm-role kg-anim-reveal">Моё портфолио<span>7 кейсов</span></p>
+            <p class="kg-hm-role kg-anim-reveal">Мое портфолио<span>7 кейсов</span></p>
             <h1 class="kg-hm-title kg-anim-reveal kg-anim-delay-1"><span class="kg-accent-word">Кейсы</span></h1>
             <div class="kg-hm-body">
               <p class="kg-hm-bio kg-anim-reveal kg-anim-delay-2">Я соединяю стратегию, контент и аналитику, создавая предсказуемый рост выручки</p>
@@ -598,7 +598,7 @@ body.kg-on .floating-button.-top { display: none !important; }
               <div class="kg-cx-meta"><span>Бренд одежды · 2025</span></div>
               <h2 class="kg-cx-name">Lovers Club</h2>
               <p class="kg-cx-work">SMM-ведение, продакшн, спецпроекты и&nbsp;коллаборации</p>
-              <p class="kg-cx-desc">Разработала новую стратегию контента и&nbsp;позиционирования: органические охваты выросли на&nbsp;30%, вовлечённость на&nbsp;15%</p>
+              <p class="kg-cx-desc">Разработала новую стратегию контента и&nbsp;позиционирования: органические охваты выросли на&nbsp;30%, вовлеченность на&nbsp;15%</p>
             </div>
             <div class="kg-cx-result">
               <div class="kg-lg" style="background:#FFFFFF"><img src="images/cases/lovers-logo.webp" alt="Логотип Lovers Club" width="938" height="286" decoding="async"></div>
@@ -612,7 +612,7 @@ body.kg-on .floating-button.-top { display: none !important; }
               <div class="kg-cx-meta"><span>Бренд одежды · 2024</span></div>
               <h2 class="kg-cx-name">Chuba</h2>
               <p class="kg-cx-work">SMM-ведение, продакшн</p>
-              <p class="kg-cx-desc">Увеличила охваты на&nbsp;25% и&nbsp;вовлечённость на&nbsp;15%, вывела бренд на&nbsp;новые площадки</p>
+              <p class="kg-cx-desc">Увеличила охваты на&nbsp;25% и&nbsp;вовлеченность на&nbsp;15%, вывела бренд на&nbsp;новые площадки</p>
             </div>
             <div class="kg-cx-result">
               <div class="kg-lg" style="background:#000000"><img src="images/cases/chuba-logo.webp" alt="Логотип Chuba" width="464" height="103" decoding="async"></div>
@@ -728,7 +728,7 @@ body.kg-on .floating-button.-top { display: none !important; }
         });
       });
 
-      /* 3. Reveal on scroll + счётчики */
+      /* 3. Reveal on scroll + счетчики */
       var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       var hasIO = 'IntersectionObserver' in window;
 

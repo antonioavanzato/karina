@@ -30,7 +30,7 @@
 /* Защита от темы wfolio: шрифты, цвета и отступы темы внутрь блока не попадают */
 html:has(#kg) { scroll-behavior: smooth; }
 html:has(#kg), body:has(#kg) { background: #2F302F !important; }
-/* Штатные шапка, меню и подвал wfolio скрыты; cookie-окно лежит вне .page-wrapper и остаётся */
+/* Штатные шапка, меню и подвал wfolio скрыты; cookie-окно лежит вне .page-wrapper и остается */
 body:has(#kg) :is(.page-header, .menu.js-menu, .page-footer), body.kg-on .page-wrapper { display: none !important; }
 body.kg-on { min-width: 0 !important; margin: 0 !important; padding: 0 !important; }
 body.kg-on .floating-button.-top { display: none !important; }
@@ -134,7 +134,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 @media (prefers-reduced-motion: reduce) {
   #kg .kg-cx-reveal { opacity: 1; transform: none; transition: none; }
 }
-/* Логотип клиента на своём фоне */
+/* Логотип клиента на своем фоне */
 #kg .kg-lg { display: grid; place-items: center; overflow: hidden; border-radius: 28px; }
 #kg .kg-lg img { width: 62%; height: auto; }
 #kg .kg-lg span { font-family: var(--font-display); font-size: 48px; font-weight: 400; letter-spacing: -0.03em; color: #FFFFFF; }
@@ -198,7 +198,7 @@ body.kg-on .floating-button.-top { display: none !important; }
   #kg .kg-footer-cta-title { font-size: 36px; }
   #kg .kg-footer-top { gap: 44px; }
 }
-/* ===== Ширина контента: растёт вместе с экраном ===== */
+/* ===== Ширина контента: растет вместе с экраном ===== */
 @media (min-width: 769px) {
   #kg { --kg-gutter: clamp(40px, 4.2vw, 88px); --kg-wide: 1680px; }
   #kg .kg-container, #kg .kg-header-inner { max-width: calc(var(--kg-wide) + 2 * var(--kg-gutter)); padding-left: var(--kg-gutter); padding-right: var(--kg-gutter); }
@@ -207,11 +207,11 @@ body.kg-on .floating-button.-top { display: none !important; }
 @media (min-width: 1025px) {
   #kg .kg-hm-photo { max-height: max(560px, calc(100svh - 148px)); }
 }
-/* Кнопки без градиента и тяжёлой тени */
+/* Кнопки без градиента и тяжелой тени */
 #kg .kg-btn-primary { background: var(--color-bordeaux-deep); box-shadow: none; font-weight: 500; }
 #kg .kg-btn-primary::after { display: none; }
 #kg .kg-btn-primary:hover { box-shadow: none; filter: none; transform: none; background: var(--color-bordeaux); }
-/* ===== Первый экран: портрет выходит из тёмной стали ===== */
+/* ===== Первый экран: портрет выходит из темной стали ===== */
 #kg .kg-hm-hero { position: relative; display: flex; align-items: flex-end; overflow: hidden; min-height: max(640px, 100svh); padding: 132px 0 clamp(48px, 5vw, 80px); background: #0D1115; color: #FFFFFF; }
 #kg .kg-hm-hero::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0.35; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E"); mix-blend-mode: soft-light; }
 #kg .kg-hm-hero > .kg-container { position: relative; z-index: 2; }
@@ -297,7 +297,7 @@ body.kg-on .floating-button.-top { display: none !important; }
   #kg .kg-footer-top { flex-direction: column; align-items: flex-start; }
   #kg .kg-site-footer .kg-btn-primary { justify-content: center; width: 100%; min-height: 56px; }
 }
-/* Телефон: лёгкое затемнение под логотипом */
+/* Телефон: легкое затемнение под логотипом */
 @media (max-width: 1024px) {
   #kg .kg-in-hero:not(.kg-in-hero--work)::after { content: ""; position: absolute; inset: 0 0 auto; z-index: 1; height: 150px; pointer-events: none; background: linear-gradient(180deg, rgba(13, 17, 21, 0.62), transparent); }
 }
@@ -416,7 +416,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 
       <main>
     <section class="kg-hm-hero kg-in-hero" style="--pos: 30% 50%; --pos-m: 12% 50%">
-      <div class="kg-portrait-card kg-hm-photo kg-anim-reveal kg-anim-delay-2"><img src="images/cases/ginterio-hero.webp" width="1500" height="1228" alt="Гостиная с чёрной арочной перегородкой Ginterio" decoding="async"></div>
+      <div class="kg-portrait-card kg-hm-photo kg-anim-reveal kg-anim-delay-2"><img src="images/cases/ginterio-hero.webp" width="1500" height="1228" alt="Гостиная с черной арочной перегородкой Ginterio" decoding="async"></div>
       <div class="kg-container">
         <div class="kg-hm-top">
           <div>
@@ -439,7 +439,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 
     <section class="kg-in-band kg-in-band--steel">
       <div class="kg-container">
-        <div class="kg-in-two"><h2 class="kg-hm-h2">Что было на&nbsp;старте</h2><p class="kg-in-text">Бренд существует около 20 лет. Раньше продажи приносили дизайнеры и&nbsp;партнёрства, самостоятельной отстройки на&nbsp;рынке не&nbsp;было</p></div>
+        <div class="kg-in-two"><h2 class="kg-hm-h2">Что было на&nbsp;старте</h2><p class="kg-in-text">Бренд существует около 20 лет. Раньше продажи приносили дизайнеры и&nbsp;партнерства, самостоятельной отстройки на&nbsp;рынке не&nbsp;было</p></div>
         <div class="kg-in-two"><h2 class="kg-hm-h2">Какая задача стояла передо мной?</h2><p class="kg-in-text">Разработать позиционирование и&nbsp;УТП, увеличить розничные продажи, расширить дилерскую сеть в&nbsp;<span class="kg-nw">B2B-сегменте</span> и&nbsp;подготовить компанию к&nbsp;выходу на&nbsp;новые площадки</p></div>
       </div>
     </section>
@@ -448,7 +448,7 @@ body.kg-on .floating-button.-top { display: none !important; }
       <div class="kg-container">
         <div class="kg-hm-sec"><h2 class="kg-hm-h2">Бренд в&nbsp;кадре</h2></div>
         <div class="kg-cs-sheets">
-          <img src="images/cases/ginterio-photo-1.webp" alt="Распашная перегородка Ginterio с рифлёным стеклом" width="900" height="1200" decoding="async" loading="lazy">
+          <img src="images/cases/ginterio-photo-1.webp" alt="Распашная перегородка Ginterio с рифленым стеклом" width="900" height="1200" decoding="async" loading="lazy">
           <img src="images/cases/ginterio-photo-2.webp" alt="Раздвижная перегородка Ginterio с матовым стеклом" width="900" height="1200" decoding="async" loading="lazy">
           <img src="images/cases/ginterio-photo-3.webp" alt="Белая стеклянная перегородка Ginterio в спальне" width="900" height="1200" decoding="async" loading="lazy">
           <img src="images/cases/ginterio-photo-4.webp" alt="Спальня с белой перегородкой Ginterio" width="900" height="1200" decoding="async" loading="lazy">
@@ -470,7 +470,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 
     <section class="kg-in-band kg-in-band--dark">
       <div class="kg-container">
-        <div class="kg-in-two"><h2 class="kg-hm-h2">Результат</h2><div><dl class="kg-in-nums"><div><dt>розничные продажи</dt><dd>+15%</dd></div><div><dt>дилерская база в&nbsp;<span class="kg-nw">B2B-сегменте</span></dt><dd>+10%</dd></div><div><dt>новые площадки</dt><dd>2</dd></div></dl><ul class="kg-in-lines"><li>Провела анализ рынка, аудитории и&nbsp;конкурентов</li><li>Разработала позиционирование и&nbsp;УТП</li><li>Расширила дилерскую базу за&nbsp;счёт новых партнёров</li><li>Подготовила визуальную концепцию</li></ul></div></div>
+        <div class="kg-in-two"><h2 class="kg-hm-h2">Результат</h2><div><dl class="kg-in-nums"><div><dt>розничные продажи</dt><dd>+15%</dd></div><div><dt>дилерская база в&nbsp;<span class="kg-nw">B2B-сегменте</span></dt><dd>+10%</dd></div><div><dt>новые площадки</dt><dd>2</dd></div></dl><ul class="kg-in-lines"><li>Провела анализ рынка, аудитории и&nbsp;конкурентов</li><li>Разработала позиционирование и&nbsp;УТП</li><li>Расширила дилерскую базу за&nbsp;счет новых партнеров</li><li>Подготовила визуальную концепцию</li></ul></div></div>
       </div>
     </section>
 
@@ -560,7 +560,7 @@ body.kg-on .floating-button.-top { display: none !important; }
         }
       });
 
-      /* 3. Reveal on scroll + счётчики */
+      /* 3. Reveal on scroll + счетчики */
       var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       var hasIO = 'IntersectionObserver' in window;
 

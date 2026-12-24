@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lovers Club: кейс Карины Гришай</title>
-  <meta name="description" content="SMM-ведение, продакшн, спецпроекты и коллаборации. Разработала новую стратегию контента и позиционирования: органические охваты выросли на 30%, вовлечённость на 15%">
+  <meta name="description" content="SMM-ведение, продакшн, спецпроекты и коллаборации. Разработала новую стратегию контента и позиционирования: органические охваты выросли на 30%, вовлеченность на 15%">
   <link rel="preload" href="fonts/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:title" content="Lovers Club: кейс Карины Гришай">
-  <meta property="og:description" content="SMM-ведение, продакшн, спецпроекты и коллаборации. Разработала новую стратегию контента и позиционирования: органические охваты выросли на 30%, вовлечённость на 15%">
+  <meta property="og:description" content="SMM-ведение, продакшн, спецпроекты и коллаборации. Разработала новую стратегию контента и позиционирования: органические охваты выросли на 30%, вовлеченность на 15%">
   <meta property="og:url" content="https://antonioavanzato.github.io/karina/lovers-club.html">
   <meta property="og:image" content="https://antonioavanzato.github.io/karina/images/og-1200x630.jpg">
   <meta property="og:image:width" content="1200">
@@ -30,7 +30,7 @@
 /* Защита от темы wfolio: шрифты, цвета и отступы темы внутрь блока не попадают */
 html:has(#kg) { scroll-behavior: smooth; }
 html:has(#kg), body:has(#kg) { background: #412C1F !important; }
-/* Штатные шапка, меню и подвал wfolio скрыты; cookie-окно лежит вне .page-wrapper и остаётся */
+/* Штатные шапка, меню и подвал wfolio скрыты; cookie-окно лежит вне .page-wrapper и остается */
 body:has(#kg) :is(.page-header, .menu.js-menu, .page-footer), body.kg-on .page-wrapper { display: none !important; }
 body.kg-on { min-width: 0 !important; margin: 0 !important; padding: 0 !important; }
 body.kg-on .floating-button.-top { display: none !important; }
@@ -134,7 +134,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 @media (prefers-reduced-motion: reduce) {
   #kg .kg-cx-reveal { opacity: 1; transform: none; transition: none; }
 }
-/* Логотип клиента на своём фоне */
+/* Логотип клиента на своем фоне */
 #kg .kg-lg { display: grid; place-items: center; overflow: hidden; border-radius: 28px; }
 #kg .kg-lg img { width: 62%; height: auto; }
 #kg .kg-lg span { font-family: var(--font-display); font-size: 48px; font-weight: 400; letter-spacing: -0.03em; color: #FFFFFF; }
@@ -201,7 +201,7 @@ body.kg-on .floating-button.-top { display: none !important; }
   #kg .kg-footer-cta-title { font-size: 36px; }
   #kg .kg-footer-top { gap: 44px; }
 }
-/* ===== Ширина контента: растёт вместе с экраном ===== */
+/* ===== Ширина контента: растет вместе с экраном ===== */
 @media (min-width: 769px) {
   #kg { --kg-gutter: clamp(40px, 4.2vw, 88px); --kg-wide: 1680px; }
   #kg .kg-container, #kg .kg-header-inner { max-width: calc(var(--kg-wide) + 2 * var(--kg-gutter)); padding-left: var(--kg-gutter); padding-right: var(--kg-gutter); }
@@ -210,11 +210,11 @@ body.kg-on .floating-button.-top { display: none !important; }
 @media (min-width: 1025px) {
   #kg .kg-hm-photo { max-height: max(560px, calc(100svh - 148px)); }
 }
-/* Кнопки без градиента и тяжёлой тени */
+/* Кнопки без градиента и тяжелой тени */
 #kg .kg-btn-primary { background: var(--color-bordeaux-deep); box-shadow: none; font-weight: 500; }
 #kg .kg-btn-primary::after { display: none; }
 #kg .kg-btn-primary:hover { box-shadow: none; filter: none; transform: none; background: var(--color-bordeaux); }
-/* ===== Первый экран: портрет выходит из тёмной стали ===== */
+/* ===== Первый экран: портрет выходит из темной стали ===== */
 #kg .kg-hm-hero { position: relative; display: flex; align-items: flex-end; overflow: hidden; min-height: max(640px, 100svh); padding: 132px 0 clamp(48px, 5vw, 80px); background: #0D1115; color: #FFFFFF; }
 #kg .kg-hm-hero::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0.35; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E"); mix-blend-mode: soft-light; }
 #kg .kg-hm-hero > .kg-container { position: relative; z-index: 2; }
@@ -300,7 +300,7 @@ body.kg-on .floating-button.-top { display: none !important; }
   #kg .kg-footer-top { flex-direction: column; align-items: flex-start; }
   #kg .kg-site-footer .kg-btn-primary { justify-content: center; width: 100%; min-height: 56px; }
 }
-/* Телефон: лёгкое затемнение под логотипом */
+/* Телефон: легкое затемнение под логотипом */
 @media (max-width: 1024px) {
   #kg .kg-in-hero:not(.kg-in-hero--work)::after { content: ""; position: absolute; inset: 0 0 auto; z-index: 1; height: 150px; pointer-events: none; background: linear-gradient(180deg, rgba(13, 17, 21, 0.62), transparent); }
 }
@@ -447,7 +447,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 
     <section class="kg-in-band kg-in-band--steel">
       <div class="kg-container">
-        <div class="kg-in-two"><h2 class="kg-hm-h2">Что было на&nbsp;старте</h2><p class="kg-in-text">После ухода партнёра бренду потребовалось выйти на&nbsp;новый уровень позиционирования и&nbsp;рассказать о&nbsp;производстве <span class="kg-nw">B2B-аудитории</span></p></div>
+        <div class="kg-in-two"><h2 class="kg-hm-h2">Что было на&nbsp;старте</h2><p class="kg-in-text">После ухода партнера бренду потребовалось выйти на&nbsp;новый уровень позиционирования и&nbsp;рассказать о&nbsp;производстве <span class="kg-nw">B2B-аудитории</span></p></div>
         <div class="kg-in-two"><h2 class="kg-hm-h2">Какая задача стояла передо мной?</h2><p class="kg-in-text">Усилить коммуникацию направления производства одежды не&nbsp;только для розничных покупателей, но и&nbsp;для <span class="kg-nw">B2B-сегмента</span></p></div>
       </div>
     </section>
@@ -472,7 +472,7 @@ body.kg-on .floating-button.-top { display: none !important; }
 
     <section class="kg-in-band kg-in-band--dark">
       <div class="kg-container">
-        <div class="kg-in-two"><h2 class="kg-hm-h2">Результат</h2><div><dl class="kg-in-nums"><div><dt>органические охваты</dt><dd>+30%</dd></div><div><dt>вовлечённость аудитории</dt><dd>+15%</dd></div></dl><ul class="kg-in-lines"><li>Разработала новую стратегию контента и&nbsp;позиционирования</li><li>Внедрила новые лица бренда</li><li>Расширила аудиторию через коллаборации и&nbsp;UGC</li><li>Уложилась в&nbsp;минимальные вложения</li></ul></div></div>
+        <div class="kg-in-two"><h2 class="kg-hm-h2">Результат</h2><div><dl class="kg-in-nums"><div><dt>органические охваты</dt><dd>+30%</dd></div><div><dt>вовлеченность аудитории</dt><dd>+15%</dd></div></dl><ul class="kg-in-lines"><li>Разработала новую стратегию контента и&nbsp;позиционирования</li><li>Внедрила новые лица бренда</li><li>Расширила аудиторию через коллаборации и&nbsp;UGC</li><li>Уложилась в&nbsp;минимальные вложения</li></ul></div></div>
       </div>
     </section>
 
@@ -562,7 +562,7 @@ body.kg-on .floating-button.-top { display: none !important; }
         }
       });
 
-      /* 3. Reveal on scroll + счётчики */
+      /* 3. Reveal on scroll + счетчики */
       var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       var hasIO = 'IntersectionObserver' in window;
 
