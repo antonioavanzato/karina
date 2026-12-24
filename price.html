@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Прайс — Карина Гришай, маркетолог и эксперт в продажах</title>
-  <meta name="description" content="Аудит бизнеса от 90 000 ₽, маркетинговая стратегия от 220 000 ₽, внешний директор по маркетингу от 280 000 ₽, go-to-market стратегия 200 000 ₽ и другие услуги.">
+  <meta name="description" content="Внешний директор по маркетингу от 280 000 ₽ в месяц, go-to-market стратегия от 270 000 ₽, разработка маркетинговой стратегии от 220 000 ₽, аудит бизнеса от 90 000 ₽ и другие услуги.">
   <link rel="preload" href="fonts/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:title" content="Прайс — Карина Гришай, маркетолог и эксперт в продажах">
-  <meta property="og:description" content="Аудит бизнеса от 90 000 ₽, маркетинговая стратегия от 220 000 ₽, внешний директор по маркетингу от 280 000 ₽, go-to-market стратегия 200 000 ₽ и другие услуги.">
+  <meta property="og:description" content="Внешний директор по маркетингу от 280 000 ₽ в месяц, go-to-market стратегия от 270 000 ₽, разработка маркетинговой стратегии от 220 000 ₽, аудит бизнеса от 90 000 ₽ и другие услуги.">
   <meta property="og:url" content="https://antonioavanzato.github.io/karina/price.html">
   <meta property="og:image" content="https://antonioavanzato.github.io/karina/images/og-1200x630.jpg">
   <meta property="og:image:width" content="1200">
@@ -311,6 +311,25 @@ body.kg-on .floating-button.-top { display: none !important; }
 /* Прайс */
 #kg .kg-sv { border-top-color: rgba(20, 25, 30, 0.16); }
 #kg .kg-sv-row svg { background: #EEF1F3; }
+/* Прайс: описание услуги */
+#kg .kg-sv-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) 200px 48px; gap: 12px 40px; align-items: start; padding: 34px 0; }
+#kg .kg-sv-name, #kg .kg-sv-desc, #kg .kg-sv-price, #kg .kg-sv-row svg { grid-row: 1; }
+#kg .kg-sv-name { grid-column: 1; }
+#kg .kg-sv-desc { grid-column: 2; max-width: 62ch; padding-top: 3px; font-size: 16px; line-height: 1.55; color: var(--color-ink-muted); text-wrap: pretty; }
+#kg .kg-sv-price { grid-column: 3; padding-top: 2px; text-align: right; }
+#kg .kg-sv-row svg { grid-column: 4; margin-top: -8px; }
+@media (max-width: 1024px) {
+  #kg .kg-sv-row { grid-template-columns: minmax(0, 1fr) auto 48px; gap: 14px 24px; }
+  #kg .kg-sv-price { grid-column: 2; }
+  #kg .kg-sv-row svg { grid-column: 3; }
+  #kg .kg-sv-desc { grid-column: 1; grid-row: 2; padding-top: 0; }
+}
+@media (max-width: 768px) {
+  #kg .kg-sv-row { grid-template-columns: minmax(0, 1fr) 44px; gap: 6px 16px; padding: 26px 0; }
+  #kg .kg-sv-price { grid-column: 1; grid-row: 2; padding-top: 0; text-align: left; color: var(--color-ink); }
+  #kg .kg-sv-row svg { grid-column: 2; grid-row: 1 / 3; margin-top: 0; }
+  #kg .kg-sv-desc { grid-column: 1 / -1; grid-row: 3; margin-top: 8px; font-size: 15px; }
+}
 #kg .kg-in-res { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; }
 #kg .kg-in-res h3 { margin-bottom: 20px; font-family: var(--font-display); font-size: clamp(24px, 1.9vw, 30px); font-weight: 400; letter-spacing: -0.035em; }
 #kg .kg-in-res li { padding: 14px 0; font-size: 16px; }
@@ -453,15 +472,13 @@ body.kg-on .floating-button.-top { display: none !important; }
     <section class="kg-in-band">
       <div class="kg-container">
         <div class="kg-sv">
-          <a href="contacts.html" class="kg-sv-row" data-pick="0"><span class="kg-sv-name">Аудит бизнеса</span><span class="kg-sv-price">от&nbsp;90&nbsp;000&nbsp;₽</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-          <a href="contacts.html" class="kg-sv-row" data-pick="1"><span class="kg-sv-name">Маркетинговая стратегия</span><span class="kg-sv-price">от&nbsp;220&nbsp;000&nbsp;₽</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-          <a href="contacts.html" class="kg-sv-row" data-pick="2"><span class="kg-sv-name">Внешний директор по&nbsp;маркетингу</span><span class="kg-sv-price">от&nbsp;280&nbsp;000&nbsp;₽</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-          <a href="contacts.html" class="kg-sv-row" data-pick="3"><span class="kg-sv-name">Go-to-market стратегия</span><span class="kg-sv-price">200&nbsp;000&nbsp;₽</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-          <a href="contacts.html" class="kg-sv-row" data-pick="4"><span class="kg-sv-name">Консалтинг отдела продаж</span><span class="kg-sv-price">70&nbsp;000&nbsp;₽</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-          <a href="contacts.html" class="kg-sv-row" data-pick="5"><span class="kg-sv-name">Стратегическая сессия</span><span class="kg-sv-price">20&nbsp;000&nbsp;₽</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-          <a href="contacts.html" class="kg-sv-row" data-pick="6"><span class="kg-sv-name">Комплексная стратегия</span><span class="kg-sv-price">300&nbsp;000&nbsp;₽</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-          <a href="contacts.html" class="kg-sv-row" data-pick="7"><span class="kg-sv-name">Реализация и сопровождение</span><span class="kg-sv-price">200&nbsp;000&nbsp;₽/месяц</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-          <a href="contacts.html" class="kg-sv-row" data-pick="8"><span class="kg-sv-name">Финансовая модель маркетинга</span><span class="kg-sv-price">150&nbsp;000&nbsp;₽</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+          <a href="contacts.html" class="kg-sv-row" data-pick="0"><span class="kg-sv-name">Внешний директор по&nbsp;маркетингу (CMO)</span><span class="kg-sv-price">от&nbsp;280&nbsp;000&nbsp;₽/месяц</span><span class="kg-sv-desc">Стратегическое управление маркетингом компании: разработка и&nbsp;реализация стратегии, управление командой и&nbsp;подрядчиками, планирование бюджета, постановка KPI и&nbsp;контроль эффективности маркетинговых инвестиций. Формирование системного маркетинга для достижения бизнес-целей и&nbsp;роста компании</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+          <a href="contacts.html" class="kg-sv-row" data-pick="1"><span class="kg-sv-name">Go-to-market стратегия</span><span class="kg-sv-price">от&nbsp;270&nbsp;000&nbsp;₽</span><span class="kg-sv-desc">Разработка стратегии вывода нового продукта на&nbsp;рынок. Анализ рыночных возможностей, сегментация аудитории, формирование позиционирования, ценовой стратегии и&nbsp;модели выхода на&nbsp;целевые сегменты</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+          <a href="contacts.html" class="kg-sv-row" data-pick="2"><span class="kg-sv-name">Разработка маркетинговой стратегии</span><span class="kg-sv-price">от&nbsp;220&nbsp;000&nbsp;₽</span><span class="kg-sv-desc">Комплексный анализ рынка, конкурентов, целевой аудитории и&nbsp;текущей маркетинговой системы компании. Разработка стратегии продвижения, определение приоритетных каналов привлечения клиентов и&nbsp;формирование плана достижения бизнес-целей</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+          <a href="contacts.html" class="kg-sv-row" data-pick="3"><span class="kg-sv-name">Спецпроекты и&nbsp;коллаборации</span><span class="kg-sv-price">от&nbsp;120&nbsp;000&nbsp;₽</span><span class="kg-sv-desc">Разработка и&nbsp;реализация специальных маркетинговых проектов и&nbsp;партнерских интеграций: поиск партнеров, создание концепций и&nbsp;механик взаимодействия, управление реализацией и&nbsp;оценка результатов</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+          <a href="contacts.html" class="kg-sv-row" data-pick="4"><span class="kg-sv-name">Инфлюенс-маркетинг</span><span class="kg-sv-price">от&nbsp;100&nbsp;000&nbsp;₽/месяц</span><span class="kg-sv-desc">Разработка и&nbsp;реализация стратегии продвижения через лидеров мнений. Подбор блогеров, анализ аудитории, разработка интеграций, организация рекламных кампаний и&nbsp;оценка их&nbsp;эффективности для повышения узнаваемости бренда, привлечения клиентов и&nbsp;прямых продаж</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+          <a href="contacts.html" class="kg-sv-row" data-pick="5"><span class="kg-sv-name">Аудит бизнеса</span><span class="kg-sv-price">от&nbsp;90&nbsp;000&nbsp;₽</span><span class="kg-sv-desc">Комплексный анализ бизнес-модели, ключевых бизнес-процессов, маркетинга, продаж и&nbsp;финансовых показателей компании. Выявление системных ограничений, неэффективных процессов и&nbsp;точек роста. Формирование рекомендаций по&nbsp;повышению эффективности, рентабельности и&nbsp;потенциала развития бизнеса</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+          <a href="contacts.html" class="kg-sv-row" data-pick="6"><span class="kg-sv-name">Стратегическая сессия</span><span class="kg-sv-price">от&nbsp;40&nbsp;000&nbsp;₽/час</span><span class="kg-sv-desc">Рабочая сессия в&nbsp;формате звонка или встречи, направленная на&nbsp;анализ текущей ситуации, определение стратегических приоритетов, выявление точек роста и&nbsp;формирование решений для дальнейшего развития и&nbsp;масштабирования компании</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
         </div>
       </div>
     </section>
